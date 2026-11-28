@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:19:58.502673+00:00",
+  "updated_at": "2026-11-28T21:04:57.271425+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_MajorMacBookAiroverhaulcouldlaunchnextye",
@@ -1520,6 +1520,17 @@
       "ts": 1788339079251
     },
     {
+      "id": "news_BUSINESS_TrumplinkedcryptotokenWLFIplunges50torec",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows - CoinDesk",
+      "cat": "macro",
+      "heat": 9,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée; référence directe à un token/ticker.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDJXelFqU09tbFZlLXlaNXJZSDJ0NjY1NHRCVm04WjBROVJDaFdoRjlXdkl2WWc5UW9DQ3JRVGFHeGVFbG93VTFqMUpnZHl4aWxJRmlXRGNFbTZlYVdEeGRINVRpQk5fQllkRlB4cGRsTEFYX19xaUU0NzZfTF9fd1dFOElmTmVGZzR5OUxaamV0aml0?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899866970
+    },
+    {
       "id": "news_BUSINESS_InsideTrumpscryptocurrencygalaforTRUMPme",
       "title": "Inside Trump's cryptocurrency gala for $TRUMP meme coin's largest buyers - CBS News",
       "cat": "macro",
@@ -2035,6 +2046,160 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_gaming leak_PokémonWindsWavesGameplayLeakConfirmsFea",
+      "title": "Pokémon Winds & Waves Gameplay Leak Confirms Feature Fans Have Waited 30 Years For - ScreenRant",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (gaming leak). figure tier-10 (ye) mentionnée; mots-clés viraux: leak.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLWlucE1pV3FFQUtjRDBOUlFmMUtJaVdSb2RDTmpDLXl0d2RGaTlMMUlfaUNCV3UtMjIzNVJqMjJXNUw3cFFZdDRFNEFxTDNDTXU4MUNvRlNkUDAyVHFwZkU1Ny03WEFYZkVZZDlwQTZZTTAySnpYdS1lYzRnRTVvWFAyMWJaUQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899885600
+    },
+    {
+      "id": "news_billionaire announcement_TomSteyeristhelatestDemocrattojoinCalifo",
+      "title": "Tom Steyer is the latest Democrat to join California’s crowded race for governor - CalMatters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOU5MU045cU1uSkpZcExZR25zVmhCNkp0SVRKUURrTFVvZmZiUTFJYm5sdEhxV3RJWjltU3ZiRHFEbFhBNmJ0dzFjZlQ5ZThfdUFoRkplNFJ5YjF3SFkweUM3QjhHN0RiMU15b25pLTRJaF92UXBMbDBlSktiY29xNkhsSQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899883581
+    },
+    {
+      "id": "news_election crypto_OhiosSenateRaceIsaRareLossforCryptoUnder",
+      "title": "Ohio’s Senate Race Is a Rare Loss for Crypto Under Trump - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (election crypto). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGdteG91UGFwTDV0VWlEYTdVSHh6c0dHOUcySnU3RnJaaVpiWGh4aS1nYkFsWGJiWHUxZEpwc2FYOGU4WlVpQ0dhZ0duMWkzYU1HRkxsSFdnOU83VkdIaUtPVS1KamYzSlY5Mk84MWd2N0w0T1ZKLUdRZEVNUmc2d3RDb0FIck1vTkE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899880655
+    },
+    {
+      "id": "news_AI controversy viral_Mexicosflyingmonstermysterytakesbizarret",
+      "title": "Mexico's 'flying monster' mystery takes bizarre turn as viral pterodactyl video is linked to AI - EasternEye",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (AI controversy viral). figure tier-10 (ye) mentionnée; mots-clés viraux: viral.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QYnRHMWFCUGpkaFpFdUVmVTBPQTB3b2FwN3Fvb3AydF92S2ZlYldrR0FmSk1lR1dQMmVyWllWdGw1YnNJWF9oVld6azFQdkdxc0U3WXhYRU9Na1NsQmxzZS1CVkEwbGFtTzlQSUFQZHowZGtVUEc2ZVpR?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899878554
+    },
+    {
+      "id": "news_memecoin launch_OFFICIALTRUMPpricetodayTRUMPtoUSDlivepri",
+      "title": "OFFICIAL TRUMP price today, TRUMP to USD live price, marketcap and chart - CoinMarketCap",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (memecoin launch). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qS295djdtaHNudEZrc1hXWU5WeVM1cWQ2RTBRWnJ0OFNiZExQVXllbThpa0ZEMXZ1V1JKRlhzd0lMTXFZejR1RGoxVTFNb05hSVNmM2sxbFM3N25TMUtTbzFB?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899871593
+    },
+    {
+      "id": "news_SPORTS_MichiganandOhioStatefootballplayershavep",
+      "title": "Michigan and Ohio State football players have pregame shoving match - Detroit Free Press",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHFUcTIxLTkwM2tmYXBPb1pMcG9pTnJtOFJWSzFQTllRSVQwT1dmclhwVkJjYmdyZUNJTGEwNTc3T25DMmphMFV6T1hEM3NtZmZvaXMxZ3IxdXZfb0VZZkFIVE8xMHI4R0ItUm9RWnF4SEh6VUJWdEhiYlVZc3VRMVJlSHJ0RGFmUGF4UjlXT19XakRTMFhrVVU1c0M0ZFlUVHA1OXV3MTVLcEZTX3hiTm9MSjc3U3hYRU5QYllXWl9KUTAzR0V3S0x6UGVzNU1neVNLU3d1RkE5c1VkVkE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899869115
+    },
+    {
+      "id": "news_SPORTS_PatKelseyssuperbPlayersEraruninVegasmake",
+      "title": "Pat Kelsey's superb Players Era run in Vegas makes Mark Pope's rocky Kentucky tenure look that much worse - CBS Sports",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelZ3MmoyY1BGN3pETG95TWZKTjM3c2pfUjJlX0ZJZGxYRktidGF3R2UxaG9IdHhyVE81MmRwRm1hWjc5eXVCS3hZaEdHUGJJcW5LOXhRa2VGUUFGd2tqYndPb19qSnhHcUJ3UTFSbXRnVGl4clJwYURRM1FtX3FFWTBIQ2RTQWxNTG1NaG1nZlUzNS1wR0JVZGhoZWg3bmdGR3gyQldqTGQ0dDhXOXB0QjFn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899869115
+    },
+    {
+      "id": "news_SPORTS_BravessignTylerMahletotwoyearcontractBat",
+      "title": "Braves sign Tyler Mahle to two-year contract - Battery Power",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUgxeTk5eUxyTHZuZlVwSlQ5VGE1dFozYkg4dDVKZk9Sb2FRa0R6Y2dOTXZlTDBqTEZIX1VCemh4T1dENnlTNzJoM0ZuLU1lSzMzd3l1VHdndjRZUV9yVVl5NERuQ051NTBMVW42a0p3TlhDT2lva0FwVTdQajY4WTdwZUJEcUJuZmVpb0tiWEd1UGdjNU1J?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899869115
+    },
+    {
+      "id": "news_BUSINESS_FortheFirstTimein4YearsUpto35MillionSoci",
+      "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare \"Bonus,\" Courtesy of President Donald Trump - The Motley Fool",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée; figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXY0WG1zei00amlNMlBsOFJJUTVwNXJ3aGUwLUNaczBiVnRhMXJIbVpqUUlhX2xpckV2VW10enhveXZtRHk4bEtubnZLcnQ4TzVqVzhIZWkybTZKZjVvMFFaVVFoOC0tRHpMSV9SYXBud1lZWmIteGpmMTFyVDNKcURFSG1faXBfUWlBZU1UaHVsdV8xMEtRUEdjYVppMmJxakRpWTMtSWZFQl9lNFlvX2RLNVBUbFcxdGlSTlBwbl90NWlMVzYwN0VrNTh6V1lmUElhM2VlUjJjdHBNZVE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899866970
+    },
+    {
+      "id": "news_NATION_GodmusthavebeenwatchingTrumpusesfloodedD",
+      "title": "‘God must have been watching’: Trump uses flooded DC golf course to argue for his stalled renovations - The Independent",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2xxWE1OSTB6VUJndk9NelR3d3FhdHVoSW94OUYyV3BCRTlGUkpDU1pUU3BiX0U4QTlocXhfM243SEpmMmhQQS1Kdk1PaDhZcFprcW54d1hqZWIwdkM3OE15b182MGgyeW9IcmdtbjZrLXo4NTNhWWRHTDFXLVF5QW9naUszb0kwTWZHbjhXLU9IYkVwZmd5el9UbzY4SnBVcXpSd2Z0VFNSNzk0V1A5MmZ3?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899866256
+    },
+    {
+      "id": "news_NATION_StormBlowsTarpOffKennedyCenterExposingWh",
+      "title": "Storm Blows Tarp Off Kennedy Center, Exposing Where Trump’s Name Was Removed - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmhGYXh1X2dZaVNfYXZ4bFkwWE5rS04zdXB3c3ZzOHJRaDNRYUs1a3VsSDlacVAzX1dnYjU1M3hjb2ZYaXlVVlVuUjdRT0JaMDFKdk9tMnlxNzJleHVnTVBPMXN6WmVnRko5SGx0RHhzWnhZTUp6a21saG84bmttYUo1cXFHTDVsNXc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899866256
+    },
+    {
+      "id": "news_NATION_ManwasdrivingforUberwhen18yearoldshotand",
+      "title": "Man was driving for Uber when 18-year-old shot and killed him on Thanksgiving, police say - NBC 6 South Florida",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY09UV0xONUVmTERza3FBMFE2anJRX1Y1d3JGcGxEMzFUaXJwT0I4T3pwUjdwY3ZkcHBteDJ5eVp0Wm5BZEF4Nkh1MDNpdUtycW1oU2xPYlZnT19oeXA1ejk5cUlWMzVCTkRublgyNHEzbms4THdISEUwQWs3TUZ3QjB5SnZkQWpUVXNLaUVTWXlESFXSAZsBQVVfeXFMTzFxVWdnTmdMMUc1NTFVbTJuRXZKNnJ0YkZ4X3VwcGJYNHBWRGtEcXktMkxFeF9qSXY4cTZ3Y1VzdUpHSGhtU2JqQmEzUXZPUGhCQVNIZHJZcGxXSHY1X2RyTDRvN01pcXJuTU9jNEJvRnBmbHBuQUNUYTlDZWhzNHJLNXNQQ0ZqQ2NoT3dGYm9fTTRjSHhsU0c4bDg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899866256
+    },
+    {
+      "id": "news_NATION_HomicidesuspectstayedatOmahashorttermren",
+      "title": "Homicide suspect stayed at Omaha short-term rental that drew neighbors’ concerns - WOWT",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkJpdGdveUpETXVOMmdfaktkemYzY1lXcDdlNWtMQ2c0Yk9Oc09YcjFKMW1LaG9xUExvczRTQ2RHcDVUZXZpRXA3THdRUGliZXZuUDdCb3JSOUN1V19tMkJNemg0d1kwMGEwMGJEWHF0T20zU1dNdHJJTndjQ3B4ZGVtLXZZSGd6Yko1NDJZWFJHcU9FWEg0MndSN2RQRkdmX2FyRGNOWnprUWNpckE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899866256
+    },
+    {
+      "id": "news_WORLD_Doctorsuncoverwellformedfetalskeletonins",
+      "title": "Doctors uncover well-formed fetal skeleton inside 10-year-old boy suffering from stomach pain - Fox News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORl9FRGVFbVgwV0R1U0hWV1U5OWlWRGtHN0owUTBzWEZRc09YQTE0VExXblhoMXk5VHh2T1RRdVhlOVJRTzBlc3YzTlpPSkkzNDhkR1lpbzVpV2RjTHhiSzF5a1ZnMDVLQTVDOXI2MmFJUE9nZ3B2YmQ2aUZuSUdYUUdMa2hKSlBnby1WX2t1RnRCalZ6T2pMVVBwZi1nQllHYXMxTEVwbS16UkxMbktSb2ZTejgySzRMb2JR0gHAAUFVX3lxTE9xRE1DZmU3bm9hOV9EZS1UUkZaT25vaUVuaks1bl9QYWRFbWhHSzRiaU9hY3VuUG9rZmVIeGd6WUdIM3FvNzhFVzB3WVRhdTNmaUl2RnJzVVlZRlBIUllLSmU4ZzhvMWtULW1JV295U2ZCZ1hFZm84Zm5odTByNno0TWNUTnZRQ3dtSXpaTVFKV3NPSkUzelZINjZnRmR5amZvZ1NRQTJ3TjFHWVVyTllSRkpRUktBSnZjV2ZWcE8yVA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795899865540
     },
     {
       "id": "news_internet drama trending_GoingAllInonShortStreamingAboutChinasOnl",
@@ -5335,171 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1795403503492
-    },
-    {
-      "id": "news_NATION_LawyerFatheranddaughterdetainedbyICEatSe",
-      "title": "Lawyer: Father and daughter detained by ICE at Seattle airport were traveling to family baptism - PBS",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUGNlaXFrQ3JDMUVCZENCLXlQdnJkOTNSSUVvZVltS1VYd1VKQkJxalhBejV1WkN6S184bVNGc19yNERKQlJLRWtXeVRrQjVxeFZVYV9JRU5BOWphWm8tMU5fNkwySEVITEV3WjJhRTV4YTZybER5cVMyVmFRRGhKdFdkTGxqenRxZjVISVF4Z0tzT2N4SDY2VXZtXy0wenRENTY0TzlXaW1BenlBdkZscFFETkYxbF9QNXplM1N1NGl2b3JTWmVudmtB?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403503492
-    },
-    {
-      "id": "news_NATION_USintelligencechiefsayshetrustsTrumpsdes",
-      "title": "US intelligence chief says he trusts Trump’s description of Putin as ‘my friend’ - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0tiNDdnSGhwdlhuYlc3LVpyYWJCX1NzRDZ5ZEJhVS1FbVFVUVc3c2NDdTVYazA0R0dRMmgwenNNcHNWSERMaDQ3ZDRaYU5NckRIVS1xLU10RmhsV2dZb1lRV0Nfd2p4RTRVLWJaRWdLWkpaVU1NdE1fRHpJZG9WMEhIOG1DeE5wdS03UnJMWXJTa1ByR25UeHBNczhEMlNKNkE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403503492
-    },
-    {
-      "id": "news_NATION_ExclusiveAbdulElSayedIsAlreadyShakingUpt",
-      "title": "Exclusive | Abdul El-Sayed Is Already Shaking Up the Senate - WSJ",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdXJpTGQ2T2N2VWc5THZqZTJVaFB6V1BGT0xSMXpKVmFhU1BsS3ZtVlZYOVBXSHRXWFViSFVNczlqaEtmUjRKQ2dZZVBNRVlRekhVT0hteVRSSGcyaUl0MWpZRHBHQnQ0U3owR0U0VlFzbnk2VTlyc3h3c0wtcS0zRXRqLVl1QmN3NVZFM0VR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403503492
-    },
-    {
-      "id": "news_NATION_NodealneededtopermanentdealTrumpsIranzig",
-      "title": "‘No deal needed’ to ‘permanent deal’: Trump's Iran zigzag - Ynetnews",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WSElXcV9vMURmaldVQWNrRWRHSGlRVTBHVDRJcllSSWRQVnBCMndLeE8yRktyWV82aGsxVzc5SHdKM2Q1Q1BINl80OFp3YTg1VWdqSzBR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403503492
-    },
-    {
-      "id": "news_NATION_HowardLutnickhasbeenTrumpsallyfordecades",
-      "title": "Howard Lutnick has been Trump’s ally for decades. His ties to Nvidia may spell his downfall - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTg0TUU2RXhMMFFJaGNQRWsyUDJTN2lDeXBuaDRXM1N6TGdrRWxweklhdkZHc0F5b2JwcUlvSGVCUDYyandObUZGRWhzZnVhSmRqU3R1bTZVQmhOWno4R2U2ekJwZUFDdHRCX2ltNlMwMVVHY2VaQzJVYm9OZm9BVg?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403503492
-    },
-    {
-      "id": "news_WORLD_NodealneededtopermanentdealTrumpsIranzig",
-      "title": "‘No deal needed’ to ‘permanent deal’: Trump's Iran zigzag - Ynetnews",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WSElXcV9vMURmaldVQWNrRWRHSGlRVTBHVDRJcllSSWRQVnBCMndLeE8yRktyWV82aGsxVzc5SHdKM2Q1Q1BINl80OFp3YTg1VWdqSzBR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403502733
-    },
-    {
-      "id": "news_central bank announcement_WillNewUSFedChairKevinWarshRaiseInterest",
-      "title": "Will New US Fed Chair Kevin Warsh Raise Interest Rates This Year? - Morningstar",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (central bank announcement). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FNbzVqYmVtRGlCTGxnUHQ5b0ZXUUdIU0g3NUlDMWdFalYtbzlVSHBsaGpUTThkTWlQOVlUNnJQRm5qQVRPeUV2elhOS2pFQTRkeDNZbFN4TEo3SHVWdjRyYVMyc2NVSkRoMmlnaW14Tm85VHZOa181RjUxWjB4anZCYUI0RnpJYUZleFdESFZETW9SODJ2cFNNNUU1RWNGVFU3R1JUUzgyMXp0Wmc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387548646
-    },
-    {
-      "id": "news_own cryptocurrency launch_HowaTrumpbusinessdealwithacryptofirmexpo",
-      "title": "How a Trump business deal with a crypto firm exposes potential conflicts of interest - PBS",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (own cryptocurrency launch). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnR5djFTRWw1NnN3ZDRQbmhtVm5wVFdMZnFUbFNSUEFTVDRzOHBSQzBJSGgwWk5rVFlWOUhCOXdMZTI5N3FFVndXNHB3T0gwTXlWemhmd25tXzR1eGYyR3owNXJaazY5QThGa0VCRmFRXzhHQTlfLVZhNEtGLVlVSXhwVlRZdUFNcnJlWGV3c0k5SHhTNkNtYWtGOTU2WnRkR19wY21UQ1B1cDVRS0oweXdTWGJBdjBSbGxmV2drONIBxAFBVV95cUxPUEk1SklzcTJPdHIzY3ROZElPN2NJaTRJSU1ac3FhaWEyS1BveHQ2MjVpMlp4aHJqRGFPSjVRd2tJLTQ2Sl9CSUpXeDUwa0FDM19mVVZvSzEzTHRmRUw3c0VGQlBHQ1JSTEtvNjFtRVZGbmNpbHZkTllSY09PTGcxVkYxV1JIQWgwc1FJTFZ0SWdRVUR2cmJBWWd4bEZ1QU9VWXRaTUZITlZUdlVka3pUOGtkRFdZa1Zvd2pxQ3E1TnM5X2JN?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387541707
-    },
-    {
-      "id": "news_HEALTH_Israeliresearchersuncover15000yearoldcla",
-      "title": "Israeli researchers uncover 15,000-year-old clay figurines, the earliest in Southwest Asia - The Jerusalem Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81dk1DcG1nRjlQT2o1Y0U4Vm4xaGdzYlJPNjBPXy1SV0VNOHJfRmc3ekVRbzJ6YjFkcTQyQ05VSC1FVmdZWTdyYU1JZ3dXc05RSzMzc1RjNXV5TU9E?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387536909
-    },
-    {
-      "id": "news_SPORTS_SkubaljoiningMetsfor9years450MsourceMLBc",
-      "title": "Skubal joining Mets for 9 years, $450M (source) - MLB.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TVFgzbG9pbXI2TFpEY0ZXMng3SExBOFlXX0Y0OExEZWp4dmNLMU84UzE0MjgtU20zLWZobm5ZZVVHTGhqN1VtRG52MUFCaU9QNGkzbWFxTUkybUtlX1AzVw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387535409
-    },
-    {
-      "id": "news_SPORTS_HowEveryNebraskaOffensivePlayerGradedOut",
-      "title": "How Every Nebraska Offensive Player Graded Out Against Ohio State on PFF - Sports Illustrated",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUNVRVlIV2U4cjBXWXpnVDBwX2lXSVQ4MlIyUGw5T3Z5RUdnNm40MmRDSHBOQWFkZzNlZUlRaUFacUpkb19ISW5LQ2FBR3ctOUhqUjkxZDNrYnNnRHYtWGFleTBRaXZ2UUJmSnctMGhTTnpNSTV5bkpkN1VfLVZNX1A1cXJUVTgzTHkyYl9FX204Y3dGVEZsLUVxakZ2c1U?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387535409
-    },
-    {
-      "id": "news_SPORTS_TCUfiresSonnyDykesHornedFrogsmoveonfoury",
-      "title": "TCU fires Sonny Dykes: Horned Frogs move on, four years removed from CFP title game - CBS Sports",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeGh0b2xHYmJLNXRqRUtWOXRIdFBnd3ZsUWg5Z1lvNEwwcjFwOUk4RGxaNTl0dmE5ZUZvRDNxdWhnY08zQmNXWElNWldlemJIa1hDNDVnUEZfTFg5OXpsMzRVNkFibnc1WV9sanduY0FJOHRzb1ZVSE1R?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387535409
-    },
-    {
-      "id": "news_SPORTS_NFLAnytimeTouchdownScorerPlayerPropsSund",
-      "title": "NFL Anytime Touchdown Scorer Player Props: Sunday Picks for Week 11 - Action Network",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOG8zRGRUY29GbUpmLWtUX1FfdzVibjQ3RmJzdERyZlhMcUVNbUltZDZvV0Vyd0xBUmZHRVpncWRXZ0h6enE3X2l4LW52UmM2UzRqV1dJQ2x6Q0laR0JXYW5sMV9uSVNxbnRQUV8wWVh0UlprVzRFaW84X3dtelNsMVEzQ3RjMDYxeXBMZEphZlVUdW8?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387535409
-    },
-    {
-      "id": "news_TECHNOLOGY_GTA6PlayersKeepDiscoveringRidiculousNewW",
-      "title": "GTA 6 Players Keep Discovering Ridiculous New Ways To Steal Money - Polygon.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aMTNqTFJqWmhiN0tVbHZ4Z1BTSEVkRU5CQ0NCWWJkdFo5YndoOTVCd25WZmhFaEExOVlZX281Rl94X0dQcVYwQTk4TDVHbS0zc3d1NTRmdUlrc2hJUF93X3g1RmFmVGNvallxb2w1YVQ2WFUtcExnZg?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387533978
-    },
-    {
-      "id": "news_TECHNOLOGY_GTA6BombshellHusbandMeltsDownAfterWifeHi",
-      "title": "'GTA 6' Bombshell: Husband Melts Down After Wife Hid Her Role In Game For Years - Polygon.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FKWGlxNkZLUmJLZkVoSjV5eTUzN0lFN1VRcm9zM1kyOGgwbGp6aThXQmt0UkM0SEdXTlZJZ3FsaHNORTREbjNLaHp2QjhDbV9qOGNJMTNQb1dOR2Q5NE40VDFRdWJ6UGVZdFVBNTVRUGh2MUlNZTNNTzhOTHJlZXJiVkhlVW9ENUNyYUFFM2tBd2g2aURtVw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795387533978
     }
   ]
 }

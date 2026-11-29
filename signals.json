@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:04:57.271425+00:00",
+  "updated_at": "2026-11-29T01:59:24.914667+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_MajorMacBookAiroverhaulcouldlaunchnextye",
@@ -1520,6 +1520,17 @@
       "ts": 1788339079251
     },
     {
+      "id": "news_BUSINESS_TrumpbackedWorldLibertyFinancialblamesBi",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50% - CNBC",
+      "cat": "macro",
+      "heat": 9,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée; référence directe à un token/ticker.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917533988
+    },
+    {
       "id": "news_BUSINESS_TrumplinkedcryptotokenWLFIplunges50torec",
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows - CoinDesk",
       "cat": "macro",
@@ -2046,6 +2057,138 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_election crypto_Spainholdsearlygeneralelectionasrightwin",
+      "title": "Spain holds early general election as right-wing coalition eyes majority - Crypto Briefing",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (election crypto). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ3A0bHNxWGRfU3BCR2w1Q2tyV21oY2dMeEZtLVBNTVoycFZ1NEZrN0FUYXhWUVR2SGk3RFpWb3RUbWxoeEdtYmtIb0ttUnBpVkY1bXJ5cVdsaDlwMlVnb0RuSkVwVHMyOUZaLTIteHVER1N4UVJKOEJIWmo5Q1AteFdBYUFFeVRrS3IxQzVBU2laemJyaFlpMEhpVmlQbDN2MFE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917547815
+    },
+    {
+      "id": "news_SCIENCE_JamesWebbdiscoversanearlypristinegalaxyf",
+      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago - Science Daily",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aRjIwZld2TVc3Rm5MYjJ1dEFRUGlDcC1yX0FHTTVPZDdmVm5UZV9kMGtNOHp3SmJTVVdseFFEY2hLMEV1V0ZPRGkyOHpGdm1OTzRMSjc4T3FRYW5HZnhMQ3U0Q3AwcTh5M0s0bTNPVQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917536843
+    },
+    {
+      "id": "news_SPORTS_AliceRobinsonwinsKillingtongiantslalomMi",
+      "title": "Alice Robinson wins Killington giant slalom; Mikaela Shiffrin's best GS finish in nearly 3 years - NBC Sports",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3BHRldyaldkS3JXSThmb3NxaXVSWVVLZkZBSC11MTB6aDVwUUxYc2Fma1dVSjVZSTFTRFNMRUVYUkprZXF6bE1NeENTOUtzYzRnOFRMLWpTVGl0VkFWYkw1V1ZYRG9JUmNuaGdxQTRKc1lVVU8xcUotZ0NDMXJ0UVduMk8wanZVTFliWXRvR1FfODdrWUxLWl9YeHhiRE9lcG9veXFydXo?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917536132
+    },
+    {
+      "id": "news_SPORTS_AdrianMorejonsignswithBlueJaysTorontoadd",
+      "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports - CBS Sports",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNblgzSktyVzk0dkFMOXNkbV9JQTZ5Xy12U2oyOVN3LWcwLWNMSWJ0UmNWZVhPaFh5bDVkZWhVYUkwUkhZTVBWUEVHYk9tNVh1V3FoOXNIanZSeHZ1SjZGT2R3TWllNXNPNmlmU2p3VkR2RUVzRHVFc0dBaTUzVy1aZkVHYldtOWJn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917536132
+    },
+    {
+      "id": "news_SPORTS_KabayelvsHysaWorldchampionretainsheavywe",
+      "title": "Kabayel vs Hysa: World champion retains heavyweight title after injury to challenger - BBC",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3U2ZjbTBxQTJ6aFVwSzRtWTdScmJScGV3VVlTZXVNWmlVTFdvbklZZ3hjdGNtUjdKcWNteFk3ZE03VklOT3JwN0s5OEs2QmNiVWptMHd3MzJFNFdrTTdJQV8xd0hyQQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917536132
+    },
+    {
+      "id": "news_SPORTS_MetsaddingleftyrelieverVesiaon3yeardeals",
+      "title": "Mets adding lefty reliever Vesia on 3-year deal (sources) - MLB.com",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5d3d4alRubmZUZ1I2WmJxVG4tVHdJMXhwQ1packEtR3RDcU1OcS0waTFkSHJmWllCMG85clh3Zkh3aFVlYkdQd284bUpzcldPdkY3UjRXSFNQQzE3SEE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917536132
+    },
+    {
+      "id": "news_TECHNOLOGY_BestBuysBlackFridaydealsarentdoneyetando",
+      "title": "Best Buy’s Black Friday deals aren’t done yet — and on more than just TVs - CNN",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYURlVWQzakU1MHg4YmpuNUxKTXJHNzNnVG9BUzI3WmZSSXhvUHpfSmFmX25oV3FEMENUNGRwUVVMV3VLZGdiOUF2VFhDV1lMZnJwNXVPQ0hUN1UtZ0R3V1dFOC1pQS12MWRzVGtYWTFlVHpBU1VfM2ZJWWxWZmVEcWs3d2lJaW8?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917534692
+    },
+    {
+      "id": "news_BUSINESS_JensenHuangfacesCongressafterTrumpmadeth",
+      "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom - Fortune",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917533988
+    },
+    {
+      "id": "news_BUSINESS_ImanastronomerHereswhyElonMusksplannedon",
+      "title": "I'm an astronomer. Here's why Elon Musk's planned one million satellites could be a very bad idea - BBC Sky at Night Magazine",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (elon musk) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVVhUTRHaXpfMXp5Zi1DZTdCTVRCczVLZ3hzWjdfT0hCaEZOZjM4MEVEMlc0RHEzanF2NUlfa0NKZjFQQnhBWkhFbHRIYzZIdFBPTjVuTXdFazFGNUdZd291TnN5V0xZWm5YVU5sYjRzbFJYMnRxVFgyUXdqNjQ4M1g2enFRVlI4bHg3VjcyQjU1QUNYS1JxejJOMk1xZ1Y5OFpPa0x6cDY?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917533988
+    },
+    {
+      "id": "news_NATION_Trumphighlightsfloodingtomakecaseforgolf",
+      "title": "Trump highlights flooding to make case for golf course renovation - CNN",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTS3pHb3VnbnN6OHdZSWE2Y3pBbGZheXlaR00yOHJ1cTFTNGwxa3JLa3djU1g5OVdXVDVzNUE4VjdDTGVDc0oxdlQtcGVyb2Jld0tzTXBqeGpOUnFLWkVVMzIzckg0aXRwWV9aWjR1VjV0QVVMLWtDa3VuR1Y?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917533285
+    },
+    {
+      "id": "news_NATION_RepublicanshavetriednottobreakwithTrumpo",
+      "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - Politico",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917533285
+    },
+    {
+      "id": "news_NATION_TrumpGoonConfrontedOverCrusadeAgainstLat",
+      "title": "Trump Goon Confronted Over Crusade Against Late-Night Nemesis - The Daily Beast",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDlvcFU3bEJDeXcwbTE2RThwM2NkNFc4MzZvRUdQNzFXcU1fSGtqbS1ZQUo3RnM3bmlxdm1SaEZLYThuaHZIN3g0TW9iOFlJanNKa1EtRHNicWtCSDJrVGdPejY4UE5BZW1ZQ1lNZzQtLTZWajEwejAxWUJfajgzaXJwY2lVaWVla0lyNTlpSVVrYkJBOEhzeUpvLTJIbWV4bHZ5c0JmV0pUOU41dHpLQW96MExqc2NPYWp2ZHNWdEpNTFVI?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1795917533285
     },
     {
       "id": "news_gaming leak_PokémonWindsWavesGameplayLeakConfirmsFea",
@@ -5357,149 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1795437419206
-    },
-    {
-      "id": "news_WORLD_YemensHouthisclaimattacksonSaudioilrefin",
-      "title": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year - CNBC",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée; figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YeVVuSzlMa1Vza0JNYXpXbGw2emp5RndTVHplTzB1QllobEw0SW5Dc3VyTFhwMFJnMkpRSEJEZnhPOFFZYWZhckZXaUlKdTZPRzNyOGNzLWp0YUZDOHM4N0xZQWZHVm9zOHRPbXp1a040YUHSAXhBVV95cUxNcG02RV9VeGk3SG90SjhQdWEyTGd3RVdNRmw4YkZreEZmY2JHUU5nVGNBQklaSmFES0ppelA3UmZFVFVUdVF0RzlzdVBtWWF1emF1U3o1N0x4T25VRDVTMS1Od3BWZnhTVERFN0hJd1Bud1hHdkk3MnA?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795437418230
-    },
-    {
-      "id": "news_election crypto_TrumpBlamesMidtermsforFallingStocksThenT",
-      "title": "Trump Blames Midterms for Falling Stocks, Then Touts Post-Election Oil Drop - BeInCrypto",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (election crypto). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JcWFmRXlycG0zckVkNWhtY1J3dFBWMHRDMWdQbXFPUWloUzJ2TjBxLUJfSHdtcVc0UzFELUdjT1hDWUowM1FRdURYVjhXUUtFYzhsNXhSS2xDNWNjVXZSSktneFZUeTFDWjBWM0x3?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403517561
-    },
-    {
-      "id": "news_viral scandal internet_Ayearagothisscandalbecameaninternetsensa",
-      "title": "A year ago, this scandal became an internet sensation—and it’s still having repercussions today - blue News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (viral scandal internet). figure tier-10 (ye) mentionnée; mots-clés viraux: scandal.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOazFmb1RyZW5HbVVodVNLTWhKeHlKSmFOOF91a1B2ZERORWVFMWtyOE9MLTc3Q1RBbWZCWEk1MTYzUnJ2eldmWVVhcW1ZMkZteTN1NEwzS1V3VW1nZUo5aXVGUHc4VHhUeXJ0SjZDNV82dGZmTVVKcVlXRXFTenQ4cVBCZTNMcGJJZi15aTkwWmVvUmdnWWJIZ0dfcGZIcncxLVhfZV9QN1NzZDdEdFNCQXNwUTljMlhFLXZKMHNNWFo2X0FOZUtXRWtGc2NlWGRkZm0yX2tteEtCd0R3QVQzbVFWc0lhcldLMU5zc1lHWDg?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403514608
-    },
-    {
-      "id": "news_leaked footage internet_NewGTA6LeakFoundOnPhoneFourYearsLaterKot",
-      "title": "New GTA 6 Leak Found On Phone Four Years Later - Kotaku",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (leaked footage internet). figure tier-10 (ye) mentionnée; mots-clés viraux: leak.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVhJUGZobXZBN0FuX2tFTFNhVWh0MENyM1BEYkh1ZXMyU1Z5Qlp2NUd2ZDdndHBZeDRSaE1QU2t1UU8zd2Z5YVM3NWZHbl9HTVYweDMyWnlUd1g5TThEbzEteFgyVkE5eGpBU0V6d2xKNGpoVkFGeFltX0U2OFFHeHZ6TF9WeTV2SDRvYlAtdlNJTk1TWDBldVF3MmVyU2hqazgxQ0ZEcFYxOWo2ZTZqZw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403510997
-    },
-    {
-      "id": "news_SPORTS_MetsmakethebigsplashagreewithSkubalfor9y",
-      "title": "Mets make the big splash, agree with Skubal for 9 years, $450M (sources) - MLB.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TVFgzbG9pbXI2TFpEY0ZXMng3SExBOFlXX0Y0OExEZWp4dmNLMU84UzE0MjgtU20zLWZobm5ZZVVHTGhqN1VtRG52MUFCaU9QNGkzbWFxTUkybUtlX1AzVw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403506443
-    },
-    {
-      "id": "news_SPORTS_Week12FantasyFootballEarlyWaiverWirePick",
-      "title": "Week 12 Fantasy Football Early Waiver Wire Pickups: Justice Hill, Rams' wide receivers coming off bye among top adds - Yahoo Sports",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU1NCdUlOX2ZNWDJzQmRMS0NPbG94UGQ3bXZFSUxaVTlTazhxVGZmMXhtaW5kaTdXOVAybE14MGljaE1wel84RTh1cm4yVkIwRUpRY0U5dVlkX0FkcVdWSGVNNWQ3UnhKeXJOTG5QRWw1RERsdDRTLXhNSTJRN0VwcU5ldDhwNEhsd1dGNDZ1OXpJcy0wUGR6SmstSGVxdnljUWVYeWZEd2lrblNYczFnVU4yLXpiOUkxZnN5VV9CczVmbFg1dVdXdWJsWXVLU2hKb1BOR0VORWtpTTl0cUR3bGVMTGVtTmFUUnUzZm9GNTcyWTBxc2RkcElHSEQ1Zw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403506443
-    },
-    {
-      "id": "news_SPORTS_RobertSalehWeplayeddisgustingfootballonS",
-      "title": "Robert Saleh: We played disgusting football on Sunday - NBC Sports",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWUhRc1oxazZHX2w5cmppU2NucVVpQzVBQWZVQXhMSWhZLUVzMFBtTVJLaFNpOFl4UHNxTHJlNnhqSXRHTEUtUDVlY2dFYm41bnRXU2s1algzNWpvZkZ6Q1podmNCd0xpUEJ0THdQS2dWazFSLV9tYTBURUtnN1AxbXc0RldsZjUzbW5DM0QtSXZLejFCLVVPNjRicUZFZjZ3OElwN2tsWW1xcTl0R0tLME9GTl8?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403506443
-    },
-    {
-      "id": "news_SPORTS_FormerROYGilagreesto1yeardealwithTigerss",
-      "title": "Former ROY Gil agrees to 1-year deal with Tigers (source) - MLB.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02N1lfXzE5MktmRHI5SG1zSnV6V09pVy1vSzdaSUtJYlpTRnZRQ3V1a0IzOUZUQVlTd1pTTkViYllQUkxMOW95cjI2ejZWQ2c2MkNKRnZaUXrSAWRBVV95cUxQaFdmbktsQXlvZkp4NXRXM0l5dHJPbFVnRzZHY0QyN1FJQUZRaXJ5aE1hQW9SZGUyQVVfX0NzdjN2SXN2M3lSX1hNT0NOQ0JJdmNFYjNyd0VjOWlXLXpSRmtpR2pU?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403506443
-    },
-    {
-      "id": "news_TECHNOLOGY_GTA6OfficiallyBecomesOneoftheLowestRated",
-      "title": "GTA 6 Officially Becomes One of the Lowest-Rated Games of the Year - Comic Book Resources",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWnZtWjluT3Jpc1AtYUFWcG42RjFvVFpvZGlBU05MOEpGdmJPX09SNUk5OVp3dTVjRURGLWowSF9iVGpmSHd0T3FoSGp4Ym5mSnNEZlpyRm9jUEU1eUhuZnFydmFBR3NjRmR4ZUtEcFZCS1RhNmFqa3p2ZzBCcTlNT1VR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403504937
-    },
-    {
-      "id": "news_BUSINESS_Trumphoststhirdcryptogalaformemecoinamid",
-      "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1RnSFBRaGNTTWk4WUdpekprQ2pUSEViLXEyaUtneWxOSjZFZmxIWVJQZVUyd3hSMV9zdmtERk81UHZkUXZ5VDhFWFdQUi1obEhCbmdMQzg2WWR3Nld2Ni1WNGhHSjRtRWRhV2ZjOXRfMnpfVmVIYno4a3pFOUxHaXZVc2xrUEpZNTVj?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403504208
-    },
-    {
-      "id": "news_BUSINESS_WillCongresscapcreditcardinterestratesTr",
-      "title": "Will Congress cap credit card interest rates? Trump seeking bipartisan cooperation on the policy - WDSU",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjI1NHF4aDM2TEtwNzJxQk9NZXRlZDBUMzlUY2JvMjkzY2ZYQWR3VGtLM0ZvYlZYOUh6aldpUWdLcHRJa1JncXdPWUthYmRhSHRJOFZDQ1VmVWh0OG9KLXdPS012Wl9ZN25uRzFFdlcyUmI3VWpDSmpvb3ZLSDQycmRLYTU5MnhKV3NmcWFhelBObW00d2QxTWxpNG81aDJFa1VfSQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403504208
-    },
-    {
-      "id": "news_BUSINESS_DipBuyersHesitatetoStepInasNasdaq100Near",
-      "title": "Dip Buyers Hesitate to Step In as Nasdaq 100 Nears a Bear Market - Bloomberg.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHZubEhRQlFlOHctVERKbjNHYUJoS2ZpQk9FOEhoX1JMY2Z4LW1maVJ4OVBPRzJ1R213dW9nd0l6NmpxWXhxbDJfRHNXOVZwdHVtUk1YYjFDM2FDRUhQUElKaE5GeHlWUlBkV0RvNXhHLVloem9EUmZwdlZfeVZtN2VuQkptcGdHclBZQkhlV0tEbkxOODVqY1R4dm91azczNXBEMmpxUXNsY2J6UEVxRUpNYWUxZw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403504208
-    },
-    {
-      "id": "news_NATION_WithTrumpCareaProgressiveDemocratPlaysto",
-      "title": "With ‘TrumpCare,’ a Progressive Democrat Plays to the President’s Ego - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzR0dnZyLW9HRHU3cWtBNlhmakg1NGR4UEx6b3dKNHBnVVMwX1VtQjVITG9oa1Q5ZWdSV0RlOGRMVVlicHFjX0xRTHdOUGlDdVdVSzd0MTRndjQ2RjA3NkIzQzF5VzNuQ1Y3VEZSX2lqMGc0TVlwQjY0eUxtWWd2dmQ4YS0?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795403503492
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:06:08.887419+00:00",
+  "updated_at": "2026-11-30T22:25:51.034405+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_GTA6player100completesgamejustninedaysaf",
@@ -1531,6 +1531,17 @@
       "ts": 1788339079251
     },
     {
+      "id": "news_BUSINESS_TrumpfamilysWLFItokensinkstorecordlowami",
+      "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing - Financial Times",
+      "cat": "macro",
+      "heat": 9,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée; référence directe à un token/ticker.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmRCTkUwYmVpYzJxOUpNVGhMcEVKcjh6R2NzTXAyVDFKcUJqNk5McHZpbU82U0tFVWdUOThGZ3Z3eU0zc2tYZEtyTFVhSE9PdGFGOWc3RVJTZXN6UFhrcEJVMmN2N2dJdkRYZ2NzTVJCWlhfU3IxYzdENzNBVUZ4WmEzeEU?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077519268
+    },
+    {
       "id": "news_BUSINESS_TrumpbackedcryptotokentakesanotherdiveYa",
       "title": "Trump-backed crypto token takes another dive - Yahoo Finance",
       "cat": "macro",
@@ -2101,6 +2112,248 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_gaming leak_GTAVIPlayerCount39MPS5PlayersLeakSays438",
+      "title": "GTA VI Player Count: 39M PS5 Players, Leak Says 43.8M - shattered.io",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (gaming leak). figure tier-10 (ye) mentionnée; mots-clés viraux: leak.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0t3aF9JVTY0NExJemlHZTFHemwyWjRDdDFkY1BHYm5qWGtwSWVaZHBmWk1Rcm9BMUY5WVpGajlKejhzZVJkbDN1LUItenA3MUV1dXhudk9Ea1dPN21YSUJweHdCLXc1cmp2ZVVWNVBYVm5XLWQwUHJ6clpFMG9UUVd4OWxYUlB1LWFyYzlGSEF4dw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077538809
+    },
+    {
+      "id": "news_billionaire announcement_IndianoriginbillionaireNeilMehtawifeJash",
+      "title": "Indian-origin billionaire Neil Mehta, wife Jash announce $6 million donation to Trump Accounts for San Fr - The Times of India",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdG9ZOWJWWDBnTWh6ck0wekRaTXExUnMzMEQ2dnFBOHpYb2g1dlBSU0RLWXJYUUVvM3NBR0h4QVN3elNZcjhyd1owc21uY1ltTVhTdUo5VVItZ0l4YjlGNHJMbDVHTldFbXJsV1NrTldRTkZpb0NVTUxoNmh6dFZzcWdkZ1NENEhKakV2Q2FRbEV4RHRsX3htN2hJSHQyaXFlQ0ZSMGp0MDFFTEJpME03eUhvTVd0MUtZOVREYkFRcm1oX29xc3ZfNEZmbFUzWU9lZk5UMnR3QUpiUF9EVTFfWXJLU3RXVFpXQndMczJNLUowdGJfcTFaVE5Xb0Y3ODU3RnJQeGdzMW1ha1d5a2RQRkZQY0pTLWtYMGfSAZ8CQVVfeXFMT2t3M0FSUS1ibzVkam5UNXpTTmFvUUZHX1Q3eWZsYnlzbzlzcURxS1EycVdTT2d4ZDQ0UnlEa09tc0tkZFJsYVhuaFlOaFdKMTFCQzFMZFhpdHU4a0JWX0NqR0Z2Tl94OEdBOTVJLUMtTEZ3YTlxOWNCMnlJb1RSSTRudm5Oc2NhOTZpMHB5NUVQOFBpZE9XNF9sY2ZUMDJCd0pJV1FYa193TEpVUDlvSEdMdFQ5VFkwOEZHa0RFb3J6ZTRZV2h2eUFEZDlLSk9JOTI1a0R0ZXBTbFhHMGUwZGJDYmd6S212N28wakpaQk1QR0l0UFRuVW1wb3MyMlN1QTV1OVNRczJPUzFyS0dXbnVnNmpwQkZUdmxHMGpPTFE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077536574
+    },
+    {
+      "id": "news_election crypto_USDemocratsplaninquiryintoTrumpalliedtec",
+      "title": "US Democrats plan inquiry into Trump-allied tech and crypto billionaires - Harici",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (election crypto). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFhjdVlRZW5RRDdGVmpQLUFWYjMzY09RUWhHRXVqQlNZMTRzSzF0eFZDbnNlMmE0SHU0MWlKWXFudHpnb2R5UE16OC02M1k1VkRhajNUdUdPVVlNYzlyR2JaWkNzZ0tfMW1JWEZtMU5YTXF4ay1aZjQ1WjRsbmo2aDBzQzhNcXlGSUd0T3NpU3VJWEpPZTNVN01yY2FudE3SAZ8BQVVfeXFMTVRYY3VZUWVuUUQ3RlZqUC1BVmIzM2NPUVFoR0V1akJTWTE0c0sxdHhWQ25zZTJhNEh1NDFpSllxbnR6Z29keVBNejgtNjNZNVZEYWozVHVHT1VZTWM5ckdiWlpDc2dLXzFtSVhGbTFOWE1xeGstWmY0NVo0bG5qNmgwc0M4TXF5RklHdE9zaVN1SVhKT2UzVTdNcmNhbnRN?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077533431
+    },
+    {
+      "id": "news_rug pull crypto_InvestorsinTrumpsCryptoCoinAreNowScrewed",
+      "title": "Investors in Trump’s Crypto Coin Are Now Screwed Beyond Belief - Futurism",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (rug pull crypto). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWU5GQURRcFBwNnFyOE1ibnVRbXExd2F2aks0aFU0Ql84STRfVGQ5SF9GSEV5WUFBRnlWVzZzQnRmYktoQ1VrdzlnaklFVjJybndQbVJmQkEzTng3WVRQN2Npb216LUx1bWRkazdTU21nZ3JuZWlTcVBKZHV1TUZxRjJzS2JzNk0?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077529162
+    },
+    {
+      "id": "news_own cryptocurrency launch_Trumpmademoneyoffhismemecoindiditsinvest",
+      "title": "Trump made money off his meme coin, did its investors? - ABC News & Headlines – Australian Broadcasting Corporation",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (own cryptocurrency launch). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ3NOT0hTUzlrSkU2bFFqcVZ1TThLc0RJTkFzN2pFczVJS3ZYWjliZjdFOVJGcEdrekJYOHV4WVJDM0Vzd3ZVYS1jTnplb3IzekpvLTVXQjVLSWJsWUk5elVuVjF2NXNIcVU2bWtnWngyVWI2V295MDc5VDN3M19uWVFUZ1V6cU4zSkFDNnNQQzhtMWlKUUF6RUVaTnVSdW1nSmNhSm1n?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077527981
+    },
+    {
+      "id": "news_HEALTH_Healthyeatinghasntchangedmuchin25yearsHe",
+      "title": "‘Healthy’ eating hasn’t changed much in 25 years. Here’s why. - The Washington Post",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFcwTTJzNEtfZDV1MzFqSUNOTXFMajlJcmFGR21SMjVST2Y0MmRnb1hHYlNvZ21sMlAxaEltUXRxTUo5NzZlWV9NaXVCaDlFRFJtaXNpVGYtd1lDLXpjcWNvQmVMYU43QWt5QmdRdjlBWTVCd1Y5ZzFvN0szaF9ZLUdPd2RhX1R4bGxaQmk0bGY2VnNyNEZHODRDc05jei1wSjFXTGluMEU?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077522839
+    },
+    {
+      "id": "news_SCIENCE_After27yearsinspaceNASAtoshutdownsatelli",
+      "title": "After 27 years in space, NASA to shut down satellite that helped South African researchers access 30TB of Earth data - Business Insider Africa",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbXdVMG84NHBXM2JuLUpkNHRhVERlaE5xU0hLRXBxMmVnLXpvR1ZLeW4zZ21ZVVVpaUJYRHNsQnFOM1hmZXRUVzNiOXRXc0ZZN2NTbWUwcDkzUlc5V3RtQ093X2dNTTZaYVNiRFN6WVYxRlc4eWdiS3lVbGc4SUp6WXJYQ0VCclhmTnYwdEpCWlI3ZXFuZGd4Nk16OGhIR0c2RVFickxtQUJ1UThDMzVVQVVGYWQ0WW1xU0FJU2JDQXpHcXVQV0JkaUN0LWUzZXM?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077522149
+    },
+    {
+      "id": "news_SPORTS_KnickswontvisitWhiteHouseDonaldTrumpinDe",
+      "title": "Knicks won’t visit White House, Donald Trump in December to celebrate title: Sources - The Athletic - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQnl1d1JZNFljN0EyN2E0c2E5V3ZZc0h4bzdOQmROV0F1bFAwX3BxbGUteGFQVFg5ZTZmcTNWcDVWRWJPYnVha1RrMTdORjVNbmE2Sm5DQnFnWHJYWV9vakl6a2tTYU1aWDZLVXhIZy04d2RFSkFYYmxCTnUwd1ZYMVd4SWdXT3k0Z0JqU3k4MU1Jcm5CUzhtQnBOVlc5RTlCWE1xOTVR?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077521349
+    },
+    {
+      "id": "news_SPORTS_AsalarycapshorterseasonsandMondaysoffAlo",
+      "title": "A salary cap, shorter seasons and Mondays off: A look at key proposals as MLB and players negotiate - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkpiT0lLdVVBdnAyenVNc0NseVVEeXpvSDBOdl85MDZDNVVnVnR5QUN5a041UkctdTJ3T19Cd1ZnX3puT2Jwa3AzMzFHZ3ZzRWQyUnF5Qkg3OVI1SlROa1hFa05VdmJzS0tvenBUbU9mTTZmLUpLVURQV280V1gyNU9ta2ZDdmhI?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077521349
+    },
+    {
+      "id": "news_ENTERTAINMENT_ForbesIsRevealingIts202730Under30ClassAl",
+      "title": "Forbes Is Revealing Its 2027 30 Under 30 Class All Week — And This Year’s Cohort Is The Highest-Funded Yet - Forbes",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRk9hQVg4bnh5VmJZajJtX1diWHlsTFZmTHprcjV6anNobDZ6Qlc4c2N2OGVxS0VCdThMLTJvR1FYTEFnaUc2SU52TU1ya0xWOW9Mcy1lZ213STJJeXpEdExjN0RzWVZSTGdXWjRDZWRfNUc0T1lDdnVxbDRjbk14Sm1pdTNQZko3VE93R2N5LVNNUk12bHQxNW15T0l3QURXbENHN0owTEh6alIxLTN6ajlybkNJMTdMNFVwbWxvUkE0cy15LWVnZm5zR2VNaGcycWYtUWtDZnhISm4tb1lxN1Vudw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077520656
+    },
+    {
+      "id": "news_BUSINESS_NvidiapressuredtoreleaseTrumptranscriptb",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang - Ars Technica",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE1zTHU1VHowQnZ4bWg4YU1qeEVzUnFoNEVPRE5GZnVvQ182bXJGVzFKeDFpQ0F2U3VtWjlYYnZjc2JFTzRGRHBlNG9mMTdIc1FZZmsyRkg5M01QYmNoTGx1aER1YUVQTmVSRzR1U1RLTW9rMVZZcmw1cHY2Sk1ucUxVSHRtOXlzcjlBTUpMLTZkWVhfLW03NWFXVVFXLWVwM2NISFpRdFV4bVM0dzJOSEZ1d25seWxLRnVsUUZn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077519268
+    },
+    {
+      "id": "news_BUSINESS_MichaelDellsaysover90ofTrumpAccountshehe",
+      "title": "Michael Dell says over 90% of Trump Accounts he helped fund are unclaimed. Here's how to claim one. - CBS News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZejI5N1RDN1JuNHJ3SnNneTlSYWg4MXA4Nnc0NElPQTlnb3JYY3lJSHpvWG9fcm05bld5MlN3U0l6RzVZdG5Rb3FITTAxTDR2TW91YUhJLUZhczFXQk1IZXZRam5uQ1k1S0RySHY3a2MwaE1ELXc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077519268
+    },
+    {
+      "id": "news_BUSINESS_10yearTreasuryyieldsteadyonfinalNovember",
+      "title": "10-year Treasury yield steady on final November trading day as markets await jobs data - CNBC",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUG1KVlh2UkduSjB5X0oxX1BkeUVibXota292a2FDY1Q3aEYtM3RFQkxCRkVvcHNaWmNZNlM2aWp0ZzRxSHFianBiY1h4WlMwaXc5UnhtZUZ5T0l4U1RzdjNkWnRTNGNZUWNTcXRxd9IBdEFVX3lxTE0tXy13MV9RR1RzUTJQN1lwbUh4eWxKT3lWdW5FaGYzNVhMNEZPb0FFYnlxOHhpSTdXbGNXNVY3djVoNjUwbU1FNy1RUkFzY3NDTVhQeEk5X0dfVXgxaGppa2htX2xZZzc5MTAxQTItd0d1bHE1?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077519268
+    },
+    {
+      "id": "news_BUSINESS_TrumpFamilysTiestoNvidiaDrawQuestionsand",
+      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077519268
+    },
+    {
+      "id": "news_BUSINESS_Nvidiasaysmorethan200000GPUstobedeployed",
+      "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030 - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077519268
+    },
+    {
+      "id": "news_NATION_MelaniaTrumpcoverstheWhiteHouseinbloomsf",
+      "title": "Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée; figure tier-10 (melania) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVZhbmRPLTFJNDV3dzRRNlhiZ0hlcWpCRDdzVy1iQWxrZnlQMGV3MjVrTUJVNEw0NHZLUjlPSmNvYzcyWTFDd2Q5VzNtRm1iV3ROcWNCTlNxT2JWZnVXbDlsRGdERXJNMzFjNnV6MWVmMGF0enYxOGR0VEp1TDN6YXpaRldpVmNTLURZeHJRNVczWFViZzZIQWJyS0kzdU9KSmFtdUlWVV85UGUzUXc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077518568
+    },
+    {
+      "id": "news_NATION_TheseRepublicanswanttobeTrumpsdefactodef",
+      "title": "These Republicans want to be Trump’s de facto defense attorney in the House - Politico",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3FHcjUzTHNOQ05FbGNpMlN6SGp0VmVjVDdnbExJM0plNWQyMTNZam5zZ1VWSnZpVnlzZ084alFuUWU0V2prUVMtbmhGbDRSX2s4RE93MFZQbDd1NzBJbzhHdzgtU3dIN0ZUalRzX2s0S1hfbVZpNEJMblVBempuNko2WVFjSjJ6?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077518568
+    },
+    {
+      "id": "news_NATION_TrumpsayshedoesntsupportanIsraelistrikeo",
+      "title": "Trump says he doesn’t support an Israeli strike on Iran until new government in place - The Times of Israel",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3hwQm9CXzRsOGwtSlJFUHNjTEUwa1FTbW1zNlhpU043TTRUYnVfektoVUlZUklSbXdKM0REc0ZJVDFOZDJ2WDB6T3NLMkNkQmhfZVJvVjRrb1BnZl93UEcwR04xdWhtMHFQcFZOYUt3dWtTQnBydndtdzBaOEV4SmVJRkpKRXhZZnBQYVdMdVNiS0hmWC1BTl8xTV82RzNYOFZSQ0JLbllldDFnS1Z2WlZTSnJid9IBuwFBVV95cUxNS29SQmlPSXRYOGMtTWI5X3lLTG5lLTlwbnpIV3c0VXpQQW00VUI5UmdRU0FHMVd4V3lZZDRvQWplUDJsbHlILTN2T3lVekJmX2RxUzhOSGZRcmM5Y2NWVk1EdkRmZkx1R0ltRnRHWGFrYVM4SDNCZ29kSnJUbU9jOGxGa29EaF83TnNxRk8zMVdDUkJ0TVp2YlNTSXNFSk4yc0lMc3VTNWVKc1FpajVpUGJSODlBY1FVbjRJ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077518568
+    },
+    {
+      "id": "news_NATION_ShockerScottJenningstellsRepublicanstore",
+      "title": "Shocker! Scott Jennings tells Republicans to resign from Trump admin - The Hill",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa052ejBJUkhGZ0xyM28yTll2YWRueGphbTZpM2pYYjJualQ0WFAwdzJRSE5DTU5fWUdUdExpMF9QcktIeVlaNXdValdQcjZnbTJqVElZWGhiYTBGSUFPZG5jSFZSRDlmZ1BVZFJFSWxmVFRZVDJvSUpqWlNwRzF4MUFsQkVFWkV60gGOAUFVX3lxTE00NjVQX2xlcll5UUljZGctcVJ2RER4Z1JjWUlTWVR1WGNKY1dQNUE5dXZmR3p2S0JfR1dvYzhiUVNkVTRMNENQOXhyaVBRc1RfeGI2UFh1eG05RWJodGdFS3pCLXNGM2RrZV9CU3NhenlWa2xpTThzWjdYTGdoNllLbkRfT1lWb2gxQk1Wbmc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077518568
+    },
+    {
+      "id": "news_WORLD_BoardofPeaceofficialsduetobriefTrumponGa",
+      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force - Al Jazeera",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaEV6aXlldTRQZzdyNXFSTDcyb2RLS2hydUtXa1lnYTF6bUFWc3pxUmlOOUl1M3pwMlNNenRBemd1TGZXb3ZWbWFGZ0pHVE0yQWEyWjUwSnpaVHc5dzAxNEhvNXdrOHYzRi1HWWtZNzcxb1ZFVmxDTGlXbmE5NlJCaS1GNUpYOU94cHdoaGdxNWJWbDBXNDNCQVdZa2xZRkFJSlBKeEZuQdIBrAFBVV95cUxQajV4U0hKY3Z6YkY3SHJBaDcxSzRUdzdzLXFOZWNvZ3REcXNRRDZzaVF1UlFLZ01zdnAzZGJ5TmNUWDljYzlDcVVCMmozMFZZdnlNenFiRFFZWXZ2R29RY2RodmRQa3pBc3R2MnBGOEtsRE92UnczX0dKeUcwd0lKSVJrOTdfUEs2dGNMZUU0a2hBakxQb01DeVg3Szg3eDZ3Uk1qWXVHcF9GcjB4?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077517879
+    },
+    {
+      "id": "news_WORLD_SarkozyfirstexheadofanEUstateeverimpriso",
+      "title": "Sarkozy, first ex-head of an EU state ever imprisoned, fails to overturn 5-year term in Libya case - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXFwLTY2aHA3aWNTN1c0TkhNa3E1VzNmYUZ0NEk0bGIzNko4ajdBalhYZDh6d0dwWHFzajFLZGIxR3dpTDBXRW1HVUtXUkZNYnViVU5aaU5HUmdJTmNJaWRuWVpfYmdIM1dnc0tteHE1TEFMdTFxM21JVzRQdDM3SVd2Wm51SlQ1UnNPQklpUU84Z0tpOVNhc3dLM2h5WW8?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077517879
+    },
+    {
+      "id": "news_WORLD_JPMorganBarclaysLeftFailedCOPEyeingSigni",
+      "title": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities - Bloomberg.com",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796077517879
     },
     {
       "id": "news_gaming leak_DominatingGTA6PS5playercountleaksfromPSN",
@@ -5247,259 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1795552675375
-    },
-    {
-      "id": "news_WORLD_TrumpadministrationteesuptariffhikesonEU",
-      "title": "Trump administration tees up tariff hikes on EU, China, others - Politico",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHdmanQya1ZpbmtJaGc1SHh1NFItcHdxWXlLX2VGZG9NLUlDeV9RYWRVek5GWVlxdXpfNFRmRmlLMnpBZl9fWDVmTkx4ZFd0TnlGanhsbFA1XzJ3SjM3di1wMFl0MzREQ1RYWGJ5SDAtbmVYNm01YllCS29qN0ZfenB2N05OVXoxNVJFX1oxRkV1TFIwZ2U1RA?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795552675375
-    },
-    {
-      "id": "news_WORLD_YemensHouthisTakeSecondSwipeatTallestTow",
-      "title": "Yemen’s Houthis Take Second Swipe at Tallest Tower in Saudi Capital - WSJ",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjZVLVU3RnVMWXdvYUpUUkdTcVVCTjVvdkR1NG12eUNYalM5bTJVbVFndmFEZ2d1UGhUeEROM2lMcTRuMHBQQmh6amtpaWJIc0k1aHdBMEZvRUNEUndCYWJZZnIxS0x0OFNuRmgxMl90VEZKVVVwZVB2d0swTmpyQjdaejluSXRVeGNrVEMzU21zMkhIT21uSWNvM0cza1RYdkFDeW9OdVNIdGhtcW1PRTJmUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795552675375
-    },
-    {
-      "id": "news_gaming leak_BritishHackerJailedSevenYearsOverGTAVILe",
-      "title": "British Hacker Jailed Seven Years Over GTA VI Leak, Cyberattacks On Major Companies - TVC News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (gaming leak). figure tier-10 (ye) mentionnée; mots-clés viraux: leak, hack.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWZaSERIdExUR2xnc1lGWG9vM2swWE9rRUdSYy02RWdDSi01cWsxUDhpN3ZNeXk3YmR1MW1pSzdDNjl0QS03WHdfWFlJcG5EWXZsbXJrdXZaNUpCTXZwSmQtbDZYSEcyQ3FHWGV3cW5JVUJkRkhScGgydkVNTDVmYnJ5SnFYQXVUaEd5UDN4MGpKWjhhSnA2ZjhrYk81cU5mTzIxblJBTFNRUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514819365
-    },
-    {
-      "id": "news_billionaire announcement_TrumpAccountsUpdateBillionaireGives100to",
-      "title": "Trump Accounts Update: Billionaire Gives $100 to 60,000 Children - Newsweek",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (billionaire announcement). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUU1QTktiMmZHR3R1VDN5Q3VrNmNxaVU4SFFTQ3d4dDllNmc1c1p4Q1UzbkxtUWZyTHFIOEtJUWdubDFvMnp0eER2M3VTbUo0NmlyamVodk5idC02b3VGTGdSSnJFMUZlTmk0SjRVYUtUMDM2R1FZMkQwMzRmMXp0QTRGelJVZWMxZWJUNk42ZEFUc3lsejlkOWJPMA?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514817234
-    },
-    {
-      "id": "news_HEALTH_WhyIdontalwaystellpotentialemployersImdy",
-      "title": "Why I don't always tell potential employers I'm dyslexic - BBC",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jTXljMFpUUUFCaHJNZ2otSUo5eTV3M19yUVNpanVaUTd0UFlyRzEwaFYyVnFHY0ZMQlZyVVR5SHFScVhmUl96WHV5bHd3QkRiWTFJNE85a2N3R1E?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514803680
-    },
-    {
-      "id": "news_SCIENCE_Webbfindsevidencestarslayersmayhavemerge",
-      "title": "Webb finds evidence star's layers may have merged just hours before Cas A supernova - Phys.org",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtQVc1YkhqdUYySmtHUFh2cVU4UGNpOHhxem93SXAwUlBRQ0xyYkZjaERMMlFWWFpKelNtWmZ5YzJpckgzWld2cWJISGdoTGl1UFFfY1MtQWdYRWpSeUpFWjUtbjhhaWtkWndtSzlIWW9sVVhsSUE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514802898
-    },
-    {
-      "id": "news_SPORTS_CubssignTrevorRogerstomultiyeardealBleed",
-      "title": "Cubs sign Trevor Rogers to multi-year deal - Bleed Cubbie Blue",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzFKTTBaQm9aR1g3bGN3eVZ5NDIzSWs1VWdkNW5oUkxVQ1BIbEZCWlBSb2NjOElMY0VLUGhObTgzelBkU2lRcmZMdWVNRUZGNk9UejA5NWw2aU1TbExLNjFsbU9TNDFodXNaLTFzdXJ4ajNNMGJGNjVjbFRib0t3aGg3X0Y3MEFhLWZkYWJEUnZMZXRmOEtOVG9HWjRMMTJq?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514802128
-    },
-    {
-      "id": "news_SPORTS_SteelersreceiverDKMetcalfdeniestryingtop",
-      "title": "Steelers receiver DK Metcalf denies trying to poke Eagles’ Cooper DeJean in the eye, won’t face suspension from NFL - TribLIVE.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWZ0RlVBS3dyeGU4aEFBajZpdkRwMl91MUdlWmdWX0dLazZxRWliRC1vdTZpOHVSNTZDd25OR2ZYd3ZNNWo4NWZ4MThPYnVxTktia28zbk9oNVZucTJ3QVVCMS1NVmlUSUFjWndWOGVONW1vNWFack9wSGZDS29wd1lCcmVkaHBoQk9kd0ktLWNXbXY4Q2V4ZUQxcDR6dldKS1Q4cGhWR0dwX2dTN3JUM0lnNWk?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514802128
-    },
-    {
-      "id": "news_ENTERTAINMENT_ActressZosiaMametDivesIntoFamousDadsProT",
-      "title": "Actress Zosia Mamet Dives Into Famous Dad's Pro-Trump Views - TMZ",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdW43N3NPMlFjc0lnZWFFLWJkNHVQNHc1VFNUX0FNTUlLRlJIblhWUnE3Uk1QTlNFNV91LUtBTkRkVk5uTHBucGo1aFl3LU15SjMxSGhsV3VDM2FXRW94TW9udy1IVkM5VkEwOWh5ZGFxNkhPb3pDVUpNRWZ6Yjl4Zmx5S1Y?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514801270
-    },
-    {
-      "id": "news_TECHNOLOGY_Ladybirdthefirstnewbrowserengineinyearsi",
-      "title": "Ladybird, the first new browser engine in years, is now available to test - The Verge",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdmszMm5kRVpkclQzX0dVaDZzd3l6TXNsVWlET1c2dUkzYll0ZjBDdEZQN2stbGMwQ0VpVHJJMkRKcVhjTmNQZVhldllpalY1UW9tMnBJaEJMTXFrTWEtNnFwUk80Y1BOWUF0WTk2VFBrWVVrZzhwVVJWT3JuSExVQWZYTTMtODlm?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514800488
-    },
-    {
-      "id": "news_BUSINESS_TrumpadministrationblacklistsMegaspeedke",
-      "title": "Trump administration blacklists Megaspeed, key firm in Nvidia scandal - The Washington Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée; mots-clés viraux: scandal.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmlyVWhMSk5veUZMcWQ5dlRSRGdwenl3TnBpeER3cVVwYzVoellWQ08xX3ZfaHZUaXV1bVVaLVltVUxGZkhVTkw5cExBQVRobjZwR1dDeTZIZk52cmNQanQ3V1luc0tZN2RWa3g0QTFBV3NVaUZEWlhUSXhxZVJYMFJEdlVvenZ0QndCUm9WcXJGdGlXYlJJemhPcXFRWXdUcV9aZjNJXzg4UWpZQXA0NjFaRE44NHFnZTBr?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514799418
-    },
-    {
-      "id": "news_BUSINESS_ScoopThanksgivingairtravelexpectedtohit1",
-      "title": "Scoop: Thanksgiving air travel expected to hit 16-year high - Axios",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XWjJRWUhRZnJFOXJzOGt4S3RPM1VxXzlkdERpN2tUTEppMmlXTndYNGlTdjRfeW5xRW9zdDVselRETGlfMkxqbkdWRzYzZ3VRWWhabVdqVGhZY0Q1QmVnNEJ5V04ybWRUaGszMFdyMTI4Y2tQWUZia2xYdjk?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514799418
-    },
-    {
-      "id": "news_BUSINESS_TheyattendedTrumpscontroversialmemecoind",
-      "title": "They attended Trump’s controversial meme coin dinner. It didn’t go well - NPR",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2FndXdIc2JxclZZMU12YWhhZWhNaURLMUROUlRIbjU5WVkxNDZCdEIzbjQ2bjBUeklDRzJnYnBQMDlhZk1iX0J0dElpanQyakNjNUpVUTJUNXF4RExKS0hZUnVLNUpLNFJZMXVkZUd6VTA3UnZWa0lXdlJ6ekFZLXJUZXlNNlFISnlVM1dYVWlEb08wZmZvWGdqQzVVeUlmazQyZlR5M2R4NjhkckxzTzhLUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514799418
-    },
-    {
-      "id": "news_BUSINESS_CrowdStrikeReportsThirdQuarterFiscalYear",
-      "title": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results - CrowdStrike",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNEJZUE0yX0liZUI4VjVDVEtUMHUyR19DWXI5d01LNmVETUlnamxKODBRelNLaFE1TGdmNlRBbVR3eXVZQkxEbFdPYzFDWmJNVUVXZDlTaGd3TDFuYWNYQWkwNG9BVVdIcm5JYzdqVDR2Z2loN1AyVGVwemtxN09xalc1dkVUTWsyWmdzRll3TTJzMkVfZ1VURXQ0UDJNbnF1eTh5NGhmUzlDeG9Rd1Bud1JqUHJ3N29VQ2tscGtmR0o?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514799418
-    },
-    {
-      "id": "news_BUSINESS_Trumpmadeupto15mnonNvidiasharesafterHuan",
-      "title": "Trump made up to $15mn on Nvidia shares after Huang’s return - Financial Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOTVXN3ZnNk1vM0tIYXhEUmJBdXdLVjAyRFhldGZxTk5MQ2dZSk1MS2N1dUZDQXZDcExvY281Sm85clMzUlNtcV9TS29pSURsclE3R3N4VVpTTGZtR294MzhSVmU4VE13dmF5cGEzR3d6WWFRa0wzTU11cXltX3dUZUlVdTY?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514799418
-    },
-    {
-      "id": "news_BUSINESS_TrumpAdministrationApprovedSaleof580000N",
-      "title": "Trump Administration Approved Sale of 580,000 Nvidia AI Chips to Chinese Military-Linked Companies for a Cut of Revenue - Yahoo",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOblhqVkt3aDV2aTktV011RFFKUEQzVlhQQ3o0SWtFVV9uc01EV1NUMERjY3dyLVZRS3dQd015OHVfTmxYVUdLaWJyRHBmYXkzUE5Wb1UwYWZFUFR0d2Nhc3lORzhmYlVsVHczSmowT0xodU9veERxVHp3TUZOaFh0OHdCUEl3aWtjWURQYVVxZkVVS0ROb19nZlpXamxELUE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514799418
-    },
-    {
-      "id": "news_NATION_TrumptoldtheArmytopausethedetonationof95",
-      "title": "Trump told the Army to pause the detonation of 9,500 pounds of lead azide in Iowa. Here's what to know - PBS",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV01BanduWXlNQWlDV2Y3R3lJSnB6Y2RfZnlDbEVHV291YVNlbzBWdXI3Y0JDbDZZVkFhMFRpeHFNSDRZYkJoQU5XUTF6cWtCcldOc3VSS3MxNVBBWlRpZkZnbk9MNXhEMVFNSUIwSFQwbFRMSmRHYVZTRWJlTHlZMGJjZkVybzd5cEh1QXByZDVEZEs5YjZJX1FDc19TeFc0UFlaOFNJY1RvYVFvTk16Um0wa3dRU0JVbUU2bjNvM1QzMy1tN2dsdUE3bTl6dzZv?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514798586
-    },
-    {
-      "id": "news_NATION_Trumpurgesjusticedepartmenttospeedupfede",
-      "title": "Trump urges justice department to speed up federal executions in dig at Gavin Newsom - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0lwQU5oWVdPN04wdU0tdzhxdGs1dVF0VGQ0T2Q5WEJRcXBjLVlsTFJWQUhCdTJPc0g2YkVLb3JsbV9ZZUFCTDJFRkhkOFhITDNDVnJfdGc0TkxuZUdvVnQ4U0E1cG5kOTdhamlfdk1lMDFubVRqZXJDV3NzMEo5OWI0NEM3cTVoVmtIU1FPZkFhQjVZWHl5OF91QTI4UUpSVTRCc0p4QQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514798586
-    },
-    {
-      "id": "news_NATION_AppealscourtrenewsTrumpbidforfederaljuri",
-      "title": "Appeals court renews Trump bid for federal jurisdiction in hush-money case - Al Jazeera",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2huVkxybGtyUGRRSUFrOS1MZVFxNDBTenZFU3U2MGlFVmRKN1YzTGhjcFNJUElmSmdVWmVfUFVIVkRsaDZ1UjVuUUY2bWVablJJNnJqM1FKQjhBa3RoUFJmSnNXN05ITVlzbV9wamQzRHVwSGtHNUJ1Ym9mNDdjM3pzZk1NdkNtcGtGd29tRGs3ZXdBMld4eExIeldMLU1QN3VQUG8wMDZ5VzRjeVk4SlJGUWlvd3PSAbwBQVVfeXFMTTRwQ3kwTE16VVZXS2RQMkQ1cDJ1dnoyM2RYMjhwemsyQ3RNNFdGUDhQS0l3dVM5UkNKMVQ4SXRHT2pneGhBS0lRSy1GUlJFSkVkUUlvbkdoWlNZQ05rS0NuNkhrSlREX2pOaV9YQkxJSjBnVExqaVBJVDhIc1hHM3ZxbTBYVDFCaUdSNFNxNmN0dDcyLTBmQzBGY2t4Rk8yOVNwOC0zWGdrYlB1WFBEMWpxcW96S28zLUlOa24?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514798586
-    },
-    {
-      "id": "news_NATION_MamdanijoinscitiesinsuingtoblockTrumpsho",
-      "title": "Mamdani joins cities in suing to block Trump’s housing rule for mixed-status families - Politico",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNGx0RFFieXdyeE83RFlERWZ4UFJfZVQtdGpZMXRSaEU3ZDItLXBiQWJlTE1NQVN2RklzelEzQ0JSbGdjdDY2V1lHTnNrcDM3ZlNMQXktZVctRFE3Tk5RM2c3RG00R2Y3RFFsdXNZcHpPSzJ5eEdZdnAtWWtNWGVLWVE4cVBRc0RnN055UGhnNDNNV0VKNlQ4MzNSZko0Q01QSGtDM3JqRWZ0cTBhWU5xUEVDSkFlLTBXMU1mUVJ6OXZpNTJUajV4bUoxb1pkR1U?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514798586
-    },
-    {
-      "id": "news_NATION_TrumpsignsbilltorenameSocialSecurityclai",
-      "title": "Trump signs bill to rename Social Security claiming ages - NewsNation",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUNBM2l5X2hMbWtleUdLUjJuLUZkdDZXUHFhWDFRelhkNWpaS091UV8yTVoyQXZFb3UzY2FSS2E2VmhqX2RUOHVjNnlndkU0OFp6aHppcTFFbGJjSVhZSWdfSHpPa3R2V1NzRlA0WjNETFZpdjZPU2lkWFFuelBKX3dnVHg3UHlZODdINdIBkgFBVV95cUxQVGxWZkNQN3pCR2NTUXJtZ0J6cTVjVHlWdzVFdUllU3Nudnhvck5mdW5ZaWo1VUVyUVlyTG01QUpkaFJiWFFESjNLTl9aM3RJR0dPdzFjcEd4MEdYY0lqMWgwMmZUZ2lpX3NrN1hWUmthbTRZdG5sb25fQzE0ZHZNbGRBQ3E3TkJUdlFqSVM0dTEzUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514798586
-    },
-    {
-      "id": "news_WORLD_ColombiaMarks10YearsSinceFARCPeaceDealIn",
-      "title": "Colombia Marks 10 Years Since FARC Peace Deal: In Photos - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQlVQeENKbG40bHlSbEJPTmZIYmg2eElReEdHQV95b0JHRzRDLUdTMnFweW1KU2dVQUtlY2cxTkpJTzN3YW96Q2hvbmZYak9UZmNXNGJhYWhGOVRsdTBtQWxMUE9iajBKQjc5WHZ4VHRFRXNuNF9oeGVObFczTnE1c21HZ1pIZw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514797821
-    },
-    {
-      "id": "news_WORLD_BrusselsAirportCancelsAllFlightsasSkeyes",
-      "title": "Brussels Airport Cancels All Flights as Skeyes Shuts Belgian Airspace - MiGFlug",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDRHWFpfNkpNSnA2QlFNLWtEVzQtTzBWTnRtVDJfMnU4bVlwZ2hObHJ3QnRkN25fMURIb1M1cnRyQ2tnbkxwVDVuV2d6QjRtUWdmM2xmTVJHci1mLWhORmFfei1KN1d1NEp0T1lTaGdETm15d3JMVUYwUktMQmFYN204TlhqOEh3TXhkcXdZRlRNZTRtTXpQZUw1X3ZpT1lRcWhCWTZRVEg?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1795514797821
     }
   ]
 }

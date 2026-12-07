@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:55:18.959626+00:00",
+  "updated_at": "2026-12-07T00:51:47.189759+00:00",
   "signals": [
     {
       "id": "news_WORLD_YemenSaudicoalitionlaunchesoperationagai",
@@ -2167,6 +2167,83 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_SCIENCE_RareTexasbisonjumpshowsSouthernPlainshun",
+      "title": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years - Phys.org",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12bEs1MmgxZXBHaWNMb183OG1jYmpxQXdUUzdYazBMN1YtQkZKS2NyVDZDdjA4Y3lDRi01bDdQWGI1SFRWUVQ2S0ZCY21aQmU2MEFrZm5RX2d4T1RpR3J3d255NDRLSWF4UGhld3hZYzRGcGR3SGc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796604679663
+    },
+    {
+      "id": "news_BUSINESS_TrumpSnapsAtOneOfHisFavouritePressTarget",
+      "title": "Trump Snaps At One Of His Favourite Press Targets In Bizarre Exchange - HuffPost UK",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzFVeUVGQTJadHpkRkE5SGIxcnh3Ql9yOWV2V2VONUIycjA4dUxoR08zZWdrbzVYTng0VmVXWVRuR1M5cF9BLUc1WTd1d0o0Ykl4YXJLaXQyc3VqeVJ4LXFxOGVOWHY4R01XOGtoOGFVRUw0ajQ5eGRJYjdmaW1fdXZaYS1mSGFZajlHMU4yLVMyR0c3TWd1SHBiX0h0eGVJUWc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796604676284
+    },
+    {
+      "id": "news_BUSINESS_TrumpdemandsgiantFedratecutdaysbeforeane",
+      "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796604676283
+    },
+    {
+      "id": "news_NATION_SupremeCourtConfrontsOneofTrumpsSharpest",
+      "title": "Supreme Court Confronts One of Trump’s Sharpest Deportation Tools - WSJ",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZm1OR0FDdkJJWDRpaGhweVZVMWFKcmkzS2dCakRyOVJZTkFkMHZhTXZ6U1BoUXBxVEUwYVZGR0tPZ3o5WmtMcUtzZUMzUWJraGhvVWhIN0lfSDVCcWVyU2FvMVBVLUY2WmY2ZUV3RGZaZVlnd2xIdG05X0pKZlJUZ0NGNjBtUTM0RTFJbHRySERHTWNuLUk4LXVoNGpQaW5ObGhjaENDNnhncUJIN3c?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796604675226
+    },
+    {
+      "id": "news_NATION_ForTrumpBipartisanEruptionOverHuangUnder",
+      "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXNhUHFzcXJrSk02UGpwcEhzcEN4Z3VhRl93U01QQzc5TGFyRVVTUTlySWJwSk5XdnhyZUJqWmtaTnd3TjI3TmZNTVRfcFY0QTVLNVVNWGI5cW9FY1NYdWluWGNNREVmMHZaXzEyUVhCckhvMjZmSkhRaHF3d3NPNVZFb3oxczZLbjZaaVktTmNLWlpXWWxaMVV4bW9fV012VFB1bGUtampDSzJMVEc0WktPdDJSN2hIX2VEUkZDUkZBZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796604675226
+    },
+    {
+      "id": "news_NATION_NewYorkpolicesearchformanwhopunchedoneye",
+      "title": "New York police search for man who punched one-year-old at Brooklyn mall - The Guardian",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUEhVZEU2SUlRaHU4eWE2dFFVaGFtNS16eXk2ck1YRko5c3ZqOEJUSlEzU2V0U0xWTXJMcERiaEhKbS1VNXZMbUx5QVhXdEJSbkF1S0hqNlpqemNFQms5RmU5V0xzV25la21RN1FUQW5XZl9DX2VtWlE2UUFCWXktOF9PeXlyR0lrMHFr?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796604675226
+    },
+    {
+      "id": "news_WORLD_YemensHouthisHitSaudiSkyscraperinRiyadhT",
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796604674343
     },
     {
       "id": "news_government shutdown_HillRepublicansarefuriousTrumpwantstothw",
@@ -5423,83 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1796077519268
-    },
-    {
-      "id": "news_BUSINESS_MichaelDellsaysover90ofTrumpAccountshehe",
-      "title": "Michael Dell says over 90% of Trump Accounts he helped fund are unclaimed. Here's how to claim one. - CBS News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZejI5N1RDN1JuNHJ3SnNneTlSYWg4MXA4Nnc0NElPQTlnb3JYY3lJSHpvWG9fcm05bld5MlN3U0l6RzVZdG5Rb3FITTAxTDR2TW91YUhJLUZhczFXQk1IZXZRam5uQ1k1S0RySHY3a2MwaE1ELXc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796077519268
-    },
-    {
-      "id": "news_BUSINESS_10yearTreasuryyieldsteadyonfinalNovember",
-      "title": "10-year Treasury yield steady on final November trading day as markets await jobs data - CNBC",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUG1KVlh2UkduSjB5X0oxX1BkeUVibXota292a2FDY1Q3aEYtM3RFQkxCRkVvcHNaWmNZNlM2aWp0ZzRxSHFianBiY1h4WlMwaXc5UnhtZUZ5T0l4U1RzdjNkWnRTNGNZUWNTcXRxd9IBdEFVX3lxTE0tXy13MV9RR1RzUTJQN1lwbUh4eWxKT3lWdW5FaGYzNVhMNEZPb0FFYnlxOHhpSTdXbGNXNVY3djVoNjUwbU1FNy1RUkFzY3NDTVhQeEk5X0dfVXgxaGppa2htX2xZZzc5MTAxQTItd0d1bHE1?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796077519268
-    },
-    {
-      "id": "news_BUSINESS_TrumpFamilysTiestoNvidiaDrawQuestionsand",
-      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796077519268
-    },
-    {
-      "id": "news_BUSINESS_Nvidiasaysmorethan200000GPUstobedeployed",
-      "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030 - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796077519268
-    },
-    {
-      "id": "news_NATION_MelaniaTrumpcoverstheWhiteHouseinbloomsf",
-      "title": "Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée; figure tier-10 (melania) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVZhbmRPLTFJNDV3dzRRNlhiZ0hlcWpCRDdzVy1iQWxrZnlQMGV3MjVrTUJVNEw0NHZLUjlPSmNvYzcyWTFDd2Q5VzNtRm1iV3ROcWNCTlNxT2JWZnVXbDlsRGdERXJNMzFjNnV6MWVmMGF0enYxOGR0VEp1TDN6YXpaRldpVmNTLURZeHJRNVczWFViZzZIQWJyS0kzdU9KSmFtdUlWVV85UGUzUXc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796077518568
-    },
-    {
-      "id": "news_NATION_TheseRepublicanswanttobeTrumpsdefactodef",
-      "title": "These Republicans want to be Trump’s de facto defense attorney in the House - Politico",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3FHcjUzTHNOQ05FbGNpMlN6SGp0VmVjVDdnbExJM0plNWQyMTNZam5zZ1VWSnZpVnlzZ084alFuUWU0V2prUVMtbmhGbDRSX2s4RE93MFZQbDd1NzBJbzhHdzgtU3dIN0ZUalRzX2s0S1hfbVZpNEJMblVBempuNko2WVFjSjJ6?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796077518568
-    },
-    {
-      "id": "news_NATION_TrumpsayshedoesntsupportanIsraelistrikeo",
-      "title": "Trump says he doesn’t support an Israeli strike on Iran until new government in place - The Times of Israel",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3hwQm9CXzRsOGwtSlJFUHNjTEUwa1FTbW1zNlhpU043TTRUYnVfektoVUlZUklSbXdKM0REc0ZJVDFOZDJ2WDB6T3NLMkNkQmhfZVJvVjRrb1BnZl93UEcwR04xdWhtMHFQcFZOYUt3dWtTQnBydndtdzBaOEV4SmVJRkpKRXhZZnBQYVdMdVNiS0hmWC1BTl8xTV82RzNYOFZSQ0JLbllldDFnS1Z2WlZTSnJid9IBuwFBVV95cUxNS29SQmlPSXRYOGMtTWI5X3lLTG5lLTlwbnpIV3c0VXpQQW00VUI5UmdRU0FHMVd4V3lZZDRvQWplUDJsbHlILTN2T3lVekJmX2RxUzhOSGZRcmM5Y2NWVk1EdkRmZkx1R0ltRnRHWGFrYVM4SDNCZ29kSnJUbU9jOGxGa29EaF83TnNxRk8zMVdDUkJ0TVp2YlNTSXNFSk4yc0lMc3VTNWVKc1FpajVpUGJSODlBY1FVbjRJ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796077518568
     }
   ]
 }

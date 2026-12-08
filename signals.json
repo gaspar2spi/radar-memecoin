@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:47:13.107401+00:00",
+  "updated_at": "2026-12-08T07:55:33.420977+00:00",
   "signals": [
     {
       "id": "news_WORLD_YemenSaudicoalitionlaunchesoperationagai",
@@ -2167,6 +2167,226 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_government shutdown_TrumpThreatenstoHaltUkraineAidifGovernme",
+      "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1hrUm9QZjFCUHMxRjNCUkpfanY1SWlrZjRyNDloc2Z4VDRQUGhUNjUtN1pnbE8xa19MMUxRX214TWpzUWJqQUdfMjR6Y1lWanZiMkFKaVc5NDJmdXJoWGVLMzR4cGRPYnpKTEx4eXVjeWRLRWR4RnpqMnVuenpHZXNHaEpnVXFDR1Qyc3ZyTEMwd1U?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716513573
+    },
+    {
+      "id": "news_government shutdown_TrumpThreatenstoBlowThingsUpIfHeTriggers",
+      "title": "Trump Threatens to Blow Things Up If He Triggers Government Shutdown - New York Magazine",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2tvOVdWUDJybW11TGN4MUpZR2puWDJIOVJSREV3SndzZnJNX2VlbERGU1pfN0J5ejlPbnZyRGFWWFdOelFXT202SDEweS1Ic0poTEp5MUpicnV1cHBQUTRIa3YwTjhza0M1UE8zQ3VYYW9pcHhzYTM4SGFMNzBiU0tuRzZOdHNFcnEyUFpodXVHZnBtVktydzN0c1JocWFtODlV?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716513573
+    },
+    {
+      "id": "news_election crypto_TrumpsCryptoStocksCraterAfterElectionDef",
+      "title": "Trump’s Crypto Stocks Crater After Election Defeat - The New Republic",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (election crypto). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWJPSHhLVnBidy1uQXNoZURSd0V1NnY4c2JWUVIyY1U4ek5FN1BRWjR4ZG1kWGFQei1KRG9zaEtjMmkyaW12MzRjVjdTTDlTaXN0UEV0U0JlcTRRcWNYVW5qOXRMVlFoZGJTaklQOHE0aTVpTVBlWVNualhYUXI4TVhRMA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716512409
+    },
+    {
+      "id": "news_election crypto_BitwisesMattHouganSaysDemographicsTrumpE",
+      "title": "Bitwise's Matt Hougan Says 'Demographics' Trump Election's Impact on Crypto - Yahoo Finance",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (election crypto). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTBNTTBKd0otbF9aM0Ewejh1c3VaQzdUTE84TFdFMlFIM2xSeGJZNmNYbXZmTWk1NnpKekNkcVlxcGlQUnJUZzNwYUFlaHlEbXZSMHJpQVNhNENSQlNVVERDbDMzdVB3X19iSzFwc292YUp5QkNCa2RwU25IVWpSY1Z3QkpvQnF0aGRTMkpidmlVcDM2Q21iTjlTMVI2R3FxUXJmdlFB?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716512409
+    },
+    {
+      "id": "news_HEALTH_17YearOldMakesUrgentPleaforHelpAfteraMos",
+      "title": "17-Year-Old Makes Urgent Plea for Help After a Mosquito Bite Leaves Him with Rare and Painful Condition - Yahoo",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHktTjhRcUZhV0JKb2RHVVdLdVJGa1lLcmFkYk0zQlotM2x5UEcteGs0LUFyc2VKeUllWElqakwyVnNfM1Q0VDFZQUxPdmxhRHc1Ylk4eFREMl9NMjlzU0R6UFRjQnotOUlvb0NhZFN0Umg4UWxCVXFaVF95OFdTRTJqeW43cjZB?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716499994
+    },
+    {
+      "id": "news_SCIENCE_NASAsRomantelescopeopensitseyestoaninfin",
+      "title": "NASA’s Roman telescope opens its eyes to an infinitude of galactic wonders - Ars Technica",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORU1mNk1vdEZhRk9wLWZYbkN4MjZzaFpxTkplUXBWMi1fWXg3U0otNVd3eWc0ektXUEJlR0wybGpibEpuNTlrcENZaXhaQ2FURDFCWmU5YUtaampKQ1d5QnpibW16emdiVS1PRHlrTHJtMnRNVllodmxBR0MyUk1MQ0pKdDJqaXVQTnVkQ0M3RnZ1aWxDVXdPTWYyZ200UnJKQmgxYUo0aXFGR0FxSDhIQVJn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716499231
+    },
+    {
+      "id": "news_SCIENCE_GalileoBuiltaTelescopeThatShouldntHaveEx",
+      "title": "Galileo Built a Telescope That Shouldn't Have Existed Yet, Rare Manuscript Says - ScienceAlert",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVzNvQ0pMaWM4VjR3SUY4aEZaRWp5NUN4TXgwZ0ZtcHYzS1V0YW9wdzdNQW4tM3l2MnRBbTZVeUtveXAyQWxJcnN5UFlzbWZ0dGMteU90ekVkMUNRSnJ5V0NtT0xkS2RSZl91dWQ5YTB6MVVxbEFoaUR6NHMxYlNMcFJ0YXNNNHNDYnd0WERUZXBnZ3RKazJ1bG8tQXEyTEdfZWgzN1VkWk1mZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716499231
+    },
+    {
+      "id": "news_SPORTS_KnicksownerJamesDolanpresentsNBAchampion",
+      "title": "Knicks owner James Dolan presents NBA championship ring to Donald Trump - USA Today",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2NId2RJWHRkY1FVbTJ1c2RoN3FOMkE4Q3N2d29HZVpfdjJZM0NmSWZPNUxpMTh0MjFOakdkRVdUTFY4bnd4TEdoOTM1bnRiUEVjekg4TnFsek05NDBkQkMtMGN2eXZhR2JBbjlyVHdOX18yNDhac3VrcGwzVDh2ZnlHOTFUb1Y4ZVpYQkdyMVIxemNET0k0Y0RENzVqVF9OQ2RRSG5SeXJ1RHVONGtZWWo4bUx1Z1ZyN1U5TlZvMHFWTk1BdG5jZA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716498348
+    },
+    {
+      "id": "news_SPORTS_MichaelJordandonating20milliontoassistfo",
+      "title": "Michael Jordan donating $20 million to assist former pro players - Andscape",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHBwamFDWElIek00YUFPbXJ6a3ltVVdBY2NJeTdwbVJDMEstTnhoNjR6Ml9ubU9JOU5IUGdWQkxaa2ZwM1lvaXVnY3dRdE50UnRxU3dreGkwZU84QkhmOG9iUFlfMDd2YjVkbW9JSTBqdWc1QkgwZHlyQmZPU2t4bTFETERSbUp0VWt5WWtIT3Y1TkdXdnBWTw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716498348
+    },
+    {
+      "id": "news_SPORTS_CowboysSeahawksMondayNightFootballbettin",
+      "title": "Cowboys-Seahawks Monday Night Football betting odds, picks and predictions: Best bets, player props - Yahoo Sports",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUkNVNFhKX3NCdkhSLVJBbnJ2bWozbmc0YnZrSnRGU0RZSFdmZ3EySGlaT1JqMTVOay1EMVN1ZVJjNlNQb1pXc1poVEMzV191V2NoMV9XVUc2azdSX1dWWTZKSlQ4RUYzbmZmM2N0cVREbXg4Wl9qeHpIak5Zcl9mRGFhWndyOV8waVcwNENLOU9kOU9IZFNVby1uZ2g4QmdZT2VmSjU4UVh4ckw5bllCOWd3MVBOalR0MGY2U2xLOGpwakl3U2luTVEwNVJCUWk4ejhIejZTV1FGTWRQQzE3NW9tTmhlV25kWE1Geg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716498348
+    },
+    {
+      "id": "news_ENTERTAINMENT_DonaldTrumpposthumouslypardonsjazzlegend",
+      "title": "Donald Trump posthumously pardons jazz legend Billie Holiday - Euronews",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjNfS2Vta3pHNHpXMnB1cnVBQXdjMmVmRFBhZm9DSzYwQUZMcVZXQ0JIeUtYSlBMNGh3QkxGaGh1NFNKQUlic3FmOTRnSXgzR1lSSTdid3lwLXUzX0llY3RoYjF1dU1VTVFFZHJoYXR6Wkd3MUxOaFdGN1dwcS1ocHAybnVZNkJzcm15V2lJMExRenFxaWZOdnQzQ08?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716497565
+    },
+    {
+      "id": "news_BUSINESS_NvidiasTopLawyerSaysHeWondersifAffairCol",
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0xYZ053S2NaWlJwcUJDS2pOaHh2bnlRSHZFZWt1TThOZXRIZDkzQVVTSHM0ME1nMGVRaFpZaFhUMlY0dElmOFJFT002dm1BbEZjdWprWjJscFplVnBaZnJZck9fWGZocXEtb3J2T0M0OTB3V1k3TGNteDFZdWxtRzRyM0pBNUVFZ2MxLQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495996
+    },
+    {
+      "id": "news_BUSINESS_TalmadgeBridgelaneclosuresdelayedbecause",
+      "title": "Talmadge Bridge lane closures delayed because of weather - WJCL",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2FVNGNEdU5YUW9BY3IzZGlBMVdtaG1UU1dVVzZkclpuekdMcnFGV1NaY015dkJrdC1nc2JxbElyT1lvS2xGMHNWZmNILW5Wd1k5UER2RWZYS3R1N3NtRjBmMllyVlA5eVNaNThXa0JGaTZnNFRHYlBCaUZOdFFTVg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495996
+    },
+    {
+      "id": "news_BUSINESS_WhiteHousestrugglestofigureoutwhattosaya",
+      "title": "White House struggles to figure out what to say about Trump’s ugly record on jobs - Yahoo Finance",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVpFenZ2VGYxd2hhekdrNHp3VjduSmFRX0x4dTBlOF9UeXM3WUJyb0ZwUVZWRWhnWlRpNmZQOTA3OHhHd0NiOGtuT0E1VW53RFh6NDN3d2h5aEF4cjRUbWtmM0h0M1FmUXJLc1ItZ0lDUmo1enYtVnR0bnhkU0Z3ZVh0R0JBNVNkV2d2U1pFMlZyN2Ita2Rz?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495996
+    },
+    {
+      "id": "news_NATION_A17yearoldisindictedonmurderchargesinthe",
+      "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495238
+    },
+    {
+      "id": "news_NATION_TrumpsayshesentitledtouseTikToksettlemen",
+      "title": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch - The Hill",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGEzaF95dlNmd2RVSUpLTW5RRmpIVlJOUUhRTDRFRUR5cnBsSHVjOTd0TXhaTXFVVVlpejlxTmZhNVAxS0otVVBfbmw5UmFXbDduNVBVLVZ0S2R0OUZ5SXJaaXhEaFY1ZHFCMkVxUEVOWWxPX0tIa3EtSFk4MG9FR05RTlVrSGJL0gGOAUFVX3lxTFBiVno3VWR3UnJ5ZURhYWdlMVJreGI4elptMEtWV2d4ejR1QjZyZHlDMDZuS19zbFhQTXNfUm80c3N1eUxnaWZDY1FXdjJPX3lwRWVSUHJFb2ZpaGdVd1AzYlYyUWtkeWpHLVRsMVE1YURpNHRuT3phai1uTlRSdGd4eW16YWQ2M2FhTDVrY3c?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495238
+    },
+    {
+      "id": "news_NATION_DHSSuspectinkillingofElkoNewMarketpolice",
+      "title": "DHS: Suspect in killing of Elko New Market police chief is ‘illegal alien’ - 5 EYEWITNESS NEWS",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0FyWlF4XzhuWGRaZnJvampCQ18xR2QwaDAxeFZERnhJUjJyR3RHdmVWWXY2NmthUkxLYkI3SDdQRWlGWmJ1Q1duM1puMnI0ZjJCTmM5ekx6V1QyWm5vSHhWYnJtNVB2M1duVEtUNExJbzgzbl94Sm5IRVNrc003bGdUOWxGaXVYU3dldE1kQUlVTVdWd0hBUjdqTXhxUi1MeDhQUThwY3JzMFVj?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495238
+    },
+    {
+      "id": "news_NATION_NearlytwoyearsafterDCAcrashlawmakersreac",
+      "title": "Nearly two years after DCA crash, lawmakers reach deal on aviation safety bill - The Washington Post",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSFRDdGRDT2xUc3hBaVpSMmlUY3lwa0xIbjVrelcyam00MGZURi1YZkJ3S3hfU1NnbVV1U2VPdzdFMWlmalNUVDY5RDRFQUVUSkd6TTkzS01HM0xjN1otVkxyMnlQR0loZ01rUXJkNjRQZUpobmtha3dRWFAwX2xEMFVJeVEzNmVEd3RQbXRwS1JydEY0d3N3aUU4RHhpQ0pDb2VRNkVfYw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495238
+    },
+    {
+      "id": "news_NATION_KingsPlazamallArrestafter1yearoldgirlpun",
+      "title": "Kings Plaza mall: Arrest after 1-year-old girl punched - ABC7 New York",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVIybFAtZm5DblJNdEhfXzZqeGVpM2hCM2VQcE9ua0NTajFyelJxOFlISjdHX1NaYlJ6ZU5td0V2NHZwd0JIVjlZbnVxcDV3cG5jRTNPc3BKNi1yQjlZSURIMFlxRXBrcGV1dzhTdlRVVTBDVEVEV0paaWlGTlN2dVFZTjVrU0dBV29aV0hLWThMYUMwalJncXFFQzlzbmxPT2FkRmlWbDZZVHPSAbABQVVfeXFMUE9jcGdnQ2JsTldMNGg5SHhXN2U2djZRNXNEZWJDbXByT2RoUVgxR3JfZ2t5TmhMWDNlTE5EanBxYWYtTldoSG9sc2NPdTBjSWEtekZLaWwyeUZMMkFzZnhBdDBFNEpMZ2JKSEtFejZCSWZpZjBvZnhVMU1aS0lNSlU4Zkxwal9laHJkQmNEbzRFR3dMenFOUFJkVmU0ZThNbHdRQ19ucVVEeTRlX0lWNko?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716495238
+    },
+    {
+      "id": "news_WORLD_TortureimprisonmentrapeSupremeCourtscrut",
+      "title": "Torture, imprisonment, rape: Supreme Court scrutinizes Trump deportations - USA Today",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1FyNXhEaFJrc1czdGgzU3ZTNGdOb0FpTVhueHVka08wWUZLY0RaV1NsLTFxQXRJTzRoNTVXQUhnXzhCUElsWm5hZGJKMmVnY0lyZWZpd0tXOUp1MmlNRVozcjRhaWN6U3pJVFJsSURZRV83RnpQaFhJNUtzT2ZfRjlfSGpVVzhja3l5eTh4NkxULXJuLWpncHJPNkJHRDVWTTlFR0xPcmpwT0JUX2dvODFJWDFOM3BEeXNtc1dhQldMZ1M4SzZ4a3RvemIzZnc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1796716494345
     },
     {
       "id": "news_tech ceo controversy_ThomasMassieandDonaldTrumpFindCommonGrou",
@@ -5280,226 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1796294645735
-    },
-    {
-      "id": "news_WORLD_Courtupholds5yearprisonsentenceforformer",
-      "title": "Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGdNdkpFbzRQb3R5Tkt0QjQzRGJLVzlPazQ0c3NKcFpxLUhlV0FIb3RqU3dwV1daZ3RrUmNwRk52VnFpaWNXY2JNc29CZk0wR3I5MFo4cFhVOFRjQWNRZ3R2M2VCbW1ld1FoUVliX0ZUa2Z4bVFBemdOMzh2ZEVYVng1YldaUVpiWHh4WVY0LU1HSXl0c2gyRHlVX0ZOUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796294645735
-    },
-    {
-      "id": "news_WORLD_23000yearoldhumanskeletonfoundinFrancere",
-      "title": "23,000-year-old human skeleton found in France reveals genetic ties with Siberians and Neanderthals - Yahoo",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYTVzZWV1cFBEQjJXNmtXeEJkbzdfRGdLdVJSYnhKMGVKWE81VHhkbFhaUEtkX3dnbmUzd1pqM3EtQzJOMmNqbHNtZWF4cW5kVC0yZWZWZWg2RlphWnpabEtpZVBjODI5eTd1VG5DRnpOM2h2YkhSUk5ieGVpSkRSSGVycEhiMlBvNmtnQw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796294645735
-    },
-    {
-      "id": "news_WORLD_ChinaMovesThreeWarshipsNearJapanTokyoTra",
-      "title": "China Moves Three Warships Near Japan. Tokyo Tracks Powerful Destroyer As Tensions Rise. - Yahoo",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLTJoM0JfZDkyTGV4YTJUQi1ZdE93OEhMd1U4QzI2d0JwSnM2Q1lrdEJVMl9Ob24zQ2dXTURsZFdJZlVYcGJQNDQ5TnlMNmRucE1ibDV4U2VUdUd4RVBlNHNnaTlaZnZDNmw3S0NobzNvNkVyb3RYcnBFeHNnaWY1cE52ZDE3S2ZJRVdhcWNKcXM3dw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796294645735
-    },
-    {
-      "id": "news_billionaire announcement_WarrenBuffettannouncesUS55billionThanksg",
-      "title": "Warren Buffett announces US$5.5 billion Thanksgiving gift – four times bigger than last year - Forbes Australia",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (billionaire announcement). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTI1NnlEZkhRQ2F0ZkN5Y3k0YXdNbGpoVm9WRF9RTXN6Mm9CNS0tbFNlTkV6SFhaUWhRajlPWkFpXzRjS1ZlYWI1RzhLdE5BcFA0Z2VpbmtGa0QxYTV5eDloOU1kYkdvRGtGR0EySEJzOF8tVlM0d3JsenhYbElJN2hhSTV6d1Bha1pEWEU3bHVzRzFDRUNDLVJ2dw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201279520
-    },
-    {
-      "id": "news_billionaire announcement_MichaelandSusanDellpledge625billionforki",
-      "title": "Michael and Susan Dell pledge $6.25 billion for kids' savings in 'Trump Accounts' - ABC News - Breaking News, Latest News and Videos",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (billionaire announcement). figure tier-10 (trump) mentionnée; mots-clés viraux: breaking.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnBtbkFPSkRqR2duNDJRcU56QjdCejdaMnlTOExFNDdaNHFtc2JmSWN0aWpCdHB4dnRQNXlHalY1RUlCTENaNE5MR19QYjk5akthRTZYUm1URkRfci1zWXpOYVpuY1BzSHN0V250QUNSTUE4YmlSMTc5R0Vya213QzVhbnFZQ0ViNHY2QWR5ckZ1aXdDZFE00gGcAUFVX3lxTFByUWVqU01ueUlnV3ZPcUgwVmdoYUlNN0lGZkZLR1pEOTFjNjBFNmgyaVNURXVwd01FUHVwLWNzaG9DUEJSa0ZDMEdnYkhvVm8xd3BDd0FHSll4S0ttdWZvaDIwRG43TmVOZEZoQ2ZnS1VlakdSLTh2TW02WGJHU196dlppQk9hVG8yQTdXUzV2bG1kQ0tXS1Ztb2gzTA?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201279520
-    },
-    {
-      "id": "news_government shutdown_Congressnowhas10daystoavoidthefourthshut",
-      "title": "Congress now has 10 days to avoid the fourth shutdown of Trump’s second term, as Treasury’s borrowing room shrinks by about $8 billion a day - Fortune",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZlJkZF9sUlhWOUNQdXBJUy04Nk9LR0tXdFVXUjBSVFc0SmF2YlVFMl9oQzVhNlR2SVB2QTlaRXdmT3dGS1J5a1FNeGlSLWNHQXRrYVczRUl3Z0F4dTVfVG1oMUJlU0EyYV9LTGczZDU4bEVnMDBuYm8xbkZxQVBmRFdWQ0JOMGpmdmVUTVVn?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201277302
-    },
-    {
-      "id": "news_election crypto_TrumpCryptoFirmonVergeofCollapseasHeMake",
-      "title": "Trump Crypto Firm on Verge of Collapse as He Makes Off With $1 Billion - The New Republic",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (election crypto). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTdnYkJjcEIxTno2MDFNOGFMWkdhN1hVRjIyZWI2THVoS09JN3FuZ0w5WG9CUWM5MFV6RFluRWlvcUswQnN2S1NhQTFYU2l2ZVVFV3dYLUJQMk8yaFFEZnlEX1FQcFFWZlNjMlY0Q2xON2w4eTRWMEFKbWR6UDV0QmZZb2Z6Zw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201276097
-    },
-    {
-      "id": "news_own cryptocurrency launch_BlockEarnersecuresVisaPrincipalMembershi",
-      "title": "Block Earner secures Visa Principal Membership to issue credit cards across Australia's crypto and financial services markets - Yellow.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (own cryptocurrency launch). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPb0k5YkFUekJaT1pLeEdNOS1fU3IzNVJjNF95TE1KZkxtV2FqUFdFZHA1alEyamxaVDJfV2JxZGZpcml2R2wwbVRSWmRrLWxjVm8zWno0bHR0cGRMNFFoQjU5VTE3WEhtRGl0NnQwc19yWWt5RmVzd0VabG5HbF9YdDFla0c4bmljYzBBaXMtMElaazF3RUkwLU44SWZRaG9zNDk4c2RSRlJFMy1MZk9JXzZzUjlhUVRQNUQ0M21CNnFZVTNtVmd0U0x1S3dxdzdUcS0xaGt6Uy1lTFoySGFmNVZqTXg5bUNtYVc0NWloOTk?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201271198
-    },
-    {
-      "id": "news_own cryptocurrency launch_HowTrumpisbuildingacryptoempireoutofthin",
-      "title": "How Trump is building a crypto empire out of ‘thin air’ - Politico",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (own cryptocurrency launch). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZTlBa3VreGdnbGw3eDR0VmU3V05SSzRzc0tPU0poM0QtZVlIQ0pKSWMwdEJ4Y0F3aDB4U2tEWm4tVjdfRUNpS09aUUUtN3NfVlY0M01IWTN6UXdvODgwWlN6ZTJ6aV9yMnA2NWNtVjJhWUQwa0t6R254N2prWDRKWnltWWlGNlE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201271198
-    },
-    {
-      "id": "news_celebrity crypto token_SCENEs2024StoryoftheYearTheBoomandBustof",
-      "title": "SCENE’s 2024 Story of the Year: The Boom—and Bust—of Celebrity Meme Coins - Decrypt",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (celebrity crypto token). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3VBMllMMEZ5NHYxTm5FUWFjcWo2WGJZc01GM05scHNQR0NFY1BpbDhfYURKSUpqMWNCZXB2QThpUzBQZG1wdHdLdXRPQXRzaFFEMnp1eEsza1lsS0VxOHRIVllTZ1UwOUpuZG4tcEp0QU9LN1lxaXZTZXh2cWhYdg?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201270247
-    },
-    {
-      "id": "news_HEALTH_MakingResolutionsThisYearStartWithYourGu",
-      "title": "Making Resolutions This Year? Start With Your Gut - MindBodyGreen",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZFQnB2VF82U2xlY29QTTVmeTVFdC1sTUxzaUZFRkJNY3JGQWxSQkdVZ0F4ODVfZ3ZfTlFSb3VpR1Z5OENoWmJicVZSc2gzUVpoVVhYaDlUck5yZmdRZEhEbFVHTlNLOWNfNVN6OU5VdHpnaW9KYmkxdEZXOG5KcmV2V1lpUHJBdkdPb0JuVGpudw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201266195
-    },
-    {
-      "id": "news_HEALTH_USloses26yearmeasleseliminationstatusasc",
-      "title": "US loses 26-year measles elimination status as cases surge - Fox News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pM3FGYVB1MlNtalJGWHF6Mjk1MnkzWHJnVmNGelotSHFlbW9fLUQzWVV4MlVRSDVMQ09EZmdwU3F0Q1poS05JUHphR0FSWGhFMTl2UmVR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201266194
-    },
-    {
-      "id": "news_HEALTH_WhatsdifferentaboutthisyearsfluseasonThe",
-      "title": "What’s different about this year’s flu season - The Seattle Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFhVSElvNDA2eHhXOTRXckllLUNtY0otRFhsa1V5Vm5uQUktM2FmdFRRdEtPTFZEVTQzc2tqMmZUNmdYcVNqS1dITXJpblNLa09KUVBkMklQSzlpSUNSMlBLd3FpUklaaWxUMUpPcmp5bkxPd2h3aExxVk1WdGpieUc5X3lwQXFtRnZxSGExSQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201266194
-    },
-    {
-      "id": "news_SCIENCE_TheEyeofAfricaSecretlyRecordedTheBreakup",
-      "title": "The 'Eye of Africa' Secretly Recorded The Breakup of Pangea, Scientists Find - ScienceAlert",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaldsdVJVbU5udWtSbzFIbGNrWVpFMFhJSXBDelByT1FXYVpheTZkaXctZXJaSDI5TGFGbVk1aGU1eEc5QVJQbWdaM2JxZVJBY3JlcGQyeTBMVl9PSkpMWEQxT3pfdnFvbXVuQktCOGJRTnBIcnJzV1lqTVJHbXd0andsWTZ2RkpaRGJRTUFCWDEtWUR4MDJTWUs2M2pxcWxyeGZKR3R1TDI4SWc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201265425
-    },
-    {
-      "id": "news_SCIENCE_A30YearMovieofTychosSupernovasExpandingB",
-      "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave - Universe Today",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjNSX3gyejNEZUdOb0Zjd2ZyN0MydXZYZ1hDZ1Z3cWotZkFkQXpycXhvaERzQm44TzBYNmdOSzAxeG5CNjRKUmJPVEw2ODNKY1A1Vlo1V2thWGpqWC03TDU0QkVVMjhiZTNYWFdEYVh0V0xrSENBbmt6b3hkWEJTYVNQc2N5WG05blJuUXZGNGxjV0pVSnByTUYxcno?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201265425
-    },
-    {
-      "id": "news_SCIENCE_TheSanAndreasfaulthasnotbrokenthroughCaj",
-      "title": "The San Andreas fault has not broken through Cajon Pass since 1857. A new model finds stress there is now at its highest level in 1,000 years - Futura, le média qui explore le monde",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWnhxeHhFdk9aYXhtRXY2aGJvdnRtZTdNQWJHbVZFQ1dTRTJsMEVrYUdZZnljM3JVekdId01EcFEyMVZpQjRRaU5OV0lSWVhxOTdnMDJrTU0zXzEzbmVFT1pTSHRpQ2R3QkstUFdla2JZa3BOTW53WjF2ZVN1dXJYNF9SR0pfSzhpS2NZU1RHZkxha2tQTWZacUhLRTVoQ01WZnNPTHJseDhpYW1kOWh3VnBlRDVrWUNSTWdIOWFXcllQejdEbjIyNUl5WkxTTi1DQ0ZCMEtPbTBPR1N0RlktT2hMVThLV0V0RzZTM3ZEZ2d2dE9HZ3o4Uzkxd0lnUUJGUWtXcjRSQVpHUjAwSjlF?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201265425
-    },
-    {
-      "id": "news_ENTERTAINMENT_MichaelCaineDiesSandraBullockMikeMyersMu",
-      "title": "Michael Caine Dies: Sandra Bullock, Mike Myers, Muppets Pay Tribute - Variety",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkVGb0NVLUdHR3o0Z3lZd3ZWRVZkVUtONFhBZXlxUVFFR19qQzBaeXRxSF9RLWtIVWRNeVBCU3V6ek9GRHIwVzZCUXAwM3JtYTRlSDMzRi1Mdy1nVElzeUtWNTBNODhfZ2ttcGc5Q25hWm1SRVV2S2t6X2Y1azVxZUNCSWprZWkzVmEzTEplaFNRNndCN2hZT0FrSW5BdnhudlZseXF1NVUtY3Fv?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201263865
-    },
-    {
-      "id": "news_ENTERTAINMENT_PantonenamesAquaSplashitsColouroftheYear",
-      "title": "Pantone names Aqua Splash its Colour of the Year for 2027, and colour is officially back - Creative Boom",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51MUhEZFEtcFAxR1JYaE9ScXM0MEMtMjViUG03RFlJLVkxWERpeFV1aU1aaVp0Ui10SzJQNUNHVzRJZFB2cFNsMXA5VENZQjlPRGxacmp3Q2VrOVRZZHFEeWtOMzFQcGFSTThnRGROLThzNk9iZi1xZmFFRQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201263865
-    },
-    {
-      "id": "news_ENTERTAINMENT_HunterSchaferandMichelleYeohAreSciFisNew",
-      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo - WIRED",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTBqTExHek1uTFZqZWpacWhTcW53MU9OS1o3Tzc4TnhlMUF0SkVJeTlrUVVwMXY4b2lhekVVbDg4Q1QxTlhFQWhUQnRqQlQwTV82QkN5WTZqLUI3alJURVN3TktQUHU5REJZV0R4RUZzNXJBZDNEazVKUW5RUUxBdUNELVpMdw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201263865
-    },
-    {
-      "id": "news_ENTERTAINMENT_2026snotablebooksincludeYesteryearRegime",
-      "title": "2026’s notable books include ‘Yesteryear,’ ‘Regime Change’ and the centuries-old ‘Odyssey’ - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUlRhSWI0MGVFTHgySFF1TTAzY29HQ0RnODU3aWNkRmJvOFRqYjBCOEZxaDFqZlJtZGN5QVlHenl3U3o1R081bms2a3lhbXBGRS1tWDZUTHQyYVNxbWo3WUFBOU9pT3JUSFIyOG41NFBubEF6bDFJUVNlSzlrTGlXb2NmZDU?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1796201263865
     }
   ]
 }

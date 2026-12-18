@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:45:55.165144+00:00",
+  "updated_at": "2026-12-18T23:56:40.545028+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
@@ -2288,6 +2288,204 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_billionaire announcement_ElonMuskPledgesSpaceXSharesToEveryUSChil",
+      "title": "Elon Musk Pledges SpaceX Shares To Every US Child - Forbes Middle East",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (elon musk) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWFqQnhqNU9wd0FVeklDcVZDVFdHcjhrUU5oU3ZtTVlmeXFRMnhHMG15V2F3RnczakZxMFpqSVdPbWZrMXVmOXl5T0NYNUVmTU5ESU10ZXM5OUk4NDlINWswblltTE0xSnZ5clpTSmRBWEhWdFQ5OG9tYlhUNllTZFh2b05mQ2FxbktLbFV5Z1JvX3hibjFHOS1oU3B6dGw0bWJXaFozUGg3bVVLN0xCaHI4S21Da2pMdU1zSkZPWWVwZ2IxOTVjZTlkcENZWmlNaUVfOFZ3?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638180792
+    },
+    {
+      "id": "news_billionaire announcement_ShivonZilisannouncedhersuddenbreakupwith",
+      "title": "Shivon Zilis announced her sudden breakup with Elon Musk after the billionaire had told her he loved her - Informat.ro",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (elon musk) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2hsWE1TVnliSXBhbFBQcVNkNnhPQzNKUVZ5d0JDa1ZMNW5HX0VoUUJpUFF6ZTYzcFg2Yjk1OXM5SUsyV3BhV193ZjU2a1hMYjhqTTV1enF1Xy02MHpVcFBfU0dRSkhHeFNqV2x5UmVOODhMMFJKZUhGSGtTdzJkNHkybVpiNk1SSnNsQ2FDWjYzYmFPSVEtQkVyZGZQU0toMjI5eHREcUNPNk16M2IwR0llM3ZlczduRVhlX2RR?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638180792
+    },
+    {
+      "id": "news_government shutdown_Senatepassesstopgapbilltokeepgovernmento",
+      "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature - Federal News Network",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWUdiRHZ4WEpjLVh4OUNsUlRLdGdFMFZaaUJneF9kUzVtbFNpVzBDMzN5ZFBTWVRaUXNubmlEZ1lXTG05ZG9BMWtsR0s4UXNQUFhZVHk2ZDY2SkQ5OFo4THRpNjVELS1zeDk2bW8wUVN4NUFNV1IyLWQwTXZoRHlldUxjZnBTLThZX3pNVy1YbVhzcG5QMkthN2xNei1CNjhubllXa01xbDdvUm1nbTcyRVFKemQxbk1WM0lDZklGck5BQ3dzYjNXRDNIbnRubDJ6R0pLX1VR?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638178486
+    },
+    {
+      "id": "news_rug pull crypto_SeoulHighCourtUpholdsFourYearSentencefor",
+      "title": "Seoul High Court Upholds Four-Year Sentence for Influencer Behind CATFI Rug Pull - BigGo Finance",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (rug pull crypto). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qQzVoeWxVVDZvT005aHpsTGRfd3BCelhrSHE4elFtZVlDdTMwTXplbWpvbTZDWGh1NDJSSl9IX1MwdElXY3lrcm5JcUJlWWZSUWtQd096TGV6VFdFQmhmbXFSUDBKODhFMDRlLUZWYkNwQ0pVb3c?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638173035
+    },
+    {
+      "id": "news_SCIENCE_Timecapsulesamplesfrom45billionyearoldas",
+      "title": "\"Time capsule\" samples from 4.5-billion-year-old asteroid shed light on the early formation of the universe - CBS News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbExuNzEtU2ZTd1k1dlZzV042YjlxRU4xbnF6UERFd2dLRnZZWi1KdnNtSUR3MGl2emt6cXVnSkxyX2VuRXRjQkowTGNGdER4eW9oOTdXNm40YUg3Tl9BSVNMTzk5ODdSUVZfUmp1UXl4S3dXdEduQU1vSVZ6ckg0dDZld2xVbHE3M0d2RA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638165662
+    },
+    {
+      "id": "news_SCIENCE_ScientistsMadeGlowintheDarkWoodUsingFung",
+      "title": "Scientists Made Glow-in-the-Dark Wood Using Fungus—and It Lights Up for Years - Gizmodo",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN05xMU9LMkhEOEROem5rLTlINE1MOUdJYVpRZGEwdzZGMEdiM0ZaLUZKWmpkYkRWS3JSVFpGeEJyeVhWRy1PWFQ3TXdMN0VIdHNlWE15Yk5XX09GVUJ0aTNKcWlWWmlDWS1OcHlZcDMtT0FjdWZOY1RhVHRvanZaSXJnVUZIc19wX0pjaURLelQ3OVRxeGVpVFhBeVN3NnZnbVRFUjRJN1NNQVJJ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638165662
+    },
+    {
+      "id": "news_SCIENCE_Nearlypristinegasinagalaxyonebillionyear",
+      "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang - Nature",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CSkdBQ0MwejRYb0Rab192cEZPN1JQRi1HendHMURjRlVwWHhJNy1ScTFDVUo3VmN0cDctMXQwZUY0bkNHSUhqTVNiTU5PejNVd1hPTVRqdmo0S3VzU013?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638165662
+    },
+    {
+      "id": "news_SCIENCE_Starthatmaybeover13billionyearsoldreveal",
+      "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements - Phys.org",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4WnQtLWcwTEF0YW56Q0hnQ3FVR05KR05QeEJ4RWR2bTFVbUU4MDVVeGNseVBrcTNDM3ROUmFfNzh5YWJucWtibkM2RVdZTWRrUDNWYmVJYVR1QU9FcXBOM0ZtYlRCZFJQQUVZZ3ZTSkhYYVBsMVh1eWM4Rlk?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638165662
+    },
+    {
+      "id": "news_SPORTS_TheOpenerLaborMeetingSkenesPlayerChatMLB",
+      "title": "The Opener: Labor Meeting, Skenes, Player Chat - MLB Trade Rumors",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmdXQmt5TWZNcUE4c1VzU3FVSHhKWHlYZmQxd0szd25MWXliWE9XbmVyOExKNVpJS01wU3ZRTEJscEpOMkhJeVRmUkVzT1V4V1YyT3MxMzdncDVYRlBPSzZXbFV0cHdUZHdGT1BsV3pfd3pQeDBWMm9VN1NqRmRHbnN5OUFRaXBqZmd6czhUQTY?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638164900
+    },
+    {
+      "id": "news_ENTERTAINMENT_LeanneCanceledAfterTwoSeasonsatNetflixSe",
+      "title": "‘Leanne’ Canceled After Two Seasons at Netflix, Series Eyes Move to CBS - Variety",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFVrVi0xNDdNSTBzMGpGc2xmc0x1WXhYVWpBX1huTVpxbEY5RlJ5TDJId0F0ZEN0aFhYLVVLUnVYY2lsdlFSRUl1ZUZrQzRFZHVqNlJzRnlWNUphdmEtQVRmZW1HZWpHem95OVNaY09VOWd2REpjdUkxTHBxUU9oam9GeVNxQzg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638164021
+    },
+    {
+      "id": "news_ENTERTAINMENT_JimmyKimmelDeliversSomeBadNewsDirectlyTo",
+      "title": "Jimmy Kimmel Delivers Some ‘Bad News’ Directly To Trump’s Inner Circle - HuffPost",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXJjbklicjRmOWhoNnVfa0tmLVVQU1cyNUgtVVkxdFRKTnBUN3FSMldvRktiYlFON1NpcmRVc21iUkVOc0ZpblZ2OG1XazMwM1hXQm5kQnI3VWdyX1liVnFzcm1vRW5OeTVVc3p3N1NTT3l6UDZZLUVCOHBScXVWelFoSGxHeFhjbkV6eDQ5ZEx4WkpVN2VIctIBngFBVV95cUxOaTg2S1k4a1ZsNmZTdHdZekVjTmVwM2NsWWFqZXc3TmY1ckJBT3ZTcFZ2Y0VZcVNoRTRTTVpsY2VWcEtLWFd5QllKMmFlTVBTZnYyWXByNnR2T0kxZ2MxRTM3aDN1RzlHYVJERXRlbHFZd0IxOWtFQjFBS3B0UlJva0syZGo1ajM2Q0hJVGhBQTZfVk41RXl6bVVDOUdmQQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638164021
+    },
+    {
+      "id": "news_TECHNOLOGY_TheCrunchyrollYearEndSaleGivesYouAdFreeA",
+      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month - IGN",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hV3pRdGhUNWNCemIzT1FkNkt6aXF1eWhBb0FmWF9EOFB2U3NvQzNQOUZSaWJ4dE5sLU5oVTJ0MjJkSDdpdEdvZFhlVmZ3Wnd5WDJJOENQSHN5VXlIMnl2OUZ2cmlwaFhVOHA4?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638163153
+    },
+    {
+      "id": "news_BUSINESS_HereareSkydancesplansforraisesbonusesand",
+      "title": "Here are Skydance's plans for raises, bonuses, and layoffs in the new year - Business Insider",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTV1Mk5tVUx1X0hKS1NFTEhUVDVJRGQ1SG1XdUtWNVpQMEVJM1FrUzZRd29SZGxXcE1tRWJJOWxFazVuSXM4V2prRGJyQXBGNWtDdlhzTUpLQW9jV0dzZkZFU0E1NkE5OFlJN3k0M0Q5ak9DVExXQ1hTajVTVVRhV0dfUGE5UVZaeEIzU3NKYk5KT2FRMmFlTVg4MlBSbzdEMHhIU3E4YVJIT2d2NjBqVA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638162381
+    },
+    {
+      "id": "news_BUSINESS_DEAJudgeRejectsTrumpAdministrationPropos",
+      "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I - Marijuana Moment",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWFdFSmUybnhOZlY4OGR4bFVDRzl5bklTVy1FNlFMMnFoYW9CUEFiQVItV1dzdGM0b3RRMUZIZlc3TWliZzhPSzU5VUhJS0xya2kxRHJQMGxtNjU0bXVJM2ZVdnZaZVJPNXQxbmRaZnRYamZ5UXZhZ2Q1RUdEcUlhVy1SeHRtWGtSSGs0MkxHUTViblVpWm5pdFR0Y2l2VjhJUUg0SndKN19hT2JGLVkyUXRBdUpLU2tnellFbFVCZ3NBNkRsQkwwbERmejBGZ3k0dU1FNG14RHdVNWZUYmJUaDB5YkdjRmM?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638162381
+    },
+    {
+      "id": "news_NATION_Congresspassesfarmbillforfirsttimein8yea",
+      "title": "Congress passes farm bill for first time in 8 years, delaying SNAP cuts - USA Today",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFpBamRXdHktN0FRMjBFUkRmTUEtcE5uVHU5anIyQzJyTmM1ekRSaFdQbjhnam5ydzV5cnVfSlp3TUJqSm9sN1RBcHhVamo1cElzYUlfZ0FqRExDc3FRY1lXemFOSDVpYmZtdXlRQUxXbUw2SmR5cDBNbkhCS2c5OVk3YnJ0SWtEcXdPQksyVWtCTG1zc2NVZVBaalVQaXVkbDNnT2hUZkM3ZUxLZVBWV1N3?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638161608
+    },
+    {
+      "id": "news_NATION_JudgesaysTrumpefforttoholdICEdetaineesat",
+      "title": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal - CBS News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtZGdsMk8ySUhURklScDJVQ3RLS2tkUHlfVkNLcElSN1Y1eDBPdnRzWEdteXRJZk8yRkJkRm1ZTmpQQjVPaUhucXJiRms5T1c3YmtzVGtjNUxYRHczNVRPYXd4SEJTb0hsOS1ibTVXYUQ2c1psVnc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638161608
+    },
+    {
+      "id": "news_NATION_Indianaappealscourtoverturnsconvictionsa",
+      "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638161608
+    },
+    {
+      "id": "news_WORLD_NeoNazigroupaccusedofpoisoncandyplotisde",
+      "title": "Neo-Nazi group accused of poison candy plot is designated a foreign terrorist group by Trump administration - CBS News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFczZlBCSUxnazVlbEFlS1hYeUtOV0xfSmNpUUZuTUZfM0dSdTJNR29fVnRYZjB5NjlyQS1NaVVPdl9iNEU2cm9SWE5QYVh2bkd0aGFRNzRvXzdwN3RFVnFiSUs3dk92T2hUNGVyLWlZcWNud2J0YlRvTHJnaGRqcXdUcUE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797638160461
     },
     {
       "id": "news_billionaire announcement_IvankaTrumpjustmadeabigannouncementabout",
@@ -5302,204 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797339906411
-    },
-    {
-      "id": "news_NATION_RiggedBarExamScoresMeanTheseLawyersMayLo",
-      "title": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQjBSc3NhV29CeUl0aTktU0l5OVdLak5yaFVhRHVWMWpLXzRfZHE5Q1p4cWNRNGJKM3oyS2JPNXZ1MDkyQTVHVE1OR1NvSTFlWExWUnBLelRxejAtR2dfN2NhSFpZSXgtUUVqTFdRNVVFNk9fVEJGb1E3TC1uZG05MXhvMTE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797339906411
-    },
-    {
-      "id": "news_NATION_FEMAreportedlyhaltsalldisasteraidtoMinne",
-      "title": "FEMA reportedly halts all disaster aid to Minnesota, Walz says the state has 'yet to receive any explanation' - 5 EYEWITNESS NEWS",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcFdfV2EzVTJfVGNMeG9QNzJJWVRQWW5vMmVHOVllVjVzdkpHR3Z5ODdvRDFnUk9DYzB2NEc4T1ZkLWRGcExpSUdzTTJsaTZHMEt2NldhNldQZXc5T05Icnl4WUtZZ3lUR2V5c19FNElRaE5GRGxLUmIyMHdIelR0VXM5NHhFYUtBQTVBYk96SXpXdkpVZm1pR3R5eG9IX1gxNm94WVFYU1FvazNLV2FBLWxmS0FCeTM3UFVpQkRieFhIQVF2VXpKcl9NZzQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797339906411
-    },
-    {
-      "id": "news_WORLD_CallingHospitalAfterHospitalSouthKoreasE",
-      "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS19XVDVELXo2VXZIdGN4SVRIamV1WWdRU1Y4bzhYUnZ1dHZXSlBDa1dBckI1MjNaUjBfSHlnUkNhOFVZSktGZ2dEd25yYkVHR1F3ZkNMOUlseGFpS0hwSHRWaURlZlB5U0tGVm94TlcxdEZKa29KWUY3ODUxNTludTN0RldnMzMzZFRBd2p5WDRPRHc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797339905510
-    },
-    {
-      "id": "news_WORLD_EXCLUSIVEJapantodelayreplacingAegisdestr",
-      "title": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMTNPdlZ5cF9GWVo0RmpsRloyM090dG94eWJRZ0RBR1MwenExOUxBRzFvWUZLenJaRWJLVVdjUjFwRWJwN3FTVU0xMnRtV1U0TlB3WnFldFBVWXlVSGpNNURpeWlrdTBSejNLT2NfRW82Um41a3oxdUtiRWtCeVZhcDlIV2ZtelZ4UVo2M0J4RUs4RWx4bEhQX0dfUmhJMHlNRnpSaEpRaVNpckxOT1JxdWRhdF8zelVKUG1aX3BqczlDMjI2WXB6NWNTT1RSRWtE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797339905510
-    },
-    {
-      "id": "news_rug pull crypto_InvestorsinTrumpsCryptoCoinAreNowScrewed",
-      "title": "Investors in Trump’s Crypto Coin Are Now Screwed Beyond Belief - Futurism",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (rug pull crypto). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWU5GQURRcFBwNnFyOE1ibnVRbXExd2F2aks0aFU0Ql84STRfVGQ5SF9GSEV5WUFBRnlWVzZzQnRmYktoQ1VrdzlnaklFVjJybndQbVJmQkEzTng3WVRQN2Npb216LUx1bWRkazdTU21nZ3JuZWlTcVBKZHV1TUZxRjJzS2JzNk0?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267189576
-    },
-    {
-      "id": "news_HEALTH_Shortcourseimmunotherapyeliminatesdetect",
-      "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267183004
-    },
-    {
-      "id": "news_SPORTS_AlexPereiraeyesJonJonesfightafterfirstUF",
-      "title": "Alex Pereira eyes Jon Jones fight after first UFC heavyweight win - Sherdog",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlFUNnVxX2JBNDlUdjlMT1lxRGl2V0QxbXNQSTR1Ri1NOFV6bzN5cDMwWUJNUG1Da1MxdFpBck1FQUFEQmJ5RFJmR2RtTmN5RUw3Y3NuaHNSM2p4Z0RiWGN6TEJCSHBiUC03THlFTkRXT3FaRGowNkpFQlczNzlqTlZBd19lcDdFdllvckYxQkZrbnQ0N2V4eWFIVW5Uc3huOUdkRk1JM3p6Z9IBrwFBVV95cUxQb3dqNkJvb2pDYXFmRnQ3SWc5VVdhQ0NPbEtYX3pxcWJhVDlLREo4LWNMYURTMjlwMWlOLU8zQkNRb0Jjc3Q3WVVPMjNYNjBkUGJMMDFuSTU3RzVKeGpLV3pJLUd2TzBVRy12VGxNX085RHlOenZneUxoM3AtbWhOako1QjkzYzFpN0k2VVJ2aGdsby1fdzBUVVo0bXZtdnEwckJJY2Z3cGJfb0RQdmNr?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267181626
-    },
-    {
-      "id": "news_SPORTS_EjectedLionsplayertackledbyteammateafter",
-      "title": "Ejected Lions player tackled by teammate after running back onto field - USA Today",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNamFpQTJnd0NXdm5pc2pkNy1HdE1lT2JVQkp5WU5yOFhtMGZhRjBnV1M1bklYTXljWjV2Rkw4d0dLYlFjeDNYbXdwWlJfMS1HX1g1bTRYSTdIWmRIb3lITUVSTDFWbFpkQWttUlNJNWdBTUFQWjBVM2dHZy1yWFplOENVenJvZkFNeFJtRDlIaU9FZ1ltcEJKVS1YbFFJMU1nNTlwaQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267181626
-    },
-    {
-      "id": "news_ENTERTAINMENT_TheVoiceRevealsCelebrityEditionContestan",
-      "title": "‘The Voice’ Reveals Celebrity Edition Contestants: Rumer Willis, Terrell Owens, Taye Diggs and More - Variety",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1BnRzVPaS1HZHBxeEQ3VnVCR29jakhVU1drc043eWgzUlRWWmhOQ3VWWllkTzFSVC1iTHRqTmZFM3NxR0VHeXdWTzJkT3NleUdLRkJXTG42OF9PNkZsV25nOTh1cmJYY3VFRndfTzc2QmlFZWNnYTNMNS1KaG9TQmhkY2NaNnZ1eXlualRzUmo4TkwxVnpScGNRVW9uUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267180938
-    },
-    {
-      "id": "news_TECHNOLOGY_IsYourAIEmployeeStrugglingTrySayingILove",
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’ - WIRED",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVA4VldCc2IxYlFGU19SZ2VXZ1hOa3NSa0VhMmN0RUZJN1pPS0FqMmwxal9VVjZabDREelF6UnNFbzVUYVphTkVfQVZBTUNVUGp4TTN6ZjZSamZzRWxIclpQZEtQSFh3T1NQLWpEdFQ3bUZUU0Z5VTU3djgtYmVMU2N0by1NZV8t?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267180256
-    },
-    {
-      "id": "news_TECHNOLOGY_AppleAimstoReleaseTheseNewMacsNextYearMa",
-      "title": "Apple Aims to Release These New Macs Next Year - MacRumors",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TOWVQa0FHN1UtUGM5czhlRG4ycklnam5aUl94MlY3UTVoTUEyNUtCY0ZIN25ualVTVkFNYl9YTnZKOEtXa2gyNFVvUm9sZi02c0tZNGNHMjY5Ykl1UzNvZ0dWU2haRkV3bjM3RkVzUXQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267180255
-    },
-    {
-      "id": "news_BUSINESS_TheJensenHuangScandalWasYearsintheMaking",
-      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump - WIRED",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée; figure tier-10 (ye) mentionnée; mots-clés viraux: scandal.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczB0eDczY2FGOF9GbERWa3dTMWdmSGR5RW1sUnU3Ry1MQXl0RFJtNE5La3lDN05nMzdLTDhETFYwVUxFNEtWTGp3NktKdDkxM3RYM083WWxZM1E3ckN3WkY5S1I5amttSHdZRUtOVGJHRlZRZ0FobkZrZTdMSzluUzR4NEI5WE1VVmhkb1dpY1lwLWhHLXlyNVVDWTU0MF9mTlpIRHpGVDRXNXB3OUtJVkhnZTM3cHp3?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267179568
-    },
-    {
-      "id": "news_BUSINESS_AyearaftersellingBofAsrevivalMoynihancon",
-      "title": "A year after selling BofA's revival, Moynihan confronts a tougher reality - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb19IUmkyUzVMWTNoYkVOc2J1X1RoZjJFb3JPalZnaGtaRzVTVGZBOGtaclV1dDVwUFpDX2FqdHhtZHlmT1g2SkVkUVpYNFk0SWt4NGJMeW1vWS1qeUxlU2I3dDV1RVB5aUZrbEd5T3FwRmcxVGd4TmVCRFFBVGM2S3h5ZldmX1VSck41RVZDU0FXNFgtdjRlM3hKT0oxV21IS29BakFRX1N1clJsZHlTOHZqUUhwbmJSeWEyUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267179568
-    },
-    {
-      "id": "news_BUSINESS_DocumentsshowVietnameseauthoritieshaveap",
-      "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267179568
-    },
-    {
-      "id": "news_BUSINESS_LisaCookFedGovernorTargetedbyTrumptoFace",
-      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267179567
-    },
-    {
-      "id": "news_NATION_TrumpseestradewarandpeaceonagendaatG20su",
-      "title": "Trump sees trade, war and peace on agenda at G20 summit in Florida - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267178867
-    },
-    {
-      "id": "news_NATION_CapitolagendaYearendbillswaitondefensede",
-      "title": "Capitol agenda: Year-end bills wait on defense deal - Politico",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmVVRkFfT2Ftamw5Q2VjZ0Jwd0YyREFFYXIwZDRoZW82NGk4ZU9KZkJFMlZXd0pTUF9odzV4LTFTTnNhMVhBdjlWUU9QYWRnTmRHQ0FNNGdZU2JyZHU5UjhQTEdrTXhfbVhFak9uVGU4dlJiRXVKVzJ0SHlhTlRtdTFvUERnb1F1LWp5alRGc3ZLMlRtR2tyaDFIY1VydXh3dGdxTA?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267178867
-    },
-    {
-      "id": "news_NATION_EntireOklahomapoliceforceresignsafterout",
-      "title": "Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée; mots-clés viraux: rage, outrage, resigns.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUZfQjhkWTFmeWg1RHZVTzQ3Z2FDRWludVhyUzh4MTdFY041UDVQbFNJQm9oa1liUlROMlQ0cWtGaVZxVktrTVg5ZmdyQmJub3ZxVnlGRzk5Z1ZzM3JpbUZXbjRtSWx0a2tISFRmWEhMSVAzS3hNblRpNXoxRGNUYktfUVUyblBfU1E?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797267178867
     }
   ]
 }

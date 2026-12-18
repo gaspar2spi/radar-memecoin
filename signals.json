@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:20:32.374374+00:00",
+  "updated_at": "2026-12-18T10:40:40.116716+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
@@ -2233,6 +2233,149 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_government shutdown_USSenatepassesbilltoavertgovernmentshutd",
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzlwZ204YWx6a1N4OFZYZ2hOVjFrUkdaUHBwenRmQkhjWnBSaXh6MEExWHBKR043cjlObFg4S0lacF9qb2htR2NVYkh5YWFwMVRYVXJGZUppT3J4NDh1czJuSmZxZFRKVXJvVGg3MTMzS1JlaEl2dUxQSFJETGFOaDBBZEpwOUUzLTI2Z3FIR2pFbzJGZUd5T2JVcGNILUE0V3JqcDF3NFFXLWZDRy1zZTJB0gG3AUFVX3lxTE81dDNiWE1hZ1I1UE9IWEd5Z2FEMFlFZmlWRS14YWVIdTNzaElRbzZ3Wl9NZHNtTnJ2MzU0VzFCeGxUdnRFR1gwMHFLYkl4ZHBIVDRuU0Z6WVZOQ1UyNy1lNmdIZUFxUzJ3ejgzd1NBYTg1VFBFOFRKTEFzdFNRNngyUmEwbUlPOWFEcnNidkxhVkZWdWxnTU95R0w0d3l2bGdkNXhrcnI2SnFSWWkyMDA5WlhGQVQyWQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590421860
+    },
+    {
+      "id": "news_rug pull crypto_SouthKoreancourtupholdsCATFImemecoinrugp",
+      "title": "South Korean court upholds CATFI meme coin rug pull mastermind EtherFather’s four-year sentence - Crypto News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (rug pull crypto). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54OEVhYWdzcjVWQ0lpUHJDNFVzZmFNdFVkMkZVUmJZWkl6SDJjejE3VmNlc1h1dDhsYXNocHJmeVFGdFlqZXloY2VuRnRtVE94OUJMMktlWkhHSWFJX2dLcjdJVllnS0dHc3RzN1I4enBVaC1iTTdvVnllR29idw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590416027
+    },
+    {
+      "id": "news_rug pull crypto_SeoulAppealsCourtUpholdsFourYearTermforC",
+      "title": "Seoul Appeals Court Upholds Four-Year Term for Crypto Influencer in CATFI Rug Pull - BigGo Finance",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (rug pull crypto). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qQzVoeWxVVDZvT005aHpsTGRfd3BCelhrSHE4elFtZVlDdTMwTXplbWpvbTZDWGh1NDJSSl9IX1MwdElXY3lrcm5JcUJlWWZSUWtQd096TGV6VFdFQmhmbXFSUDBKODhFMDRlLUZWYkNwQ0pVb3c?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590416027
+    },
+    {
+      "id": "news_rug pull crypto_SouthKoreanCourtUpholdsFourYearPrisonTer",
+      "title": "South Korean Court Upholds Four-Year Prison Term for Crypto Influencer Over CATFI Rug Pull - CoinGape",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (rug pull crypto). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk0zcHE3cWhvR2NFaHNvTlRlaHktaUdoQzJSWTIwY1VCa0J3czZDS3dRbW9yVllRNHZnOEVsQ3VFUExCelJpeFRRZEFLZjN2NjR4bEpIajdhTXRKU3paaWhFQVNMcVphSmN0MFZTdXYwN0ZTQ2NqdzltdU9CZFBMOE1jU1hUX0hPdlZGdU1MaDR0U0tDYnZrSk5ldnNqVm94NTg1aVprSEhHc3F1SGhHUkdn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590416027
+    },
+    {
+      "id": "news_HEALTH_2026BreakdownsoftheyearScienceAAAS",
+      "title": "2026 Breakdowns of the year - Science | AAAS",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QVENLazFyY2Nsb3F1dW1hbFlZNEhtOGNTeVVta1NNNTZLczNOSDdJTkdYeXk5RHdUaTZIZVJDNWt2SDZPd2l3ZXVBdjhsQW9kZndIN1VKZmJIV0J6LUloTg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590409184
+    },
+    {
+      "id": "news_SPORTS_PantherstofaceoneofbiggestchallengesyetJ",
+      "title": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals - ESPN",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkpSRjBJcW84NWxkRVQ0aDY2RTRVaHEteExDWnpPQ3JtdWwwYjNfWk5yZDVacEZoTHdYMGlYNWs2TUtGSUJiOEl0QWFtejJaZXNza0xZN1NmNExuYkNia3Jsek5VVzlUZ3d3ZkR2R05KampqYnJqVE9wRlYwbFZQX200c3IzSTFXSnN0TFhoOEJaYnJrTDNWa2ctUVE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590407594
+    },
+    {
+      "id": "news_ENTERTAINMENT_TheBooksTimesReadersWereMostExcitedAbout",
+      "title": "The Books Times Readers Were Most Excited About This Year - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00U3hWZlF0YmswZGtlTVJndk0xQmJTMjlGRC1QaGtnZ0dVY0ZRTVdlNEYzeUpaUjlXdFF6SlphSHpYendyZHlsd0FaVEpKa3pvSE1pdVZ3OEd2VndxNEpraF9iRDVKTlB5VHlGUmNfdFkzNmQyRmg3cmF0MA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590406795
+    },
+    {
+      "id": "news_TECHNOLOGY_The11biggestgamesindustrystoriesof2026Ye",
+      "title": "The 11 biggest games industry stories of 2026 | Year in Review - GamesIndustry.biz",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUlRU2luVHR6VjVaMzJqaTNoWlJIV2kyeHgzNVhpaElkcmdScWY1RVhiUzhLLUtLUkFvWjVCeUFwdUJPaUhFS2J2d2hOSWVreXJGcmw1NVRVME5Qdmt3aHFoUV9CTHhVV2x0UEdhRVRVYXh1QnJfV0JGSDZTQ0tMQ191V2Z2Qk03ZU14SGxrNElmdExE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590405904
+    },
+    {
+      "id": "news_BUSINESS_StocksmixedasAIconcernspersistECBBoJlift",
+      "title": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590405103
+    },
+    {
+      "id": "news_BUSINESS_InTakingOnNvidiaLetitiaJamesIsZeroingInO",
+      "title": "In Taking On Nvidia, Letitia James Is Zeroing In On What Trump Admin Knew and When - Talking Points Memo",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc3U1UHVBdkljQUJlSGdUNmRHclVGZEkxU2MwdzlBcEJadko5b1hiQ1VjTlUydWRyUG1LMlRNemRrTXRhYld2SFRIVWlBU0ljajgwemlYWmtJTEVMMlRFZlBBNFg2aDVYOElSSlVTS1JadnE4YjRTSTY3X1ljajA1SDhJZDRsMUR6dTJJUWFld1VQTkpZa2p1RGxDVnZJM0ZDR3VhN0N6Tmd6YmV0d240Vi05Slh2WVpNZzRfOVRBOU9xU3p3YjFjOEhB?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590405103
+    },
+    {
+      "id": "news_NATION_LawsuitaccusesTrumpadminoftryingtoramthr",
+      "title": "Lawsuit accuses Trump admin. of trying to \"ram through\" D.C. golf course and promenade projects on New Year's Eve - CBS News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée; figure tier-10 (ye) mentionnée; mots-clés viraux: lawsuit.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeExPQ2lZdG1hcTFrYnpQUEhoUDFQN3diTlJuY3B3aW9SV3dDZVhjdXItM25WNTRxZUlzXzlKSE00Z0IyRms0azV2NkF4ZFI2X0Q3YVdJaEZjcDFER2Q5UGkzbDlscFhhYklrajlGQ3ZYUHQxcFZUZ3d4bFlrSWJpdHlFdl9hZlFrcl9YUndMczFCaTU5?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590404325
+    },
+    {
+      "id": "news_NATION_USsaysChinainaccuratelyquotedTrumponTaiw",
+      "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590404325
+    },
+    {
+      "id": "news_WORLD_WithWaryEyeonChinaJapanIncreasesMilitary",
+      "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1QcUxlSU5qX1ZhV3ZLMlQ2WGRnLXgwOUMtTzZwQ1A0QjZhOXlDaEpibTR2bW5ZN19TWjlTWEhiYXgzU1NwM0V1dDltdmwwTFU5aTRJY1JOVmlEbW5yc0RzZlRpeE9CenAtM0ZIV3duUjVoMFY3XzVraExhRkwzUzB6OHRHMVpKaWgtMk9tRzZIZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797590403523
     },
     {
       "id": "news_SPORTS_BuckyIrvingSaysImNotaFootballPlayerNoMor",
@@ -5357,149 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797118358283
-    },
-    {
-      "id": "news_HEALTH_ICouldNeverFindSomeoneWhoEnjoyedtheSameT",
-      "title": "I Could Never Find Someone Who Enjoyed the Same Thing In Bed as Me. When I Finally Did, All Hell Broke Loose. - Slate",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjdNZFJJcEUwQ290T2VOSUYzV01EU25zYXU0T2oyVDBCVzEyMlo3Y2YtY2haLW5KN0p3Sk5TWnY3a0M1VlBkQUFzQ3JodnludFNHeU5tUE1MUEN6UjNRMGtuRmM1TlZQbUh1Rk9Ncm5xRXE2NllYdERhb3RUc294bl9OVDhUdFNpNUxXeWdldjRxSEJJRkw5bENtMVdqRlE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118358283
-    },
-    {
-      "id": "news_SCIENCE_Oneofthebiggestmeteorshowersoftheyearpea",
-      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it - NPR",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WQVpRLUctNU4ySFNYNFBoSjhlS1h3UWJLMGxOQXpJaE80YWNnS3ZuSUdaRWIyblFYX2ZHdVNzLVZzTk93ZV9LZjUyQ1RBNmRfMUtYVlZnWTBCZGF0Ul9qM1FyNVpPZVdTcUxDd1o3YVNMYUppZ05Sd1FTQ2hxZw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118357581
-    },
-    {
-      "id": "news_SCIENCE_CongressionalReportFindsThatTrumpHasCaus",
-      "title": "Congressional Report Finds That Trump Has Caused Profound, Long-Term Damage to NASA - Futurism",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnd1elAyb0lBU2l3cUs2a29LbERzR081Qm1tLUJTMlloMl9HeHJuYzhxQlNGbE1iSmVrN2RUZk1kLV9pUlk3N09rUlk2SG5KNElZXzBuTFdkeGpDVmduaGhNYkpPLVYzdzZMRUI1SG9id3Z5R3E1RU1oemxPdlIwTw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118357581
-    },
-    {
-      "id": "news_SPORTS_PlayergradesIlliniflexdepthdominancein11",
-      "title": "Player grades: Illini flex depth, dominance in 115-63 demolition of Penn State without Andrej Stojakovic - 247Sports",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLWlyV0lSQmVCeENRNUxET3RIaXVNMU94YzFQaGtHYjV6YzN6OWRvSWExZTZUWUVOVkQ1QTBFZTloZ2RQZzNkUF8yR1RPSmR0WnNlQUpVc1ZvWkxVRFlTenVCOUNfVm9ueDI1RGdIWjBVWm91SWl4cUhJR0VLQ2EydllTbTJyTGZlWm5ZSVB2anBpYkR2NVQ5eDVvX0dFNUptZFk5M19wRnd6M3p2MmdyS2VxeDFZSk4zRkx5TmJmOTJxOEZR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118356818
-    },
-    {
-      "id": "news_ENTERTAINMENT_RosieODonnellditchesIrelandmovesbacktoUS",
-      "title": "Rosie O'Donnell ditches Ireland, moves back to US permanently nearly two years after fleeing Trump - Fox News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (trump) mentionnée; figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFVVNzJNR1h5ak1ZN0ZPcTg3aVZjdHZHXzVGMzdNYjJYM05NWHo2Njd0VktOaXhsYlVqOXVzLXBLM0tPOTJtS0xzNDhGX1BrWjNoT0hXcDlsdzBlSTlzR0ZXYkJLUnFMUmpDVlhBVlN0ZkZ5RlFvajMwWjI0X0hrc0c2cDBPNjYtbTVVTmdRUWktVVFrT0Y1d1J3Wldxd0REZnJUUUg2bTBUejVDRFJSYkpaYklKMVNJVVJvWFF1WG9wWV9nMUpaUl9KOA?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118356107
-    },
-    {
-      "id": "news_ENTERTAINMENT_BostonCallingcancelsfestivalforsecondyea",
-      "title": "Boston Calling cancels festival for second year in a row - The Business Journals",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHd4T0NhbmNnSWlrX2pxMmlMTmo0LTVWdGZTNWR6czVKd0xuaGZsWmFfSmUwbnJhV3dVYW1GMzdNcjV1U3Y2dEluUURneGd3M0J5X3hISlpyem02UWZGdUQ5V0NSWkFja0hRWUJySWo3WmVhYWdmSzlwOHY1ckIxU1lQU0hYczB3RWd0U0E0WWc1Zw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118356107
-    },
-    {
-      "id": "news_ENTERTAINMENT_DoechiiSaidGotyeOKdHerHitSampleHis10Mill",
-      "title": "Doechii Said Gotye OK’d Her Hit Sample. His $10 Million Lawsuit Disagrees. - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée; mots-clés viraux: lawsuit.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmZ5ZDQ4ekZLeG9QVWRpWTRiWEgteVJ3ZjZKcS1RblNIa3IxeG42eTZLNFdMZnk2cHloOE9paEFTamlSeTM4dTB1amJXZGVBU2tFSjUwYVJtMG5tc0ExSUh6TUcwOVBteldMUEwySDJSeGhkMjVEdkpYQ3N2SmNWTFNHQ1hwdms?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118356107
-    },
-    {
-      "id": "news_ENTERTAINMENT_AmalClooneyDebutsBouncyLayeredHairChopan",
-      "title": "Amal Clooney Debuts Bouncy Layered Hair Chop and Blonde Highlights - InStyle",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUVlTTEhHUEV3OUZyWDItcVVUaDQxT2x0VXVaWmk2UDhCR201ZHhhYjVpVnBQMUUxZFE2UVBGN2NnaTliZDRYdndpLVdTWHNtUmlNaGdzN2U3UjEzSjFxWVNaaHQzMXp2a194QW1fV3dmM2t1ME9wSUN1am1YZFIxeFJlaXYxeWlNdHF1bUh0UkM5RDI4MHdaclI4cw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118356107
-    },
-    {
-      "id": "news_ENTERTAINMENT_DonMcLeanandBobDylanEndedAllegedFeudYear",
-      "title": "Don McLean and Bob Dylan Ended Alleged 'Feud' Years Before 'American Pie' Singer's Death at 81, Source Says - Yahoo Lifestyle Canada",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YTENsMF9nX3hfU3A3Ujl4dGhjMTNHaWEyUV9MbWxzd0tWemtGMzREa3MtZWE1WU55Vnlybl9CN0JzV2FZQkZZVnBHaHlLYjlNV1d2Ym5vWWN3RWhTNUI4OGw4RmhNakZPdkpQT3Rlal9aZ1ltbmM4?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118356107
-    },
-    {
-      "id": "news_BUSINESS_DatacentersareeyesoresBetterdesigncouldh",
-      "title": "Data centers are eyesores. Better design could help more than just their looks - NPR",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTU3aC12Ri1YN2tsQWpkcXVVTXAxYmtCT3NiLVBtam1DM0xPZXVwNXN3bEhvbEF1bjV3LXNEV21IUDBIQS16UEEzM3podloxS0hNUkxMUmphQy1RdExUWG5PYzZFTXZRSFc1eGFWS3I0Rk1ITXJYb3lEc1JscE5iQUJuSTZDZw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118354660
-    },
-    {
-      "id": "news_BUSINESS_NatalieHarpemailedFedboarddemandingitben",
-      "title": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal - The Independent",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118354660
-    },
-    {
-      "id": "news_BUSINESS_TrumpordersfederalcybersecurityreviewasA",
-      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118354660
-    },
-    {
-      "id": "news_BUSINESS_CanadaPaysCarmakertoMothballPlantandKeep",
-      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118354660
     }
   ]
 }

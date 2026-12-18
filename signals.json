@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:58:23.138610+00:00",
+  "updated_at": "2026-12-18T04:20:32.374374+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
@@ -2233,6 +2233,160 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_SPORTS_BuckyIrvingSaysImNotaFootballPlayerNoMor",
+      "title": "Bucky Irving Says 'I'm Not a Football Player No More' in New IG Video amid Retirement Speculation - Bleacher Report",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbnRna0duUGZCRFNtc0NUZHMyRmI2aWFiQzVHbUdtWDRSeWtOeFBSa2FLNm1SQ3NHSTdmRWZRd3JnRXM1dXluRlNKb3FwQXMyNHQzT1F4SkdHZWI4SFRscmFJYnpDMDJ6UXpza0ZVdW4tLXc5Z1B2LTV5SVUtWFJSanF0ZGhxMnZVcE12MFB6aU9MLXVvWGFCSUtmOFN1cVNZU3JFcl9wUVVuNm1DS2xFVTh3blFWaDZReTZGUDJSUW5yOVlGMGoxN3h1eV8zUTg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567601652
+    },
+    {
+      "id": "news_ENTERTAINMENT_JimmyKimmelthanksTrumpforABCcontractrene",
+      "title": "Jimmy Kimmel thanks Trump for ABC contract renewal: ‘Without you, I’d be at home’ - The Independent",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPendoeXJET3ptOVVud0F6TUNYOUhyeldLUjZDa21WeTZPMl9nd1A3cnNla2dUcDZOTE1nSFpBTFk4ZU9vODVVT1gtVHhnbUJYdUo1WU1IU1hUWGhVRUt5WmtlTUlRNGlvZDZ5eUpqemtOVTZaWFcyRndNbXVzYjUyaC1DOFZ2OUpUanZOanRWT3FZb0VlRTY3TGN5XzRZekRaSFN6WVFBS2FfdmpiTXVB?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567600819
+    },
+    {
+      "id": "news_ENTERTAINMENT_JamesTaylorspeaksforthefirsttimeaboutthe",
+      "title": "James Taylor speaks for the first time about the ‘shocking news’ that fire destroyed his home - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTRiWmV5TWszMTI2dHVmMmlMSG9NWmhEZy1ZdTJlRUR6ZF9CWVp3RC1qYzFHX2pQUENoVzNMMEdGUjE2U1B0eGF1YTBLMDF1aDlzM0lxVFpCTXc1bEVpUWQ0WnI4MWZ1ek0tN0g0X19WSWh4Umc1MDJ2UE5vdlVwckdMdURqREZUeURfVjkzdmFUOVVteU9OY1ZPdEYzZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567600819
+    },
+    {
+      "id": "news_TECHNOLOGY_ReportCrusaderKingsPublisherTellsEmploye",
+      "title": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A 'Personal Choice' And That 'Refusing Has Consequences' - Kotaku",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQTY5Y2pYeEFKNUFrNFdjTnh4S1Exb0dEbUVtMnJrNGNXeFZBbUZsaW1BSEtrNjNzRDA4SGF4ZWNRaTVqY1MyR3JqYzAtZy0tM2hWUS0yNVE1RjBiMzB0NE9BdV9MRGp2UWktSzczbnRFZFVHcGY1NGdKMmI4eXkwdmZrSUs2N3UzWXY2WEM4V3JncTJuZXdHSWZmb01lRl9GR1QyVW5EOFpuTnpLQzlDNjFPQm5PVW5YYlBJVkRDeFVHMVRveDhhdVZNU2x2ME8tSGZoeWFFSkVIQlJNN1FOZklFTlEyYk40Tmh3bGx3?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567599993
+    },
+    {
+      "id": "news_TECHNOLOGY_GooglesAItrafficlightprojectnowcovers44S",
+      "title": "Google's AI traffic light project now covers 44 Seattle intersections, saving drivers 86K hours a year - GeekWire",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWJhcV9yZXU4Vm1GbmowWWZxZ3phc09nLTU1VHpGYTg0TE1Ydzl0eWNwaG5tbk9jLW4zWTczNDlzVENiWnlFZVE2amlCOHNwMU9qVmE0eDg5S3pCMURzVFliWkd2bHNCQ1B5MUtmSDJ6bWVNcjhiUjBXcE8zT2JhYjJFY3l3Mm93NEFmTEw0MmtzLUJrSTVMRkxNMnU3WkFhRTNTZHJLVnRfbTduR2VVTFdKaGhLWU5sODJBT3I1aVJHS2ZzYmtPYTM2VQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567599993
+    },
+    {
+      "id": "news_TECHNOLOGY_FromAIStartupstoMusicCatalogsNearBeertoH",
+      "title": "From AI Startups to Music Catalogs, Near Beer to Healthy Snacks — Meet the Dealmakers Who Drove a Year of Game-Changing Transactions - Variety",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ub0dQU0lXenFuOF9jWWotVlNsWDZwc0tlc0tHS0tpMUd3UmlqU1o2RVRqV1RNajluM3dIZ295Y2xBZnFMUmctOGhrQzI5c0RkVms3bg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567599992
+    },
+    {
+      "id": "news_BUSINESS_WarrenBuffettsWillSparksTensionatCNBCSta",
+      "title": "Warren Buffett’s Will Sparks Tension at CNBC: Staffers ‘Rolling Their Eyes’ - Yahoo",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHFHUmYtYkp6aWwxcEY1Vm5ENHcyN1RYOVZVemcxUmFOZlB5OS1pV0ZBbU1MMEpUY25ZMUYxWHJCc3BkRDR5Qkw1dDlrNzlSYjhyMWZNdXpPT1FqdWFEQWVXOWpCLTJieDhWWlEtcEFsX09EWTRDTHRxQU13SkZrYkZpbjZsMGpRWkhqcS1ueFc5SnBjR2s1ZzRmWHNnT1VBbDZsaEtsNFNOanlfeEFZT1lXM2haeWdjdDNnRHZsUQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567599076
+    },
+    {
+      "id": "news_BUSINESS_UStobanChinesecarsalesuntilatleast2042if",
+      "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law - The Guardian",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU21RTjQ5RkhIRk1vWjRXcUJYWmZtV1BJS2RzNVFHSU82U1Jyd3dXS082QUpFQVJQdUpJczRnbmRQOXdxTVMzRXp2bGVrYjRYZjRZY0Jsc3BCT3JJaGpCUXctazFIbVVPOWtQZTVLUjd3TnRvQVBCbWxWRUZSWjZKcUdOX0dNUllIajM3cXh6cnFWQmZSNHE0U3Iya094aGRRbE5IMEV5YzZlVk1qU3ZGMW5OUmc3N2Fzbkh3VA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567599076
+    },
+    {
+      "id": "news_BUSINESS_HowFridaysrecord9trilliontriplewitchingc",
+      "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally - MarketWatch",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeVBCbG0tOHltQjNtMTlyNFFvRWZkSDU3RUk3RlhlNERNaDVzeDdMZWtUMUd5TFJ4blVza05BS1hTd3RScTlPUlFIRnNFTkUwYjE0UFBYTG5RZGtPLThTaE9RcG5HX3JWamFfWHBla2ZmYlY4dzRDTFlFdTk5M0xNZU5VSnhBOTRJeTlxSndiSk1vUGNRdXhSTm93aW5telFHaDY1VlZkdTd2MmRHRlpyYm9kQzMwNVl3XzZ6Y2xaMnR4bG96NS1fY2YzdUx6ME5WakE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567599076
+    },
+    {
+      "id": "news_NATION_TrumpFiresTammyBruceasDeputyUNAmbassador",
+      "title": "Trump Fires Tammy Bruce as Deputy U.N. Ambassador - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa1pGTXdqdzg4REhpOWNCRU5wazROWEE2NWpnYU1xWXM5anlQRktnZGI3bkFJRFNaOGJmVmhfU2MwTXpsMGpPWThMZWplcFJRTFFYMjlYUkExVmgxeG1iNW5ocjkySnR1OFY3ckdqX2t2cXRiVjVhZ0tEUGhJTHVBeWItTlkya3ZSV2xJRm9UU2U?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567598139
+    },
+    {
+      "id": "news_NATION_Trumps11thhourvetogiveshisbiggestRepubli",
+      "title": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh - The Washington Post",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXU3WmVLekk5cHI1djZ6dlk0bjFvMEktYThsYXljRzBCTmlDSFJhT3ppb1hPWkxVd3g4LWFOUHpIU29KZkZVblRBQXpobU9PMk1UZFp6UzBaWFQzRUJVMUVDbUpqOGF5VkN4RkpLc1dlNDNGZ3otcElxMkpPVk4xeWRzNTlUY3ZzSnVJZnlSU1BuNDU4dWM2ckp1UzRlSDJUSFVjYkNSelhUMUxFUmV0Ykt0bkN3dWhj?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567598138
+    },
+    {
+      "id": "news_NATION_Judgereleasesthe15yearoldgirlarrestedaft",
+      "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée; mots-clés viraux: arrested.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567598138
+    },
+    {
+      "id": "news_NATION_Trumpsimmigrationcrackdownisalreadyresha",
+      "title": "Trump’s immigration crackdown is already reshaping America’s demography - Politico",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2xhb1Qza2xlRGR0eVhkZ2VwMTlDZ0JwVmY0R0p0cEZnSTdOaHVGZkpfYmxYYmpoUFV4RjJmX0lZQUoxY3VJYWl1b3Qybmh4RnNXSFlxMFQwSncxYUtDcUJZN21faG5ISTBvcWJOTUNCaWlxLUFMTUhqancxc2dtQXI4T2UydjY4OFdiUVZkZjAtQkRycG5ZSVVqeko0Tms?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567598138
+    },
+    {
+      "id": "news_NATION_DCattorneygeneralsuestoblockkeyvoteonTru",
+      "title": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects - NBC News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUpmM3VzZjVBWnJFMUZDdmxMNXBPbWlsdUFsRVJHUGktNFhQeE44Z2JtZmcwUHF3NUJVWkp2TmJwQzdzQ3d3OTJLektqVkx1RTlsM05HOUFTVG1wckdzMDJmVFNLdXhVb1JWTUw5QmpkMFZaM0wzMmdHd2U5MVBIM1l0YzJNeXZMSHpKR1ZiaDVFc2gwZXk2RDAxbzVqSHp1UVY1MC1QbFBNUS1JbFRTbHZ5SzNfeGlGOVY0WFdDb3lObFpBcGZmbFZPNDhvZ0w5?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797567598138
     },
     {
       "id": "news_tech ceo controversy_TrumpTakesNvidiaCEOAllegationstoXiinDire",
@@ -5346,160 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797118354660
-    },
-    {
-      "id": "news_BUSINESS_EffectiveAltruismplantedjournalistbehind",
-      "title": "Effective Altruism planted journalist behind TIME’s Dario Amodei ‘Person of the Year’ cover - New York Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkxIRm5IV05xcnZ0RGN0cUJPXzg0ODBqRUdEZUM5Z215ckVTVkxVV2R6NEtjUjhqNXd0LXp2OGFoVUNvSDVQX252M1dveXlHX3JUeDIydHpZd1NzeWNpaTN4TERMODhmZDl3QXRUR0JwUVpobFZ3RE1RaFJIRV9vbFBzRURLTTR1Sk5kM0gzZnNyNWI2X1l0SlBwTUtaZDZiajRQYnd2NXZOSGFDMnNWTUc0MVFkMF9ZdWNUVkNVZnNMR3otWXc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118354660
-    },
-    {
-      "id": "news_NATION_TrumpSignsTemporarySpendingBilltoAvertGo",
-      "title": "Trump Signs Temporary Spending Bill to Avert Government Shutdown - Yahoo Finance",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXpLWUI3UENqV21waUNpN1hTVng0YTdkTXByYVZlOUtDY1F0NzJWYkszWDg4cnNpdXBYVXZHZnpxWHczekhWeEd3TGNYQlMwYjAtdVNnVEJobUoyX2RzRTcwbjNTQ0pPaGhydFU1aTczSmNkNVpSQ3YySGg4MkNhS18zcUNJc2VZWHJySGtKWGxxUmVRWmV0eG5rRXNua3BDZVE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118353957
-    },
-    {
-      "id": "news_NATION_BodyfoundwasheduponbeachIDdas50yearoldwh",
-      "title": "Body found washed up on beach ID’d as 50-year-old who vanished on Thanksgiving - New York Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pfYXNtUzdRamZKbklVSC1lbDRxRkRWcDNNaHJqaGppdFY2cGg5X2pBb3YzY3dRRDBlLVNEY2xHVUlXU0plQnk2bXVTN3lvYW1hY05oYWhLcnNzejAyNDl5dXl3ZGF2RWhibVVHVldxQ0VHTzZDcFNmTkVNYW9sNkoyN2k2Y0NLMGhweQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118353957
-    },
-    {
-      "id": "news_NATION_WhyisTrumprampinguppressureonCubaandwher",
-      "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in? - Al Jazeera",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée; figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWFCd092TjZNbUl5WVlzb0JqbmRKUmJ2WHVyRFJWREtrSWJKLTJPMDJzUkNTdzdLUUVFYlcxU2xyVGtqLUdMdFBodDVWQmRiQS1SNVoySnp3cVZoemtvQ0tKT2VEV0NkbmhuZHhvNS13T0xrSmdHelBGZnJOYlpTZFNueE1JUG03THNGTTZPdnhOOXBqcnlVVmhud3RhNF9vQTN1Rld1NUdMaFV6X1HSAbMBQVVfeXFMTlRGclBZaEdOeE4zUkY2LVJIZW4tRzJvTW5EVE5GQ1RNd0N0bnRUb3RySnMzQ0RsVmNmWE5tZWdGM2VQcHd0X3F5Vzg4ZjJrbGdVNUY4R01Sb1VRaElDXzA0RVV5M01nWV9vZGxfVW1rb0Y4ZGEyNnk1VWhZeEc3U0h0NWp5emg3U3NsSm9NcmsycWZ4cEtweUxuV0pHV3FPckV5Z2JjZ0ZXNzA3Q2ZBajc4eGc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118353957
-    },
-    {
-      "id": "news_NATION_TrumpinvitedworldleaderstohisDoralresort",
-      "title": "Trump invited world leaders to his Doral resort. Many said no. - Politico",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUMycm9SX1I1b3FNckp2alpHSjRUSjEzN0tWRWh4R0JZTHgtM2llbzVWbFE3eVZxWWNOcE1xaHZ3STNSQk0tZGNPX2pjQ0FRSDNWNmV0eHZwWk9hZnNLSmxkRENOQVp5a1dDN1Vma2FuVGo1QllSYkFrOUR5RG4xdnVqS1lkc2VkM0xzZU5aWQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118353957
-    },
-    {
-      "id": "news_NATION_TrumpraisesvoiceatZelenskyyandurgestript",
-      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXJkYUUxUVVkZFFIaHYtck9aQURHWmN3a0FMZnZNODA4REY5NTVVNzZJbTdsYUhFVjg0bEdZQ0dnbk51bVRQTklCcXdjWURpMDhlaTFYN3FSS0pTVEg0SDBQaHozMkU0enRVRWNjMmFzaVZMWFNDVTVzck5FdTZjeTFjZTBVZGc5bVRXS0dYakE0X28?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118353957
-    },
-    {
-      "id": "news_WORLD_CatalanseparatistPuigdemontreturnstoSpai",
-      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile - NPR",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnBZaFpnbkU5SWczT2RZOGhiaEhaeVJQODhiUEV1S2FZYXVKeUxuVE9pM1JkOFhCNG1rWnlNSjlYSkVfNlhmYzV3UnExSy1PRG5XZ1dITkN6NXZZRjZHcF9IM3BFQl9wM0lsbVdQSzZtVzhBclJtMG01RzVxeWJqTVY3aDNhbGxiMzlfWWVNWkQxZXo3UXc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118353259
-    },
-    {
-      "id": "news_WORLD_TrumpconditioningauthorizationofSaudinuc",
-      "title": "Trump conditioning authorization of Saudi nuclear deal on Israel normalization – report - The Times of Israel",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXA2NzRyWnJ6OHg3ZENmOWRxU3FPN0lzd1d0eXU5MDRGX3VJeW9waUZqa3pCUk15aVhIcW1PYVdQRzNjVU05Q3dIbGdwbnpfOUlwdU14akkyUUZzNEh4NkJMYkpKZlQwbExBZ2dGQUtWY3NSWFlvaTk4UHpJclYzcVNZa3BoeTNZeU1kZkVVMnVEOGFZWjRKS0tCNHB4aW14eTh0TldQUGFNNTY3enc4S2JrZ0FablnSAbwBQVVfeXFMTWRxUlV2bHBZUU8xR0RGSk9uQ0dWdDEtU2NkdkN2M0NkSTItbmRteEM0c0FoVkdla3gwdDNGV29DWFc2a09fUWNDZ2Y5bGMwVndQQ0ROck9ycWJzQm9GVWVjcFpBTDZiRzBNbkRFNHhUZHNFWlRQRGowR2Z1MXdtR0R4RVdTZV9nN3FUOC04ZDRpT2ZEc0V0TGdZNW1MZkhDb3F3cTlRVVBMeWVYVVd3LWpuOVkteXNZSWVvTVQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797118353259
-    },
-    {
-      "id": "news_government shutdown_USSenatepassesbilltoavertgovernmentshutd",
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797062086487
-    },
-    {
-      "id": "news_government shutdown_SenatepassesHousebilltoavoidgovernmentsh",
-      "title": "Senate passes House bill to avoid government shutdown, sending it to Trump - CBS News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yT1V1REtsZzB1TmM0NDJmeW0wZndiUHk5dU4tNUQyX05tTklfNVRRSHRoYkhoS3N5aGF6UHhGUlhFYmU4RXVubi1iVlA5SFhoMVhDTjZ6NjJLc01vWWhVUE1RTFhHZGhtUm5zVDVoSQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797062086487
-    },
-    {
-      "id": "news_government shutdown_SenateOKsbilltoavertshutdownpushingkeyde",
-      "title": "Senate OKs bill to avert shutdown, pushing key decisions into next year - Los Angeles Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (government shutdown). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM25ISVBSY3pfOUxaaGRqRDRCTFhQNXF6dTh0VUp0eXlJUnJiSkUtSXhOc3hQTEVBMHV0SDhMN0tXWFNTN25idmlka0xYdGVhYVlwUGlPcTJ0UURoU000emtNWi04dXo5TDNPc0d4dWFIWF9IODJlZEpBWExoaV9mbm5RSWxKRlp0U0cxMGFpaDlyRmh5ZXZub2Y0cUk0cmlSTkh6eG4xNmxOOFRSNllERFZxWDhWLXpqTkM5S2ZFLWhVaDZmREgxVmNMS0ZBcml6VUE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797062086487
-    },
-    {
-      "id": "news_HEALTH_Michiganadds30newmeaslescasesin4weeksnea",
-      "title": "Michigan adds 30 new measles cases in 4 weeks, nearing 35-year record - Detroit Free Press",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaEI4aDhkRzV5WUtBTkc3WU5rbWg4Q3FmT2Jhc2xfTUQ1T0hBVVJ0a284aU45MzFOQVkzek9NREtuSmc2anpGQkcwY3ExY3EtWmJzV2NpMXJEUmVMWUlvTWlOb2lXSEVzNVE5cVhwd1kxdnNfMy15X2lHb1RWRDlQaWoyeTdrTjgxLWxhUEFNMVNhckdNOG5rODN0ejNWa29DWV8yV21qN3FoVHFNRDM3ajdhZjM4VWxjc2FxQm5jUWlaVTBGSWVFbXJB?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797062074834
-    },
-    {
-      "id": "news_SCIENCE_After8yearjourneyapairofprobescanstartun",
-      "title": "After 8-year journey, a pair of probes can start unlocking Mercury’s mysteries - The Washington Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFQ1OV91R0Ixc2ZLYk1EenBCaXVNSkxkSUVlYTJyV25PTWoxVHYtYUl1MmE3ZkE1RGZ6RTRCSlBtMHNfZjNDRXZDajdkUllzSDN5VXliYVNkSWxVTDRSbnNEZmJQZ3BJRVhwYjgxTEYxMnRoMHhiY3N2cHdrdzZJNmlIVTRTTG4xSHhPZ1MyOGNNckU5N0h4SGxNQ2h0TkRBejBZbzhQLTdQTWI3blozMlZNaV9lWEE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797062073519
-    },
-    {
-      "id": "news_SPORTS_LionstightendSamLaPortaagreeto4year76mil",
-      "title": "Lions, tight end Sam LaPorta agree to 4-year, $76 million contract extension - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmdRaENIWjZlZEVDQURqLTZFZmhNcGZwcDJ4dFVUcmk1eFdENGhQaDNQeXJ0T2NjUnlXcmNvajNzcl9ia2hOeG03MWxFcEZ5VnVrRjZMRm9GZzRWNE1kUHlyTWZYc0UxM2NCZWhGaVBRZzd5VkpQbFoxbEJLTzlqZlZCemVFQU1pejhCaWlMZzVvZlk?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797062072797
     }
   ]
 }

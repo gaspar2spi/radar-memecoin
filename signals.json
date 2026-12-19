@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:07:12.451354+00:00",
+  "updated_at": "2026-12-19T22:03:21.392681+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
@@ -2288,6 +2288,83 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_TECHNOLOGY_ItsurelookslikeLGtriedtocheatonTVbenchma",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year - The Verge",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55dnN1NmQ5U1U2NldpZndSYUpacWZGNGgySmc5blBVOGl4MWNrSFZRTzF4TVo5NlpFaDVTY0V6N1Y5S1g4OVpNUHNLTzZKSVlSYWZuTmFIem1RVDF0ZUViUVQyZG44cUVHU1RybEVOOGo5VEU5YnhSVHplN3ZxUQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797717769739
+    },
+    {
+      "id": "news_BUSINESS_RetireesCanLockIn52000aYearFrom1Millioni",
+      "title": "Retirees Can Lock In $52,000 a Year From $1 Million in 30-Year Treasuries. Here’s What Dividend Stocks Pay by 2056 - Yahoo Finance",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWnpQdldIUjB6Q0Q1aHBBRTF2SExNMGlUWWNNWVZtUG8zVXdZTzdjYzh3US1sV25mV3JyWGhMSnJFZ1VoQzVSM3J3akl0M2xyYVNTNmdFWVhqeXNfLU1MR19Wa1BGbVctMXNnWkE5dFZ0aG5yVHpwY3NlLWs3MjNBNkpNc0RTSGxrTUlHa0FQeUk?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797717768763
+    },
+    {
+      "id": "news_BUSINESS_SurlyBrewingfurloughsemployeesinfalloutf",
+      "title": "Surly Brewing furloughs employees in fallout from federal hemp ban - Bring Me The News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTRjbUNSbzJfSVdIZkQ2MjNhMXRCbHdXczB1X25aU1VERi1US0hQTWptQUVmTmVnNHAxa0xOVlRWYUVJMU9rTmNjd1FiUzBfZDI4UjNWSDhkSEd6RXBUVEQ0M2sxVGg2bTF6S0ROcTM1Q1BkYnAzRWx4blh1clllRVgzZ09DZkh0Wl85TmJpa3RtT1hBeXlXNHVpUk95Ti1qaTB5Z29mT19XYUptSkw3M1B0SQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797717768763
+    },
+    {
+      "id": "news_BUSINESS_WhyWarrenBuffettswillirkedElonMuskandcau",
+      "title": "Why Warren Buffett's will irked Elon Musk and caused an online uproar - Business Insider",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (elon musk) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamtrLTVPSlB5ZHptM29iZDBFcUllS2dVV011ZzJPTmt3R21CTUlsLU9uSHliTFhNZlh3bGU0alJmVjE0Vk9lWGZuWVFsenp5Y2t6dUZFQ1VvS1d0Nm5BbnRyWkN4bDQxR1BFX05GRXNROF96SGdQdnpJSUoxM2tSUzRUazNuM3E1RWpsRlJIUGFVWjRmVWRia2pCeE9oNUR4UURPdjR1OGR3QVIzbDBOWjB0TQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797717768763
+    },
+    {
+      "id": "news_NATION_JudgedubiousoftimingofDec31commissionhea",
+      "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects - PBS",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1hFeEdoUmd2TDZvTHdaUS1lT1lFeV9jRUJCM3prdV9xYW1mRkVrT0EwTjJZRDFBcUUzNWJPZUp0RS05YkxUdFZuWGRZeW1ld0VwdVNFZDEyZlFrVnQxZ2ZGcV9ZdGxWRFlCYTF6bi1LREd0UTdubEo2QndESnhILW1OOURDdUJKZ3BMUGZZU21pUzBPcFAtVy1URVdxM1BoVjUyZVZHNGJPcU93TS1rQlFRQQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797717768053
+    },
+    {
+      "id": "news_NATION_TrumpFoeThomasMassieGetsHisHollywoodEndi",
+      "title": "Trump Foe Thomas Massie Gets His Hollywood Ending in Epstein Vote - WSJ",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmNJQUJ2UWwtaXg2TWY1aHluSVliOEFZMlhHd2o3WHlVbTJZaDlFNlRDZ1ItWU9HMC1QOFV4RWtlTmI3Q2JyMnB3UU5fNXllejcwc3RDeDJnSUtMSHZrdURDMG5XSV9nX1VXT1g5N2FvbHpYa1RJVWxfTmlBMnQ5Zi00TE5aR2I3RGxDcE1JWDREREd5ZFItbkJ6S21zZENGU3BBZTBpSmx2ZGk0ZjVJ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797717768053
+    },
+    {
+      "id": "news_NATION_RochesterMonroeCountysueTrumpoverLakeAme",
+      "title": "Rochester, Monroe County sue Trump over 'Lake America' name change - Democrat and Chronicle",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2taS3VYSFJEejd4SS1hSDBzUW5EaFozb2huV05aWWh0aHVWM0pZWkRtNjR5TkxKdE9NQTFVMHplY25ieFJNVDFMODgzdGZ1eDZJOUZPNWN3aE4wc1liWXFhNlFMU3JySjRhYlRadkJfRWdHZjFJTzkzNjNEVHA5TTZjNVNPS1pqNmhFREFGWDN4SWZ1ek5EeVNCbEFnTFRpejBhRDB0cFFScndqQkF0Sjk5cEFBbEtDTy0xMVhabzQza2dCaFBJWmxn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797717768053
     },
     {
       "id": "news_tech ceo controversy_UStechCEOsattendTrumpsG20dinnerNvidiasJe",
@@ -5423,83 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797442217866
-    },
-    {
-      "id": "news_leaked footage internet_AvengersDoomsdaysPostCreditsSceneHasLeak",
-      "title": "Avengers: Doomsday's Post-Credits Scene Has Leaked Online — And It's One Of Marvel's Wildest Efforts Yet - ComicBookMovie.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (leaked footage internet). figure tier-10 (ye) mentionnée; mots-clés viraux: leak, leaked.",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUFBvX1lPb2ZsZnh4WWhiUW96X2JlVFNyTkVUc3A3RURUenNydDN2RDlQTmJmUUk5QmxEMFNzRFlXLWIwbnZKcVcwQ21GVGx0cUNaeWE2REs4Rzg5RjBmbjJlYkN2SVVkNjFVWF83VGNxMkVGdjRhMUVWUFhsS2RvTmEwelJLbGV1enl3UURkLXMtaHc2X0tfejdycW93cTVZeWtwQy1JbEs5LWhfS0M4R1dxM0NjckxLMjkzemd4dkpKa3g1OG8tbHctU0IxeUxkcVdfRzMxT1dvcDVFd2R1YXQ0N1VNdzU0akxGZDNPeEFoZw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442217865
-    },
-    {
-      "id": "news_leaked footage internet_BolajiIdowuallegedvideoleakPastorfacesfr",
-      "title": "Bolaji Idowu alleged video leak: Pastor faces fresh scrutiny as old clip emerges - Yen News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (leaked footage internet). figure tier-10 (ye) mentionnée; mots-clés viraux: leak.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1JFOFA0NFM3UkJHSmR0dUt0V2lUNWxaeEMxc3JuYUx4QVNBS0NFM3RvWVJJcmoxcUV0WXZhLWVnZHBqWGJRMG5vMEpaNWJjUHpqOUlDZktLc0F0WGp5Z1RPblpzZ3VKdWpsYnNPbGgwbUdBeUJCc0doY0RkT0VvSnc4V2czc3gzOVhrdk5BNFRCODQwMUlFOTg2M0c1UGZYUkFNcTJKQ1kxSUdJcHYzZEZ3dw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442217865
-    },
-    {
-      "id": "news_crypto coin viral_WhatIsGORPCryptoWhyThisViralMemeCoinCoul",
-      "title": "What Is GORP Crypto? Why This Viral Meme Coin Could Become a Serious Market Player - Bitcoin Foundation",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (crypto coin viral). figure tier-10 (ye) mentionnée; mots-clés viraux: viral.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGd3N2U3cmFnNjNtU1BhZWdESmNVaC1BcnNpUDRmYkhjc1UtVUFsYmVrN3lBOFJRWTY3Y25UcVI3cVZzU3pvTzk5LUpTV0dXM1h6WE9tZENFcW51TXFCZThwa3ZXNHVUSnlfVHB2Rm5ITi1lZ1Y2U1VycFp4aTdsb2FKekpZRXktSmtJVDNhQXdUc1lxclZpWVhVdVcyUmJXMDVNRzFQTlJ5ZEx1VjZRWjZ6YTk2T0o3ZnhaR2t3T0pLWGM1?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442216775
-    },
-    {
-      "id": "news_HEALTH_ThisMentalHealthConditionIsontheRiseButI",
-      "title": "This Mental Health Condition Is on the Rise—But It Takes an Average of 12 Years to Get a Diagnosis - Women's Health",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée; mots-clés viraux: rage.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXVjSGFoVGFwVzBLR2NBLWE0VmF3NEF5Y1JvSDU3cjFOejVqTndYelBBQ0V2SkhTSjIxeHk4d1c0amNEemMxYWJPU1pXaDg4VlVpSU9WMFlNVVRrY1g1b2RQUGRSeFRzcDFxaVhDdExWNU1RT2RIMmNKQnB0T3ZJQ0FyWDYxSWlPZ3h3QWltbmIwQQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442214747
-    },
-    {
-      "id": "news_SPORTS_EveryNFLheadcoachhaslastedthroughWeek14f",
-      "title": "Every NFL head coach has lasted through Week 14 for first time in a decade. Will a 20-year streak break next? - Yahoo Sports",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcGVGNGl5NThpV0Npa1l6cXdOX1ZMRU9xN1cwM1UyeElxUWtFXzRfSGNuX3hpeFI5MGdERTRBZ1hYSGtGWWhPMzhmbDF3TDdNS0hjQVRzYlp0OGE0eU1FaDRTMTEzQlNGOTUwMkExMVZ3OXhpYTUxVERzWWVSbktudXBtQnpFV0hld1p0Mk50SXFEM1BhbktpNlIybkUyV1k4M1VWRmgtNnRuSV9MTkdvYVNFeXpIWERjUUNjVWFIejhER1NLU0FDWHpQcnQxYmY4TWw4c0pPSTUtUUpRbktTVkw5OXFhRzByMVpQR2txdzY?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442213236
-    },
-    {
-      "id": "news_SPORTS_WhichBYUplayerswillmissplayoffmatchupwit",
-      "title": "Which BYU players will miss playoff matchup with Indiana? - Deseret News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONkx5ZzJHcXNfMGNVanplVXFNY055RVBFaEdiSkFKQlMzUVlhc21ORW5wdGRaN0JNVGhDamFCMUZ0dmg3djRwQzlIM2x3bThUbEN4RGpFUF9CQVAwQUtqZzJKT3Q2RTc5Rk9NUm45NXM4LUxabV9aSVpBZTJyR2N3c3hxN3M3Z25mN1Byd2EzeTNQZ3djYTBIa0xGWW5NSzBmTEFOTU9iYnozbDZSRFExWG5WNjFUSXQzV21kN0hCcHg5bkZYdW9qM0s5NF9UaGM?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442213236
-    },
-    {
-      "id": "news_ENTERTAINMENT_DoechiiManagersRespondtoAnxietySampleLaw",
-      "title": "Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid - Billboard",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée; mots-clés viraux: lawsuit.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQai1HVngwVnk3MkFraTdQY05ZSVc4NnlYcGlhZDVmcVF5MUZ5S2dnZ1JIc3d1dkQ5X0FiUDE5bmpoeVhNV3ZVMXpjeUd4YkdyU0d0N0pGMUVhM05DdnI3YTFJRTNvWE1NWnB5UXN2OTVkLWIxQ1J5d05FT1lKaFlVRHJScFc5bVJza1hZaw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442212124
     }
   ]
 }

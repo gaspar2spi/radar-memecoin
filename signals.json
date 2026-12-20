@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:43:51.984876+00:00",
+  "updated_at": "2026-12-20T11:13:10.120788+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
@@ -2288,6 +2288,61 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_central bank announcement_WillNewUSFedChairKevinWarshRaiseInterest",
+      "title": "Will New US Fed Chair Kevin Warsh Raise Interest Rates This Year? - Morningstar",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (central bank announcement). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FNbzVqYmVtRGlCTGxnUHQ5b0ZXUUdIU0g3NUlDMWdFalYtbzlVSHBsaGpUTThkTWlQOVlUNnJQRm5qQVRPeUV2elhOS2pFQTRkeDNZbFN4TEo3SHVWdjRyYVMyc2NVSkRoMmlnaW14Tm85VHZOa181RjUxWjB4anZCYUI0RnpJYUZleFdESFZETW9SODJ2cFNNNUU1RWNGVFU3R1JUUzgyMXp0Wmc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797765180877
+    },
+    {
+      "id": "news_SPORTS_Congressapprovessweepingoverhaulofcolleg",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump - NPR",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZUUmp6anpwOHBmWjZBRmpoZnhtVl9qTmRFNi1PRTY0bkJRV0xiY19qMC1GRE1BZW9LRWhRY290cWw3WXc1LUFrWUxZOV8teWMxbkJJdjV0ajFFZWRMbnhkSTNaM05fdVJoeEVrYl9raTkxQ3B4cWlHX0w2R1hLdUpmelB0V0d0T0tKcWtWWQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797765167006
+    },
+    {
+      "id": "news_ENTERTAINMENT_EmilieKiserandHusbandBradyWelcomeTheirTh",
+      "title": "Emilie Kiser and Husband Brady Welcome Their Third Baby, Less Than 2 Years After Death of 3-Year-Old Son Trigg - Yahoo",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2g1NEFJM2dDNTF5UWpSYzdwWFpTdE5fNkJfcGlvdWtCOGJmQWNVRTZXd2gxS2I5Z0I3VjhLVHVfdnJ3b2dEYXY0cVBDMXNwTjhIOUZVMHZqcTJWT0hHa0lHVWpyS0Roc0x0N3BGVTQ4WU9nOGJyQV9QU0w2XzBNNDBwSmc2VV9XNERBR0xhdnZEYlo5Q1JMOThDNjVFcWVQX0JiNWh4cw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797765166258
+    },
+    {
+      "id": "news_ENTERTAINMENT_PeteDavidsononSNLReturnsasHowardLutnickM",
+      "title": "Pete Davidson on 'SNL': Returns as Howard Lutnick, Mocks Trump - Variety",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeU44cUtwUjUzTzVuTjBFaXdRMjdnSmlxX0Z4VGZlU2xLRElkbWVmSTAxZTV2Zm52cUJGaVV1a1V6OEhtX2NfZTFsWnE1WEVPUXBiYVFmMF9CWTIyWFlFWUFGcVdiWFdOSVhZUmROUGYwRzlmRlNLWXBXSVJiZDNzd2x5WnZkLThtNjQ4MGJZQXQzSVU?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797765166258
+    },
+    {
+      "id": "news_NATION_HomanvowsICEwillstepuparrestsnextyearYou",
+      "title": "Homan vows ICE will step up arrests next year: ‘You ain’t seen s— yet’ - The Hill",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjhhRTNVclJLSC1DOElkR3RTYmo0c1dqcEJ1SFBpdFBLZGpmQVNsVTRjdmd4MXZxdy1Ud3BpWkNOamRmNUZTUUhlSG8wM2d0eVlUVDFTQ19qT3hjM3NKVW1WNHhLSFdqLVZXbURlTUh0UW5EbGk0d1JReVlsWkFmREthdmNPWV9uaV9FSE9R0gGTAUFVX3lxTE96c2Nob3ZWTkNsZXBkUUViTHFqd0tVVloxdUhMblIycU1mZEM4TEFHWHFrMnBsbnJuRUpjMzJKdTJvblk5RjFXLUI2NlBndjgxV3o2SmxibG4yR2NWeHU2YlZFZmFORlhkaUpoWjUwTDVoZkZPRm9GM3cwX3NjZjJ2Y045QTJuY2xPeS1WZWpnS2kyTQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797765164105
     },
     {
       "id": "news_election crypto_CryptostockshitmultiyearlowsasBitcoingiv",
@@ -5445,61 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797463858955
-    },
-    {
-      "id": "news_BUSINESS_Trumpadminunderwriteslargestenhancedgeot",
-      "title": "Trump admin underwrites largest enhanced geothermal project in world - Fox Business",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGZ6d3N6bmpBcndmM0ZDZVd4bDNaUHE5dU5uWkI5emZfTHZaUTlFZGtGa2kxTk5Vck9jQTJKTnJ5TGJTeVBfb3F2b29acGJxOHhpVW1WczNCaERUbElUYjV1R084U3VDRkFVamdNZTNDb2ktSlU0dVdWZXZhZ2M0VE00b2Q3VjNuTk5rdjhlZ0hreDE0aG8zdnNMRmdfdXZtRVdlY9IBqgFBVV95cUxNU1RqVW5QVHVXY2ZSMTR5REQ0OUwzeExDQkprQmg0SkhnN05Db3FJR09Fc21oZ3JjYXJCYWVrUURsbXRRZmVJdDdJZXFhNG5qUnlFYWltU2VFRXM3UFZ4VnVKcXFZc3hoV0d2LV9iWjhFRVJqOVRGYkdHUlVEbmRmRldzb0ViOEJUMWNtWW4zY0VJd2NPZ0JlTlZTM1pJOEFmdlYwRWxEREZ1dw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858955
-    },
-    {
-      "id": "news_BUSINESS_AIdoomsdayfearshavepermeatedSiliconValle",
-      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858955
-    },
-    {
-      "id": "news_NATION_TrumpsnewbattleshipAreyoukiddingmeDemsre",
-      "title": "‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls - Politico",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0M4OG5LS0F3OUk1Q0NiY0dCZUxGX19mVTBGMTZUUEdFWWpRd1oxU3dGMC1ScnJLc2lpcW1iRVRsdDdUQWRSb0M0eFI2dV8zbmVlT1JLcVRsdkZGdXU3RDVJbTNqVGlTdXh6ZnFjdTNYTVRzdklHWlVvXzV6VmFhRWdhcWtDMTFxcXc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858075
-    },
-    {
-      "id": "news_NATION_TopfederalprosecutorinDCaccusesbigbankso",
-      "title": "Top federal prosecutor in D.C. accuses big banks of \"debanking\" Trump-aligned businesses and individuals - CBS News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWGNJcG5XTlY4Vjg4SFdEOTQycjhwek5GRkRWQUVUZzZOckhlbTZsdFZ1WXpuQW9CVUx6SXRGYWprakhYRk1KaUJDc3NUcnJDMllnZnpJQTdyUy1XRFRYN3lDaWJCSjlhUUdBUVk1T1VaazhXNmpwYjJmaHo4M09hSUtn?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858075
-    },
-    {
-      "id": "news_NATION_Nvidialeadssemiconductorstockshigherafte",
-      "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858075
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:48:13.440458+00:00",
+  "updated_at": "2026-12-20T05:43:51.984876+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
@@ -2288,6 +2288,72 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_election crypto_CryptostockshitmultiyearlowsasBitcoingiv",
+      "title": "Crypto stocks hit multiyear lows as Bitcoin gives up post-election gains - PrimeXBT",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (election crypto). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDZ1UE9KZU9ldkF4cVRMbGt1blRCeVhWLTVrSG1UVzQzd3Rfa0ZsR19uX21iVjFOcnZqdnptWHoyZDRFQmw3VzNwR19CMWNYRlQzT0lLZ2taTWU2RkJNdGNOUncyZVR1YUxWOUpFU1JmQlgzNHQyMHdvREJwY19scHdONVBsZlE0Y1Z0TnZ2WnV1OEd5TEI4cjBxeFVfOTQ1?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797745419366
+    },
+    {
+      "id": "news_leaked footage internet_BolajiIdowuallegedvideoleakPastorfacesfr",
+      "title": "Bolaji Idowu alleged video leak: Pastor faces fresh scrutiny as old clip emerges - Yen News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (leaked footage internet). figure tier-10 (ye) mentionnée; mots-clés viraux: leak.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1JFOFA0NFM3UkJHSmR0dUt0V2lUNWxaeEMxc3JuYUx4QVNBS0NFM3RvWVJJcmoxcUV0WXZhLWVnZHBqWGJRMG5vMEpaNWJjUHpqOUlDZktLc0F0WGp5Z1RPblpzZ3VKdWpsYnNPbGgwbUdBeUJCc0doY0RkT0VvSnc4V2czc3gzOVhrdk5BNFRCODQwMUlFOTg2M0c1UGZYUkFNcTJKQ1kxSUdJcHYzZEZ3dw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797745412072
+    },
+    {
+      "id": "news_leaked footage internet_UPDATEGTA6LeaksContinueIntoFourthDayWith",
+      "title": "[UPDATE] GTA 6 Leaks Continue Into Fourth Day With Yet Another Gameplay Video Amid Radio Silence From Rockstar - IGN",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (leaked footage internet). figure tier-10 (ye) mentionnée; mots-clés viraux: leak.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ2pPdVNfZlNRX3gxdmx6X0NGNzM2a3N6WGFfYzE3dVNIMjlsMTBOSEZsTXJKbElGQkc3U0pHc0xHblBTVDlUT1VxV2hYYnQzQ2FMMy1UTmxWQUpqMl9zSXBNTDQ5TmhIM1NGYWtvU0RkanE5aE00S09QZFc2bkQ2Q3lZeGxUV2YzU1BlTzFEX3JrMlVOTTRzY1VhcElrOC1sNUhCRjZWVDVJazRqQlVDeVBlZEh6RThSSkNMbEpCOWdOMHFvczFEelo4dzNFSVJsNDh2a2pFdUN0N0xjYXc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797745412072
+    },
+    {
+      "id": "news_BUSINESS_AnUndertheRadarSocialSecurityBonusAwaits",
+      "title": "An Under-the-Radar Social Security \"Bonus\" Awaits Up to 35 Million Retirees in 2027, Courtesy of President Donald Trump - The Motley Fool",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQnFMNTVKQkhJMzRLNnA0Q2gwZ0ZTaE54ZXBKU2ZoMFhHTml1Y0JoYm9wcGFIYTA2Um5qZTdxWU12bzBCUkNHM0dWZE5zcktkX2tsTThNcVJwbW01Tlp4TjNBNHA3eW9CTGpUSHBDVUlaNGw0WlBKU3BMTHBVOWZuSm51YkdRX2RYdWozMmFGYl9YZF9zUzBfUzFFUGwwMHJjXzl4Y05UM240cmx3QWpVME1pc2lGblZLZlN3Vl9WbkpWOTNvOHd6ZmdFMjIzM3AwZE5GSmJWaVE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797745405355
+    },
+    {
+      "id": "news_BUSINESS_Claudes270hypothesesshakethescientificwo",
+      "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’ - Ynetnews",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797745405355
+    },
+    {
+      "id": "news_NATION_Trumpofficialsapprove6BarmssaletoIsraelo",
+      "title": "Trump officials approve $6B arms sale to Israel over Democratic objections - The Washington Post",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797745404692
     },
     {
       "id": "news_leaked footage internet_AvengersDoomsdaysPostCreditsSceneHasLeak",
@@ -5434,72 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797463858075
-    },
-    {
-      "id": "news_NATION_LosAltosmurdersuicideleaves26yearolddaug",
-      "title": "Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister - San Francisco Chronicle",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzlOaDBFTlhsazBNN2psR0JyRWtPem1Yb2JpYmgyYjFfUFdNSTB5Y1A4Q1hYczJKbDFVWExEMzVidGFqUDJDTU9PcFhhZTB1U1VOY0x2OGxybVhMVy1uUjR3bGlOTHJqRGlCblpRQ2d1WUZkN2pmQllmcFdwQjkzYkRXN18zQQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858075
-    },
-    {
-      "id": "news_NATION_PolicecarsburglarizedinOklahomatownwhere",
-      "title": "Police cars burglarized in Oklahoma town where 70-year-old woman was pepper-sprayed and tased - NBC News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGVBTFpFd0Myd3h4YkV3NlNxMnNlWXg2RmRSeVBuanBYWGtFR2dFTHBkYzFaYW5VeW1IOF9za3pKZlFzLUxEcVRyZGsycUs5ODZLdDF0T2VJNGtuR0MtdkZHNHV5N2ZWNVhfZUp0ejVJOXJNN2dvTWtZU2dpTU5kZ1haOFM0VGZQbktXZHlfUHEzenJUOXVDNC1hSnJtM1M3anFmQmo0Mi1ZZGhXRnc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858075
-    },
-    {
-      "id": "news_NATION_MapShowsStatesThatHaveOptedinandOutofTru",
-      "title": "Map Shows States That Have Opted in and Out of Trump School Voucher Plan - Newsweek",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdDdxTldXa1JDM1J1bHJJY2k4cl9wNmtTeWtGdWNtZFpVTEpuNVZlNEU1b21SdkxNaVcwVnVPMm5nNkFTYTZ5dmphMVF4Q0k0c1A3QmF2a0Uxa0lHVGFhdl95ak5PUDFobHd3MHhNM25TYzdFc3l3NWxHZXVkQ0JxZWZlQ3RxSFZrMlFyaWcyQnVWWkVqMjRPeVYtMWJqOXdFcWlJTmZ6ck9ZUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858075
-    },
-    {
-      "id": "news_NATION_TrumptellsReutersheisopentoAIsafeguardsi",
-      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463858075
-    },
-    {
-      "id": "news_WORLD_AtTrumpsG20PutingotaplatformandZelenskyg",
-      "title": "At Trump’s G-20, Putin got a platform and Zelensky got the blame - The Washington Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanl3dDVOTFdxVmdnTndTUzdqamg5M3k1T3BVaG1EaGJFWkxPX3BzVmZmbE1ac3lHT3l2Ty1EMks0SDdRZDFWcDR6MklIVWh2elRKS25ORDNSeXhjVDl2VFRRWmY1STNGVEw5b1ZwTHNfalNtcGVHSV92T2JzYlhBbGtzMTlidm01Q1JPTVNVV3hZbFo2bTdiTWVzcUlFVlk?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463857288
-    },
-    {
-      "id": "news_WORLD_Policefindover200poundsofcocainehiddenin",
-      "title": "Police find over 200 pounds of cocaine hidden in fake onions in Spain: \"Operation with many layers\" - CBS News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rNVA5ZDZ5MFdkSU1rU2NCdkpfeUJVOF9hSndxNFpOT0l0TkQ1OGpNaTNPc3hzazJKZ1dHWUNZdlNHam9XaEdreGNaWTk3RHdwb05WbkRWcXdKOFM1MzVPeFNZRFFRUk8welRVN1ppNFdSYmljeWdFaDVaYjNvalU?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463857288
     }
   ]
 }

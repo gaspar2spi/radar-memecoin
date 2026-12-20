@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:03:21.392681+00:00",
+  "updated_at": "2026-12-20T00:48:13.440458+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
@@ -2288,6 +2288,61 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_leaked footage internet_AvengersDoomsdaysPostCreditsSceneHasLeak",
+      "title": "Avengers: Doomsday's Post-Credits Scene Has Leaked Online — And It's One Of Marvel's Wildest Efforts Yet - ComicBookMovie.com",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (leaked footage internet). figure tier-10 (ye) mentionnée; mots-clés viraux: leak, leaked.",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUFBvX1lPb2ZsZnh4WWhiUW96X2JlVFNyTkVUc3A3RURUenNydDN2RDlQTmJmUUk5QmxEMFNzRFlXLWIwbnZKcVcwQ21GVGx0cUNaeWE2REs4Rzg5RjBmbjJlYkN2SVVkNjFVWF83VGNxMkVGdjRhMUVWUFhsS2RvTmEwelJLbGV1enl3UURkLXMtaHc2X0tfejdycW93cTVZeWtwQy1JbEs5LWhfS0M4R1dxM0NjckxLMjkzemd4dkpKa3g1OG8tbHctU0IxeUxkcVdfRzMxT1dvcDVFd2R1YXQ0N1VNdzU0akxGZDNPeEFoZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797727670124
+    },
+    {
+      "id": "news_leaked footage internet_DaveChappelleFacesBacklashFromErikaKirka",
+      "title": "Dave Chappelle Faces Backlash From Erika Kirk and Elon Musk Over Leaked Charlie Kirk Joke - Complex",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (leaked footage internet). figure tier-10 (elon musk) mentionnée; mots-clés viraux: leak, leaked.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTBCSTVxQk1YUkZtamlndHpQejhoQXg2aUprMm5sM1dJWjNXeXhBV01WeGl6OGE0Ql93RmllWVdXbXRQT0VIZXA5aFliLXV1cXQtUFBTTVAyTVBVZ1JZZUlucnNsR2dQUF9waTMxeHFqa1dZOVZnT3A4dWhzcmRQRl9fNUdzRXh1QXZ3T2NyTklUSjQ2ZDA5dlpaZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797727670124
+    },
+    {
+      "id": "news_crypto coin viral_WhatIsGORPCryptoWhyThisViralMemeCoinCoul",
+      "title": "What Is GORP Crypto? Why This Viral Meme Coin Could Become a Serious Market Player - Bitcoin Foundation",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (crypto coin viral). figure tier-10 (ye) mentionnée; mots-clés viraux: viral.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGd3N2U3cmFnNjNtU1BhZWdESmNVaC1BcnNpUDRmYkhjc1UtVUFsYmVrN3lBOFJRWTY3Y25UcVI3cVZzU3pvTzk5LUpTV0dXM1h6WE9tZENFcW51TXFCZThwa3ZXNHVUSnlfVHB2Rm5ITi1lZ1Y2U1VycFp4aTdsb2FKekpZRXktSmtJVDNhQXdUc1lxclZpWVhVdVcyUmJXMDVNRzFQTlJ5ZEx1VjZRWjZ6YTk2T0o3ZnhaR2t3T0pLWGM1?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797727669050
+    },
+    {
+      "id": "news_ENTERTAINMENT_KylieJennerIsFeelingAliveasSheUnveilsHer",
+      "title": "Kylie Jenner Is “Feeling Alive” as She Unveils Her Shortest Hair Transformation in Years - E! News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée; figure/entité tier-8 (kylie jenner) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObDlCQjVEaVJoWUpPZGExcWZCS2xXbXpTZndSNDRWNlNubjJUWHZxQVVKWVFtN2tXRmgwZml0eGxvMUtJWk8yTDNLdmN5NE9rM2poeGxKUTZUaVlWeVAwd2VBdlBaMmk2U0g0VDZoaU1NQTJvdWo1VmpiUlVUTnE0V2hVbzY4SU5iLTBYbnVPTkV5OG9KcXdFTHZqQQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797727664701
+    },
+    {
+      "id": "news_NATION_Trumpadministrationpaveswaytodeportmoret",
+      "title": "Trump administration paves way to deport more than 4,000 Somali refugees - The Washington Post",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdU91Z2o5Q0JueDQ4V1dLYVl1Z3VLbFV4VS16c1VYdC1SMEdidm5NY2Y1UW8yUVoyNE0zSkFOcjlEX1RBak9URzlDbU1kS0FIS3puU3VRejJpd2JVSTg4QjZfQVQweEU4TGZjeFhxWXExMjRZU3FQNDdPX0d6QTdFVE5VZlVSQ2ZJYXN0cHF5UFAtREJzSWt1ckJsWkxKWUswYUF6ZW5xX1p1dzYxTnJ1T182eDFPTFlsODNSVg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797727662529
     },
     {
       "id": "news_TECHNOLOGY_ItsurelookslikeLGtriedtocheatonTVbenchma",
@@ -5445,61 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797463857288
-    },
-    {
-      "id": "news_WORLD_DHStoendtemporaryprotectedstatusforSudan",
-      "title": "DHS to end temporary protected status for Sudan after 29 years - Fox News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzYxeHpMYzlCZHVBY3VSSXYxb3VOSFB2OVBEUjk3Qmt2NG1lU2FRTGhTQ24xMVpCZ2VGWTk5STZPb3ZjRkRLaXJDaUhQNlJxX1NyTjBjdnQzaXJkazdGWWJkbGNRRUN0cnltNFozUkJIUVVWUWh2RXZ2RXdaSnlRR2NZRFpjUHdva1HSAY8BQVVfeXFMUElKcG1vYXBheFkxTGRxaWJWalJZUU5wbmFLaEpVOVN2WVV3bzUySFRmaUhHdXZZMmlMRWFIWkV3TWdTX2tEb0R5eEJKN29ZNG9sMUVaMXA5S0FoNnNRSXNEdklDdC1YVkx1dng1S09LZHhMdlNtbGZUcHBGWjFwTTlxdWRkNG92aWJISXN5a00?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463857288
-    },
-    {
-      "id": "news_WORLD_BrazilrejectsG20declarationasLulaconfron",
-      "title": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy - The Washington Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRk9KVWhCTTNtQjVjblZvZTh4VHZsbVFndXh0X2lNc1ZLUGRQR2l1Xzd1b0Jlb0JEV0lFZnM4RXhrbDJOellxRUttOTg0NnpqcmduVWh4TFppN0Mtdnpodk9qV1ZlMXRlVlJIbmg4VTFPVWFGb29saktFdk5fMFFEVnBTS09fZ3RMSlppRnU5ZHFfdkhFM0tNTnFBcllSZ1RTVEkwbk5JQ2l2bFlyLXJQRUZ3ZGdWdms?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463857288
-    },
-    {
-      "id": "news_WORLD_WhatisTRIPPtheAsiaEuropetradecorridorTru",
-      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20? - Al Jazeera",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXUzWmM0WmlTV1RoLTd0d2RLV0RMUVQxWUJMYndnUlBzYVNhZzNLWGRyUWM0MkN1ZEl4alBwT28xRm1mSlVvMXdjU25pRUJXSGNVU0FvdElfREthLVNTdDNRaEJDQm14WExUTTNJWGRXZTM3Z0ZOMnpWcmoydFJ1Z095QkxxOHlUTzBCVkRPTlQtUVA5VHJkTTJ6NmpacWdfZjlSQ2xRMGFPekhSWGpPdkJ30gG3AUFVX3lxTE1jNlhHUE9lS19vVmtCamluNnhyRkg4ZnRPNkR2WmdPQ01FekNKLXZQZEloOXlLd0FNNndjZlZpWmV5T3doeGJFT1BZN2ZpUnBSVVpRdWVGODI2NFd1M1NaVk9aUk5VM0JmY2N1NkFvdmhkQmFNSHVrcnJjZFhFemxXcmhWRTVRNDIzLUd2SHVfS1hNZHZDNzZvYlVQU1BoNVdoRllnb3V3TklNbS13cW5scVdNMXZ5Zw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797463857288
-    },
-    {
-      "id": "news_central bank announcement_WillNewUSFedChairKevinWarshRaiseInterest",
-      "title": "Will New US Fed Chair Kevin Warsh Raise Interest Rates This Year? - Morningstar",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (central bank announcement). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FNbzVqYmVtRGlCTGxnUHQ5b0ZXUUdIU0g3NUlDMWdFalYtbzlVSHBsaGpUTThkTWlQOVlUNnJQRm5qQVRPeUV2elhOS2pFQTRkeDNZbFN4TEo3SHVWdjRyYVMyc2NVSkRoMmlnaW14Tm85VHZOa181RjUxWjB4anZCYUI0RnpJYUZleFdESFZETW9SODJ2cFNNNUU1RWNGVFU3R1JUUzgyMXp0Wmc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442227670
-    },
-    {
-      "id": "news_leaked footage internet_UPDATEGTA6LeaksContinueIntoFourthDayWith",
-      "title": "[UPDATE] GTA 6 Leaks Continue Into Fourth Day With Yet Another Gameplay Video Amid Radio Silence From Rockstar - IGN",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (leaked footage internet). figure tier-10 (ye) mentionnée; mots-clés viraux: leak.",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ2pPdVNfZlNRX3gxdmx6X0NGNzM2a3N6WGFfYzE3dVNIMjlsMTBOSEZsTXJKbElGQkc3U0pHc0xHblBTVDlUT1VxV2hYYnQzQ2FMMy1UTmxWQUpqMl9zSXBNTDQ5TmhIM1NGYWtvU0RkanE5aE00S09QZFc2bkQ2Q3lZeGxUV2YzU1BlTzFEX3JrMlVOTTRzY1VhcElrOC1sNUhCRjZWVDVJazRqQlVDeVBlZEh6RThSSkNMbEpCOWdOMHFvczFEelo4dzNFSVJsNDh2a2pFdUN0N0xjYXc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797442217866
     }
   ]
 }

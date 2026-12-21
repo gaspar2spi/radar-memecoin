@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20T23:20:44.043313+00:00",
+  "updated_at": "2026-12-21T02:22:21.625831+00:00",
   "signals": [
+    {
+      "id": "news_NATION_Trumpadministrationlaunchingonlinetoolfo",
+      "title": "Trump administration launching online tool for Americans to change their names after getting married - CBS News",
+      "cat": "macro",
+      "heat": 10,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) + lancement explicite.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50VENnZE1FQ1NUSEpVMUQ0WVRxXzVrcFlGSmF3TjBtTmM1d2lCZmIzdjdEcFBjWG1kRHVoa3BWZW5IY1Z6SWxkMXJ5eTRIb3pBNEZJb1Z0cTNLRmlMSFFfdVBnZDBEU1NzQVFObkZ0dw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819711156
+    },
     {
       "id": "news_TECHNOLOGY_Atleasttwomorefoldablesareallbutconfirme",
       "title": "At least two more foldables are all but confirmed to launch with the Galaxy Z Fold 9 next year - PhoneArena",
@@ -2288,6 +2299,127 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_government shutdown_USlawmakersracetoavertshutdownundercloud",
+      "title": "US lawmakers race to avert shutdown under cloud of Trump threats - AFP.com",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd3BoUHQwajk1YmdqWHdZc3NHNFVabnZKdkk3SmJyckg1WkJUall6OFh0Y0p1eVkxcXl0ZGpwT0xUeDlhbmktQW54YUtsVEpJQ21fZjNCYjVkWjhhSTIxRFBCZVJsRjJGLWZEQ0djaTBUOU1wdjdxZUVIa19VZGh2eTU5U2RpSk54?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819727446
+    },
+    {
+      "id": "news_election crypto_Cryptoequitiescloseworstyearonrecordasha",
+      "title": "Crypto equities close worst year on record as hacks, AI and Washington erode the trade - BigGo Finance",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (election crypto). figure tier-10 (ye) mentionnée; mots-clés viraux: hack.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGNJcHVuV1NsZWNkUzVlVmlDdzBDS2h0MXlCNEoxb09Gd1FtSjVjRXRwSjF4ZjBrRnlnZk1pV0NPeWg1MlU5akFVc1dXVTRDU284U3FOOGNkRjhCRzlxM3p5VVRMSW13TkZFVXd1SXFCMlZ0Rnc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819726399
+    },
+    {
+      "id": "news_AI controversy viral_PastorBolajissagatakesnewturnasfreshvide",
+      "title": "Pastor Bolaji's saga takes new turn as fresh video sparks AI manipulation debate - Yen News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (AI controversy viral). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc3d4SUtWWmJGMHJfVThNNlZheUJ5T1BtR0xTdElRNHVoTVg0Z1Ffcl9vN01pVDV5cUtmOXZfMV8tNTJaS0oxbFF3NFpmNDRTS0tDV3BWZlNfNG1UbzN6TENtOVcyYUxFSUVLSllKeko5UnBSNDY5RlcwUGQ1bXZTSmstNlR6SlRScVMtTVYxWkhaaG45QUFqeFBCb3dsRHREcmV2V1YzQkZLUTJvTk9mWE1nc0kxYmwwUHlzTUJvbjEyUHhIWElNc0NqQzI0cG8?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819724214
+    },
+    {
+      "id": "news_own cryptocurrency launch_CryptobankpartownedbyTrumpfamilyoffersde",
+      "title": "Crypto bank part-owned by Trump family offers depositors way to ‘gain favor’ with White House, experts say - The Guardian",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (own cryptocurrency launch). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnZMM2x0clh2NFZJOHFSbENBd3FDUHJkRzU3ekRhd1VidUUzYUFodkJnbU8tcXF0QkpoYjctNENJd2wwNngwQkdzZlp4VmZpYURaSFlYbXI0Nm9STlJVenRZN0N5ekVwMDlnUElmbHNrRGVjTl9COFFuckhjX3dGVGlNbU9GTGJkeDhHZFdvWmZhU0ZaaEtINA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819721039
+    },
+    {
+      "id": "news_SCIENCE_EuropesGaiatelescopemapped28billionstars",
+      "title": "Europe's Gaia telescope mapped 2.8 billion stars in the Milky Way. In the data sat a black hole 650 light-years away, the closest to Earth ever found - Futura, le média qui explore le monde",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSnlvOWxfR1AxNHBYdTl1SjA3T3ZZSGZVZHl3cmpoRjdMUkN1M1lvaE95YXlSTlRwWURGVUJtSkNrUWx0SjUzWFBfTm9taGpPSENtN3dvcE43b2YzOWE0MTNEdzlIa0ZlVk1peVRvQmpERnpyNHh4dWtHcW9fQ201clJGalVCeGVSaWxvQkFrTjlDcERTVTFBVDRNOTVWTFBIenh0c05Nc2V2aXdMQS05bVdETzlEdTEtdlcwa3RPRTEyWmlDNGNMb21xV0lPRno2c0dlWVFjLTRpaUNncjRiUDB3aEVLYWV4NGF0emlqcm9mOGNtaW9YZ2lkczh3WVdLdGh3SkJDZVdpUlc4dzRxSHh0ak9rRU1j?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819714688
+    },
+    {
+      "id": "news_SPORTS_NCAAwonitsbiggestfightinyearswithpassage",
+      "title": "NCAA won its biggest fight in years with passage of 'Protect College Sports Act.' Now comes the hard part — and the potential fallout - Yahoo Sports",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQejY0S3lxLW5ZbE1yZXNyLVZlWXNxV0pBR2ZkalQ3cTVhMklYZnFCd0NvMldtMm5vcm9WUktiRkJPYngwaVZJamVQMlZUa3R4dkpTeWFOYldQcWU2WkF3TERYeVpEMXZMTlJyMjdTSXpxaDREMDBPbWk1eTU2VTVzUWZnTmY0cXhINGJ4RXVveFkyTXlJV3dGMjdCbjB5NWlLOXg5ZkdVQWx2V3Q4eVZ5YUdJalNCek9zaEVNYTM5TkpjQXdtZzZpWVc1UG91ZGJfUWtKTnBZS0RxS3VKb1JINEVBVGhqbk9tclhtM1o5WVFyWW5iakZBN2d6MXZsQXJjREg0M1BsSGc2b2RVWTlfM25RcldoOE5zQjZVUjdEMA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819713988
+    },
+    {
+      "id": "news_SPORTS_TennesseecoachblewitinCFPagainstIowaandH",
+      "title": "Tennessee coach blew it in CFP against Iowa (and Hawkeyes fans know it) - USA Today",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2FaUmlwVjRoeDMxSlc1UTJMaWtvUEwzTHRnakxhUlQwdW9GcEpBT0RzQ1VGT1JqLWRzV09rc3d5bHpjbWR6MlIxeHNXel9UTWZQbnFHVHRqMnJfT2txZUdtYklEZlc5Uk5OeXZzWUk2enVoWmh0MDZ3NkhkOEIwcm9qNG9JZ0R0YVFoamNVQVpvLWpZcTd5S0Nhd2Z2ZGhRQXJGUlhjbkN5emhIa0ZoekxodlQ3QUVxTXZGdFZ1T2Zod1dqdXRRcENWdllmN0FFVEhaNW9FTVh0WUhTQ0ZwTEc3RQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819713988
+    },
+    {
+      "id": "news_ENTERTAINMENT_CharlieSheeneyesescapefromCaliforniaover",
+      "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes - New York Post",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVExFLVFVUnlXbEt4LTBZeW9TZFJqOXNsTE5zTjVVOVJ5aXNmenhTRUVwcGd4UzM2ZC1Pb2x4TjJHa0ptMEp2QmFEbkJDNVRYVDFQSl9fMVZqQ2JMMlE0TUJXcXlSMGxXbGxKam03OEx3R3N6alV2cnpTU05ZV1F0WXkwMDRfLURCT2ZqYkVLOXRzY0thYk9aWVJKc1Uzc2JDVWEtandId2p3S1VzN1B3WFo2ZjFVdw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819713275
+    },
+    {
+      "id": "news_NATION_LocalNewYorkgovernmentssueTrumpoverLakeO",
+      "title": "Local New York governments sue Trump over Lake Ontario name change - Al Jazeera",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWxPcnBzRGE3WFU4TGFyX3BGLTBTWWItMnNtMkhDNzVYTzFuSzlhdVJNY2RiSHhZLXd2VnpPQXNFLWlWNHBDd3BvX3ZOMFpDZWlSdEpmSHk4bXU5QnlnV0RHVWUzMXNVaVFLUlI4QkNUbXJ0LUhpRU9qanpZWWFCbkZMZnVCbmJnVU8yMGhnLWc0NWNnUTRnbHpkRXlTMzRuX0xBLTJPM2hOYmNt0gGyAUFVX3lxTE1rR0htSFpNbW9jRExRSWotVk1TMEJoa3N4aDd3eHl6cWxMdk9USW1nS1I4Z09hRUlNd0thb3VDVnZDcmJPWlk0eXRNbTAwMWNjMnlpLTNaendCZ0lHNVRIeHpEeHljUW9wdG1IVXVBQzBFWEl1Zl9VUmFaOVNqbHRWVi1GLTFGZUNJVDV2ZGNZbzcycHpuVGhOY1JDQURXYTJ5UFZDZDZvZGFnUGhBd3I4ZHc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819711156
+    },
+    {
+      "id": "news_NATION_SenatedeclinestovoteonTrumpnomineewhosti",
+      "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights - PBS",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée; mots-clés viraux: controversy.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGowTEFDNVlfSzNjT191QV9mZXJhM3lqZFctSUZuMnREOVZEbUFkdElQUzN0UVVyX2lYSjc1WlNjYVk3RHZ0eVdObzdEVXA3cFIyR01hY0pOSUpqa2xNc2ZFQmhzRHNKU3hJaU9lSlNhZWNnYzE2UmNYaldCemd5d1dkTWpHUmpzSDJNMGpyY3FOOVNpemEwSTA1TWd3WjNqUGwzZlRHbXRqVV9kSy1Hb0ZwaUJOX1FSQnpEN3QzNUc0Zw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819711156
+    },
+    {
+      "id": "news_WORLD_YemensHouthishitSaudigascompanywithdrone",
+      "title": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1797819710455
     },
     {
       "id": "news_tech ceo controversy_TrumpsayshemaymeetwithNorthKoreasKimJong",
@@ -5368,138 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797525872074
-    },
-    {
-      "id": "news_ENTERTAINMENT_ThebestmoviesandTVoftheyearpickedforyoub",
-      "title": "The best movies and TV of the year, picked for you by NPR critics - NPR",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IZ2h3b1dqM2I5QUQwVzdjN2lHRk9peWkyUmxVZWFZOG5wN0doNXlpdDFJcHgwdm9NVG9ZWk9mcWdud21vaGZCS1drYkgzWmQ0SVpBSlJQTXNuR0phUmJ6dUdFTVR3ejNRQUpBRUN6SzZFdw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525872074
-    },
-    {
-      "id": "news_ENTERTAINMENT_ACloserLookatRobinWilliamssDanceNumberin",
-      "title": "A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGR0YnYxczlTRVFDSF81cGdlNHU3NVhhTFhiamZSNWpIbUpqam5YY2pXTDRCaFdnQUg1S0ZDNGc5dXAzNE13OXFhdTZzUjk1RGpKU0tUS2J2WjlOenF0bGpqWWJnTlhKYXdpdXRwNDBjZ3FWR0RCQnFPcmFzZzBYendkNWdkc2dIWGN0WE92cGRvR2dt?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525872074
-    },
-    {
-      "id": "news_BUSINESS_CongresspassesbillbanningChinesevehicles",
-      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHFnaU9CQ0pGeVhzS1kwVXczMWFuX0E4UHVYOWtsX0RrUnE0SFZtN2NXRkJ6NE5PVFZlQzluVnhUS2R5RDRtYUNCMFMySkVHNnpRNFhsc0tucjNtU2toMjhudlNnMXdKcEVFQklvZHJFbFpkN1pza2d4Qjl5U2o5YmVIYnNNYmRUZlpJUHJobGRSNWIzM2tRedIBngFBVV95cUxNdUpOVUlwZTB3LVF2LUY3Rk5iTDZvZWpZTkZIeWpocGJQQzZVbURUZDcxMHdnYW54NUlxb2lDU2JWOFVDWm0yemxlSkRBT21mWTdnMkpGR1g2WU9CVms5czVGYzlrc0U4Z21nX05Kd2VKeXJlX0lSVFE5NHJ2V2pXOUU5VTk4UjV4cjliSmx5My0tMmsxZmZhX25DYW1Gdw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525870656
-    },
-    {
-      "id": "news_BUSINESS_CryptocrashpunishesTrumpbackedfirmsovera",
-      "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525870656
-    },
-    {
-      "id": "news_NATION_LiveUpdatesHouseIsSettoVoteonOverridingT",
-      "title": "Live Updates: House Is Set to Vote on Overriding Trump’s Veto of Epstein Bill - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525869944
-    },
-    {
-      "id": "news_NATION_TrumptoldXiUSwillingtoexportmorechipstoC",
-      "title": "Trump told Xi US ‘willing to export more chips to China,’ Beijing says - The Hill",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXBLNmVSZF9LYkNnQlE5T1NwMjFTQy1vcEFMWkZjbzdCVzNSdVB5emlmako3TWs4X3VOMkw0blFVQ1Y0Y2I5cDA3eGVWRWdnbkU0VkhBeHRURmFyRUdtMEpFX01RSUNmVGJ4bTluejlyemt0cmVGWFFyTTg5WVlrWFlLRlZ5QUJn0gGOAUFVX3lxTFBWQ3QwLUN4OHdrY0FvWWIwZ3lXMnFEenJ1bVJhdUMxQWR2UUh0Tm1ISEJ5X01QdG44ZXRDZGsxdGcxV1BwcEEyMDItVUNWaHJKU3h1cGdrUmYxcWpyd1Z2QlRjVnRpdFJuRjd4ZlBobUpNaUxJZHVITGdIQWF1OC1qODdWY2RpSG43d3N3eUE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525869944
-    },
-    {
-      "id": "news_NATION_TotallyintactshipwreckfoundinLakeSuperio",
-      "title": "‘Totally intact’ shipwreck found in Lake Superior after nearly 150 years - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWx3dlpTRmw4QkVzZE53UXRya1QtRFJWQmpmZHZmaDVIUFpjNTV1Z2FzTWVlMUJyN1VtZGdfTkFjYTVmX3h6SUVFUE9aNHpGSFhhNnlLQWRIcVZtdHZpSDBBUlF2Z1psYi1JUUJKMEtUdVFqWmcwaU02Y1cyY216OTc5Q2xHZw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525869944
-    },
-    {
-      "id": "news_WORLD_UmarKremlevEUsanctionsRussianbusinessman",
-      "title": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration - CNN",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525869228
-    },
-    {
-      "id": "news_WORLD_IranIsUsingBillionsinGoldtoEludeTrumpsSt",
-      "title": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’ - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525869228
-    },
-    {
-      "id": "news_WORLD_MacronbacksZelenskiyinrebuketoTrumptouts",
-      "title": "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDFtbGRtUUdYbWQ0dld6aWpCRDVWRnUzVzJIaVd5ZjQtNTd0Ym9aemRkZFB5Z3JPTkozc2RBWExmdUdjLUpEaWlJdjJERGx6V2Y3WjJaWGhuOTZvbjZqMzRWY0wzOGdMNHd3c0NlVkRMS01IRnd2VUIybFE1WmtyVm1UeFdWTUk4Z094amRtZ3o0QWl2dVJZQ3JYbUVyLXJxVlljemFxd1lMTjhCNEtuMFk2cWcyVk0?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797525869228
-    },
-    {
-      "id": "news_tech ceo controversy_InShockingReversalJensenHuangReturnsasNv",
-      "title": "In Shocking Reversal, Jensen Huang Returns as Nvidia CEO amid Sex Scandal with Employees and Suspected Spy - People.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (tech ceo controversy). figure tier-10 (ye) mentionnée; mots-clés viraux: scandal.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUdnTjNUM0tMOUNMdzQ0ckEtMGZ1S3ZqSHJ6MmktNDFZY1Q2cGtrYnFtTThkb3NqZ3RueU01aDFXSmtnNzhDSjZ3ZHJaeDVTSDlDc2VvU2s0MjNtOWg2RDBJLXZyekRDVlNRNkpiX1JJekgtTnAxdkxMU2RXdmxyTTRIaThRc2dTd2c?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797502930306
-    },
-    {
-      "id": "news_central bank announcement_ECBexpectedtoraiseinterestratesforthirdt",
-      "title": "ECB expected to raise interest rates for third time this year - FXStreet",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (central bank announcement). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFRHS2JJc3pjUzRVYmg3c2FJMEhLd3Rfa1hmSFhRNEFfSnlpMFpyWWJKbEZVWFZzaHppeXF4ZDFDX2lrV2VyMkJnMV9mU19KeXpEZ0dlZlhiVnlHT3QxRk1vVDNqckRhYnhmMGswSFBFLXVNdGJkX2JBTmEwVkJ2eDNkOGstSmx4SU45MVM4YV9WZDN2b2ItQ1l2d3BQSWM?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797502927932
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:54:54.750248+00:00",
+  "updated_at": "2026-12-23T06:47:39.672912+00:00",
   "signals": [
     {
       "id": "news_TECHNOLOGY_GachaSpinOffDestinyRisingWillOfficiallyG",
@@ -2321,6 +2321,149 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_tech ceo controversy_TrumpsaysFBIprobingNvidiaCEOHuangasChina",
+      "title": "Trump says FBI probing Nvidia CEO Huang as China controversy deepens - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (tech ceo controversy). figure tier-10 (trump) mentionnée; mots-clés viraux: controversy.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcUVlREFfdFVvdmk1OXFEamNOcFVZTGJFX1gxZkhjYjhXNTFnZkJqUmpLLTliVmRCZUNtRGdHSDZ2cVBvRXlLdldZSG1rVmFfMFk5M1dKNnBnVnNnUzZ1NmVSNkRWakkyNktBZmhGbzJwYkh5YTZBekVPY3pyUU9lTXY1WGt4TkhLcHVPTldJb1k3MGVPdzBLcTIyVzNuRUpyRGt5cDJpMV91QzdjcWFtQy1MekMwU3lkRlNXUFNn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008449089
+    },
+    {
+      "id": "news_billionaire announcement_IvankaTrumpjustmadeabigannouncementabout",
+      "title": "Ivanka Trump just made a big announcement about relative in Billionaire Bunker - Yahoo",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWlFcF9wQW8zRFA3eVBCNDdWZkZxYlNfcURNdld5SVFRRDhRZF9CX05faFNTU1lxVU5LdUpFVW9LQ01adktiMlBUUXluWjQ4RHppWEhHel9uR25iaERaQUw0al9ub1FmYVFfUUdJOHZlbndDN1ZjcUYzRFZWQUpLTDk2eDNycDJPcWxhdDk1R0lUSVJDOVE5TFhlNHA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008447937
+    },
+    {
+      "id": "news_billionaire announcement_TrumpreportedlymetwithBrazilianbillionai",
+      "title": "Trump reportedly met with Brazilian billionaire before announcing beef plan - Yahoo",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXRhZ2JCenVsZGRERFVtdS1JR0pRRnJtSElXdmVwaWkxS3hxR1BYZ1Y0Y3pYVWxjdzRrZVlVcVU1OTM0bkpST3Y3YWl4XzRfZlZPNlUtdXNfRFNXc1pnNTFFZEEzTjFxR3BKWkFGcERfSWYwT25xZFZrU3RjeHFZaGJsU2ItdHV1RXNnZlRUWjgxbHp2ZGVOcG5QVkJZS2staXQ0Yg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008447937
+    },
+    {
+      "id": "news_billionaire announcement_Indianbillionairespaymentsfirmplotsbigge",
+      "title": "Indian billionaire’s payments firm plots biggest London flotation in years - The Guardian",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWFFnSnBGMjhCTmc2MngyczdnWDZoUkNLWEFDbi1xRUx2aW9iNVVqQjRETjNGWUx2bUxTY3lYaGUyelZHWERzNF9McVdETzllWkFCVHNKcm5GbjRzU3pwVFBxWmpxSWRtdUNGb2tXV0J2RDgwcE9sOGpONEdLVHJaX2lXTTlZX0lZN1hRVGZFR1pha1ZsMng0c1hwX1J1cEJWVkFLWGFVZExlZG9yWnJURQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008447937
+    },
+    {
+      "id": "news_government shutdown_Trumpsignsfundingbilltoavoidgovernmentsh",
+      "title": "Trump signs funding bill to avoid government shutdown - CNBC",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008445782
+    },
+    {
+      "id": "news_government shutdown_Trumpsignsspendingbillavertinglastminute",
+      "title": "Trump signs spending bill, averting last-minute government shutdown - Al Jazeera",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcXZ3NWhubllNamtBTFR3blVOYWF5dk8teXBmT0doM0JDT1RuY256NDZVUjU0azdKeDVDSHVvOVlhQXFQYVltczVDOHV2YmRBZnl6NFF5c1NNNUNsb004RXdrajMyc3k4a01wS2tBNnc0YklmVnRhRlBBbzVDd1JDLXJBYTdPQ0Y1aUhXQW1uZGlFS3JsU0hsVHpmZmFDdXp6RGFiQ0xEQmpXQUVJ0gGyAUFVX3lxTFBkeXJPamMxN080RG5SaFE0TTBRRkxiWFAyanJUdzhFWnVVV3plbWh5UHo5WUduNlFFdGxqLUdMRFU2cnprUnVjRXhxNlpZMlRkdTV6NTRsQVJ5S2VoUWZKc0tBQWZhOVdjcHNFVmswNjVPSG5vSjh2SjZjMldWd0tqWDlMZjM0c29nNjFiZzBuXy1TbW5XSERXRUJ1MEtfN0dDNHdxT1l6cHNQWkdXel9yLVE?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008445782
+    },
+    {
+      "id": "news_government shutdown_TrumpsignsbilltoavertgovernmentshutdownR",
+      "title": "Trump signs bill to avert government shutdown - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008445782
+    },
+    {
+      "id": "news_SCIENCE_GoodbyeTerraNASAsatellitetakesitsfinallo",
+      "title": "Goodbye, Terra! NASA satellite takes its final look at Earth before powering off forever photo of the day for Dec. 22, 2026 - Space",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQnhXWW9jMFI5S1YtT0tDbkQ4ZGJiaTdzMmxqTjY2Y3o3ODBpMU83YUszSGN5UXQ2RUlGZnZfVGt4MU15cXljaFRmdnMwY3ktVnV3Y1RVc21xMTNCbmJ5d3N0Tl91Tk1maFQ2U0JkV20xWGRfMWFpSDI5VFBWRDVka194MDZfMHE0bklkOHgxazJXd2hoaUdJWUVPVGRrcFlEMzZ0U3RNQUFlbWo5cnhfQkdFNWhfUVFPQV9EVTJsV0M1N2ZIUTBJWTNHSWRnM1psRG1ENUFxRHk5YzA3ZERSMUNmVHQ4RTlWWTZIRkhnczc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008433256
+    },
+    {
+      "id": "news_SCIENCE_300000yearoldDNAexpandsevolutionaryhisto",
+      "title": "300,000-year-old DNA expands evolutionary history of four mammal lineages - Phys.org",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qcl82Wkt3STNfdXd2Q1ZyZTlfaWNxNmF1cC14a1NreU1Ya1lKQ1VuWlpFWm9BMnRfbVFQajR2c2s5VmFibTBXWjdBMnpHNm5WNzdfQnJYOXFFYy1mSUxGY3RlaDhnY2Q0TU82cTBjLVpsREZZSklGSnVIbw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008433256
+    },
+    {
+      "id": "news_ENTERTAINMENT_JennieGarthandHer3LookalikeDaughtersMake",
+      "title": "Jennie Garth and Her 3 Lookalike Daughters Make First Joint Family Outing in Over 10 Years - E! News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGwtTWtyX3JvVzJBODBETVRIalF4aFR2X0tZaFRodTQ2NFZQR0E0ck1qVmFSTmNzLThSWEVyQ1NoSFN6VnVxakhnMFI0OTFiVnRmYXhGTDduMVk3bkNWSVhmeENPek5RVEJNNFJuTVhJT2c4NnZiTmFicmtKM3ZiLUJFR2U0dGF1XzlKVWhtejFzR2s0eFowVEl3Y2xGamdxdEtFeGNn?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008431804
+    },
+    {
+      "id": "news_TECHNOLOGY_HollowKnightSilksongfreeexpansionSteelsl",
+      "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced - Gematsu",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRVpxcFZ1UkFWRDdxVkNyTi1CdUo4N0h6MGxnaUt5OWhFaDliNncyUXVibUowXzA1MkJNdm9fbUtpXzNiWDdPQWZ6SV85R01FOVllTllobU5oNmJXUzZ5Y3F5ajQtYXVXdDNvOGVONlM4V01kNDdYN3dzYnFvQUJYQVZYV0U5ZVlCNWJsVXM2M1hyS05HZHc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008431050
+    },
+    {
+      "id": "news_TECHNOLOGY_ForgetMultiplayerSinglePlayerOpenWorldsL",
+      "title": "Forget Multiplayer – Single-Player Open Worlds Like GTA 6 and Elden Ring Are My ‘Forever’ Games - IGN",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmhUR1doRllrSDV4RE9lUXhDeVUwSkY3TDREaGFXTjg5U0pwaGtZbEo5T3F5Qko0c1JjZmlUVXFXNTFOQllXUmlmNEYyOE9lbjVPUlZ4SXZwRUxWOTZ2eXNWN0dIV0ZQRW4yaHA0d2hPb3REYlNBdURJaTBDMDdTN2ctN3pVbkVEQ1pKSlhJREFXa25NQjZoc0ZpNmljaXRPUmhz?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008431050
+    },
+    {
+      "id": "news_WORLD_TrumpsaysheandIsraelsEisenkothavenoimmed",
+      "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798008428259
     },
     {
       "id": "news_SPORTS_DiegoMaradonasdoctorsandcaregiversreceiv",
@@ -5357,149 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797651823451
-    },
-    {
-      "id": "news_NATION_RochesterMonroeCountysueoverTrumpsrenami",
-      "title": "Rochester, Monroe County sue over Trump's renaming of Lake Ontario - 13WHAM-TV",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEM2TzFDUWxVdVhyOWhVbnhLWU5oZThOZ0pET1M4S29BSS1pb3g2MjcycFlUd01kb2pDTzZubUdOcHY1ZmpmVkswQTlBc2hMSlpaZlVUUkZfTVNLOUlaQjdLOUdmX0xBcDdoNTlFcGNDREtnX2RCZFZDR19LZUphS3NMM1lWZ2NzSTlRblNhX1BzRmZfYzItQXB0RUQtWFdIZlZDQVdn?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797651823451
-    },
-    {
-      "id": "news_billionaire announcement_ElonMuskPledgesSpaceXSharesToEveryUSChil",
-      "title": "Elon Musk Pledges SpaceX Shares To Every US Child - Forbes Middle East",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (billionaire announcement). figure tier-10 (elon musk) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWFqQnhqNU9wd0FVeklDcVZDVFdHcjhrUU5oU3ZtTVlmeXFRMnhHMG15V2F3RnczakZxMFpqSVdPbWZrMXVmOXl5T0NYNUVmTU5ESU10ZXM5OUk4NDlINWswblltTE0xSnZ5clpTSmRBWEhWdFQ5OG9tYlhUNllTZFh2b05mQ2FxbktLbFV5Z1JvX3hibjFHOS1oU3B6dGw0bWJXaFozUGg3bVVLN0xCaHI4S21Da2pMdU1zSkZPWWVwZ2IxOTVjZTlkcENZWmlNaUVfOFZ3?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638180792
-    },
-    {
-      "id": "news_billionaire announcement_ShivonZilisannouncedhersuddenbreakupwith",
-      "title": "Shivon Zilis announced her sudden breakup with Elon Musk after the billionaire had told her he loved her - Informat.ro",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (billionaire announcement). figure tier-10 (elon musk) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2hsWE1TVnliSXBhbFBQcVNkNnhPQzNKUVZ5d0JDa1ZMNW5HX0VoUUJpUFF6ZTYzcFg2Yjk1OXM5SUsyV3BhV193ZjU2a1hMYjhqTTV1enF1Xy02MHpVcFBfU0dRSkhHeFNqV2x5UmVOODhMMFJKZUhGSGtTdzJkNHkybVpiNk1SSnNsQ2FDWjYzYmFPSVEtQkVyZGZQU0toMjI5eHREcUNPNk16M2IwR0llM3ZlczduRVhlX2RR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638180792
-    },
-    {
-      "id": "news_government shutdown_Senatepassesstopgapbilltokeepgovernmento",
-      "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature - Federal News Network",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (government shutdown). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWUdiRHZ4WEpjLVh4OUNsUlRLdGdFMFZaaUJneF9kUzVtbFNpVzBDMzN5ZFBTWVRaUXNubmlEZ1lXTG05ZG9BMWtsR0s4UXNQUFhZVHk2ZDY2SkQ5OFo4THRpNjVELS1zeDk2bW8wUVN4NUFNV1IyLWQwTXZoRHlldUxjZnBTLThZX3pNVy1YbVhzcG5QMkthN2xNei1CNjhubllXa01xbDdvUm1nbTcyRVFKemQxbk1WM0lDZklGck5BQ3dzYjNXRDNIbnRubDJ6R0pLX1VR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638178486
-    },
-    {
-      "id": "news_rug pull crypto_SeoulHighCourtUpholdsFourYearSentencefor",
-      "title": "Seoul High Court Upholds Four-Year Sentence for Influencer Behind CATFI Rug Pull - BigGo Finance",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (rug pull crypto). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qQzVoeWxVVDZvT005aHpsTGRfd3BCelhrSHE4elFtZVlDdTMwTXplbWpvbTZDWGh1NDJSSl9IX1MwdElXY3lrcm5JcUJlWWZSUWtQd096TGV6VFdFQmhmbXFSUDBKODhFMDRlLUZWYkNwQ0pVb3c?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638173035
-    },
-    {
-      "id": "news_SCIENCE_Timecapsulesamplesfrom45billionyearoldas",
-      "title": "\"Time capsule\" samples from 4.5-billion-year-old asteroid shed light on the early formation of the universe - CBS News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbExuNzEtU2ZTd1k1dlZzV042YjlxRU4xbnF6UERFd2dLRnZZWi1KdnNtSUR3MGl2emt6cXVnSkxyX2VuRXRjQkowTGNGdER4eW9oOTdXNm40YUg3Tl9BSVNMTzk5ODdSUVZfUmp1UXl4S3dXdEduQU1vSVZ6ckg0dDZld2xVbHE3M0d2RA?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638165662
-    },
-    {
-      "id": "news_SCIENCE_ScientistsMadeGlowintheDarkWoodUsingFung",
-      "title": "Scientists Made Glow-in-the-Dark Wood Using Fungus—and It Lights Up for Years - Gizmodo",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN05xMU9LMkhEOEROem5rLTlINE1MOUdJYVpRZGEwdzZGMEdiM0ZaLUZKWmpkYkRWS3JSVFpGeEJyeVhWRy1PWFQ3TXdMN0VIdHNlWE15Yk5XX09GVUJ0aTNKcWlWWmlDWS1OcHlZcDMtT0FjdWZOY1RhVHRvanZaSXJnVUZIc19wX0pjaURLelQ3OVRxeGVpVFhBeVN3NnZnbVRFUjRJN1NNQVJJ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638165662
-    },
-    {
-      "id": "news_SCIENCE_Nearlypristinegasinagalaxyonebillionyear",
-      "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang - Nature",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CSkdBQ0MwejRYb0Rab192cEZPN1JQRi1HendHMURjRlVwWHhJNy1ScTFDVUo3VmN0cDctMXQwZUY0bkNHSUhqTVNiTU5PejNVd1hPTVRqdmo0S3VzU013?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638165662
-    },
-    {
-      "id": "news_SCIENCE_Starthatmaybeover13billionyearsoldreveal",
-      "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements - Phys.org",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4WnQtLWcwTEF0YW56Q0hnQ3FVR05KR05QeEJ4RWR2bTFVbUU4MDVVeGNseVBrcTNDM3ROUmFfNzh5YWJucWtibkM2RVdZTWRrUDNWYmVJYVR1QU9FcXBOM0ZtYlRCZFJQQUVZZ3ZTSkhYYVBsMVh1eWM4Rlk?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638165662
-    },
-    {
-      "id": "news_SPORTS_TheOpenerLaborMeetingSkenesPlayerChatMLB",
-      "title": "The Opener: Labor Meeting, Skenes, Player Chat - MLB Trade Rumors",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmdXQmt5TWZNcUE4c1VzU3FVSHhKWHlYZmQxd0szd25MWXliWE9XbmVyOExKNVpJS01wU3ZRTEJscEpOMkhJeVRmUkVzT1V4V1YyT3MxMzdncDVYRlBPSzZXbFV0cHdUZHdGT1BsV3pfd3pQeDBWMm9VN1NqRmRHbnN5OUFRaXBqZmd6czhUQTY?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638164900
-    },
-    {
-      "id": "news_ENTERTAINMENT_LeanneCanceledAfterTwoSeasonsatNetflixSe",
-      "title": "‘Leanne’ Canceled After Two Seasons at Netflix, Series Eyes Move to CBS - Variety",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFVrVi0xNDdNSTBzMGpGc2xmc0x1WXhYVWpBX1huTVpxbEY5RlJ5TDJId0F0ZEN0aFhYLVVLUnVYY2lsdlFSRUl1ZUZrQzRFZHVqNlJzRnlWNUphdmEtQVRmZW1HZWpHem95OVNaY09VOWd2REpjdUkxTHBxUU9oam9GeVNxQzg?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638164021
-    },
-    {
-      "id": "news_ENTERTAINMENT_JimmyKimmelDeliversSomeBadNewsDirectlyTo",
-      "title": "Jimmy Kimmel Delivers Some ‘Bad News’ Directly To Trump’s Inner Circle - HuffPost",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXJjbklicjRmOWhoNnVfa0tmLVVQU1cyNUgtVVkxdFRKTnBUN3FSMldvRktiYlFON1NpcmRVc21iUkVOc0ZpblZ2OG1XazMwM1hXQm5kQnI3VWdyX1liVnFzcm1vRW5OeTVVc3p3N1NTT3l6UDZZLUVCOHBScXVWelFoSGxHeFhjbkV6eDQ5ZEx4WkpVN2VIctIBngFBVV95cUxOaTg2S1k4a1ZsNmZTdHdZekVjTmVwM2NsWWFqZXc3TmY1ckJBT3ZTcFZ2Y0VZcVNoRTRTTVpsY2VWcEtLWFd5QllKMmFlTVBTZnYyWXByNnR2T0kxZ2MxRTM3aDN1RzlHYVJERXRlbHFZd0IxOWtFQjFBS3B0UlJva0syZGo1ajM2Q0hJVGhBQTZfVk41RXl6bVVDOUdmQQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638164021
-    },
-    {
-      "id": "news_TECHNOLOGY_TheCrunchyrollYearEndSaleGivesYouAdFreeA",
-      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month - IGN",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hV3pRdGhUNWNCemIzT1FkNkt6aXF1eWhBb0FmWF9EOFB2U3NvQzNQOUZSaWJ4dE5sLU5oVTJ0MjJkSDdpdEdvZFhlVmZ3Wnd5WDJJOENQSHN5VXlIMnl2OUZ2cmlwaFhVOHA4?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797638163153
     }
   ]
 }

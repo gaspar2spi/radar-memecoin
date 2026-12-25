@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-25T03:27:23.183368+00:00",
+  "updated_at": "2026-12-25T10:57:57.873005+00:00",
   "signals": [
+    {
+      "id": "news_TECHNOLOGY_2026yearinreviewthebiggestlaunchesof2026",
+      "title": "2026 year in review - the biggest launches of 2026 - PCGamesN",
+      "cat": "macro",
+      "heat": 10,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) + lancement explicite.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMeDVMWGRjZ09rNlQtaWswakh3a213b3Q0LXZiRDkxWW9ITDVnN3o5X0Q0Q29BZHp5WmxyT0RLNnVtWVpGOTZhal92SThyNG5zYjlSektPX3N1bU9w?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196246971
+    },
     {
       "id": "news_memecoin launch_PresidentTrumpsTRUMPmemecoinispreparingt",
       "title": "President Trump’s $TRUMP memecoin is preparing to launch a “Coin Club” membership scheme - Citation Needed by Molly White",
@@ -2354,6 +2365,94 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_AI controversy viral_PastorBolajissagatakesnewturnasfreshvide",
+      "title": "Pastor Bolaji's saga takes new turn as fresh video sparks AI manipulation debate - Yen News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (AI controversy viral). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc3d4SUtWWmJGMHJfVThNNlZheUJ5T1BtR0xTdElRNHVoTVg0Z1Ffcl9vN01pVDV5cUtmOXZfMV8tNTJaS0oxbFF3NFpmNDRTS0tDV3BWZlNfNG1UbzN6TENtOVcyYUxFSUVLSllKeko5UnBSNDY5RlcwUGQ1bXZTSmstNlR6SlRScVMtTVYxWkhaaG45QUFqeFBCb3dsRHREcmV2V1YzQkZLUTJvTk9mWE1nc0kxYmwwUHlzTUJvbjEyUHhIWElNc0NqQzI0cG8?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196259593
+    },
+    {
+      "id": "news_own cryptocurrency launch_CryptobankpartownedbyTrumpfamilyoffersde",
+      "title": "Crypto bank part-owned by Trump family offers depositors way to ‘gain favor’ with White House, experts say - The Guardian",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (own cryptocurrency launch). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnZMM2x0clh2NFZJOHFSbENBd3FDUHJkRzU3ekRhd1VidUUzYUFodkJnbU8tcXF0QkpoYjctNENJd2wwNngwQkdzZlp4VmZpYURaSFlYbXI0Nm9STlJVenRZN0N5ekVwMDlnUElmbHNrRGVjTl9COFFuckhjX3dGVGlNbU9GTGJkeDhHZFdvWmZhU0ZaaEtINA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196256112
+    },
+    {
+      "id": "news_HEALTH_FlucasesinStLouisareupmorethan50fromlast",
+      "title": "Flu cases in St. Louis are up more than 50% from last year. ER wait times are surging. - STLtoday.com",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (HEALTH). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSW5IMDBrRjN4ZTFXV0dpR1lZanJ5a2dOVmZtang0RkZLZTZQVGtNT1JOOC1hRk0xLVo3X2JtWjVxVDdSRVNnbENlMGJQdUE0aGlDaUpjMHFnazJvODFHU1g2OGtIYTN6YkJGNFZXQVhZaUFuVWVxU0xxNTJ5Y2FzTGJTMU93YkpQUE81WTJTeWRBSmNNelplOW5ydE1OQV8wS2VuMjU1MXpTUQ?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196250419
+    },
+    {
+      "id": "news_TECHNOLOGY_StagesSB200smartbikereviewsevenyearwaitp",
+      "title": "Stages SB200 smart bike review: seven-year wait proves mostly worth it - BikeRadar",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS29Uc2U5X3A2bEc0MVk1S2ZMYlFja2RNR01rX25PSFJBeS0wa0RGV2xOOTUzRTM1T2JfanV3SjZGNDNma3V2RFZjcWc1S3R6UEtvS01aUF9HRTZBYmhSLW8tTlAyYXRzMkEwUUVwcTRmaG0wVjlFWWFWMzMtZHJleWI1Z2FtNy1GUnc?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196246971
+    },
+    {
+      "id": "news_BUSINESS_CoreinflationinJapanscapitalhits112yearh",
+      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196246015
+    },
+    {
+      "id": "news_NATION_IranhiswatchesandHomeAlone2WhatTrumptold",
+      "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196245248
+    },
+    {
+      "id": "news_NATION_GOPaidessayleaderswillteamupwithDemocrat",
+      "title": "GOP aides say leaders will team up with Democrats to block Trump’s ‘corrupt’ Red Cross HQ sale - The Independent",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNjB1Y3pSdWFmaU0tVGVyMnNRQVcxVzVBeXhWSHBjVl9tYXB3cXJDdUhGWFJ1dDBPa0wtdkNJMjRIdVowN3hZLXdJeGtVUGJiNFZyQXlKYXd5UERlREFYVXIxOXgxTmVzemNvTy1iYnBnOEZuQXY2MEsyTmpBUndlZHZsTjU2cW0tRWVFU0FObmMwa0Vob2NDNmFxaFYzLVFaN2lTZUd4LXhDWDRfRzE5cGlMWHBzSXAzVi1MbWNUV3pWNWtHaUlseUh2b0x3eWt1MGUzREJJQkZ3RFlqVUcwN0hhTl9vTVFGNGlVYVI0VjZIYWQ0MGRvdWNJVENRTlRUaTZ0anllaw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196245248
+    },
+    {
+      "id": "news_WORLD_Trumpsignsdocumentsimposing100percenttar",
+      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal - The Hill",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798196244485
     },
     {
       "id": "news_billionaire announcement_BillionaireandlongtimeTrumpfriendeyesSen",
@@ -5401,105 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1797880113276
-    },
-    {
-      "id": "news_NATION_IsraelnolongergetsablankchequeEisenkotto",
-      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida - Al Jazeera",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880113276
-    },
-    {
-      "id": "news_NATION_LooksmaxxingstreamerknownasClavicularple",
-      "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTRWTTVlSHM2czJUTW1SUGFteDJsSm8wTFItSWhmZWJFVWtXZjN1VkhwSDZsd3BsSjN6UkRKa04zT0haeC1QSUNWaXV3bm9oUHZoSERPVjNvNU9FWXJKUW9DalVrQjVsbmgxRnRyOTMzUFdaSkMzN0xkZ2ZxQkRUeWJtRUNnQ1BhZlByOEJqUG5EeFhPMHJpTVBsMzg?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880113276
-    },
-    {
-      "id": "news_NATION_Meetthe36YearOldFormerTrumpBodyManTappin",
-      "title": "Meet the 36-Year-Old Former Trump ‘Body Man’ Tapping Young Men’s Anger - WSJ",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée; figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNblJybkM3OW02N1FrSUs3WDZJMHRuZFlOdnFsNDliaHJxN1MwYU1ZV0lXeVppQlpWNHNWUDg3YUJPSVljcnI2WGZtZDFCcG1CQm8xMFo5UVN6T3VRTGltUjRMV0s4NEkyLTEtT1ZKVmJFMlVDS0taR1dVYktOUlJGZ0JRQXNQcVk4S3k0SWVmbV9SUkZGS2VBbElZRzNpVEdBN2JKcjFZZ1g2OWYxdzVBY3BR?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880113276
-    },
-    {
-      "id": "news_NATION_TrumpcallsTaiwanchipsmadeinChinaraisingU",
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions - NPR",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880113276
-    },
-    {
-      "id": "news_NATION_TrumppostscartoongraveyardofRepublicancr",
-      "title": "Trump posts cartoon graveyard of Republican critics - The Washington Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDJvVlFWVmk4LU9QTW1YeXRKOWhoRlFwSTNOTXhDNC12NmdiZFN3QVVHRDJzRlUzY2l4Ul9qRUJPQkFUSTJENUJrN3E3Q3c0SGtmMWtSX1pya2tlSEk1cnhsSXA5b0JrTUYzRzBDemJYRDdSLWY2M1NLYXpLQnFIZ2VTbkZkRW5KUVBLX0k0bXV4NldZRmZKYVVGNXVnNXd3Snc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880113276
-    },
-    {
-      "id": "news_NATION_HewasaclimatechangewarriorintheSenateThe",
-      "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law - The Guardian",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjZPNUhGOTRQVkJmRTdORXRtZXhxUFc5YXVCOFJ0UmpNTUZUZElnR2gzYkE3UDVQdlhWMW9keVNKOV9TZ1lhTmxxSzVYZHdTcm82c2RvdS1zTGx5OU1vU1BUY0V4YzBWSVVfWThPbDQ5SW9NejhsazFFQ0RIU1M2SDNZSWh0YklDRWJwT3NrRTBkVDY5a3c?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880113276
-    },
-    {
-      "id": "news_WORLD_UKmangets24yearsinprisonfordruggingandra",
-      "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse - CBS News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQk51bTMwelVYYkRUc0lZa21Rdm9wREljZ2JBdm5feGZzVTNNdk15RjlvODdJOF9QbEpNVWplVVFlWTdTZl9PeFRjZjFxVXFuVnlLSHVUVVFqaXVyRUxKWlpBQkEwRW42b1ZiOEdodWktSzVHbWVibzJ4dC1vOUFBVzFYYUUtMy1LNTdINVdzSHZxeVdWMUtZ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880112525
-    },
-    {
-      "id": "news_WORLD_IsraelsDefenseMinisterGivesTrumpsBoardof",
-      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcU55TnFVYkdoLVNFTTFBa3FGY2xYUDF6YXk1LU1wVmlQWk9DYWh2QUJfQlJxTlhnTm51R01pMVJUaWdrSUFtSzgtR09wQUZQMEt2aTNBNEJqYV8wTWUxeGpPNU1nT2QxS0VxeEwxbE01ZFk5OTlxNFI1dmpLTTBtSFlXMnR3blVoTm5iZDBoWWpTcVJ4OU1vclFDcFVPaFpBWG4w?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797880112525
-    },
-    {
-      "id": "news_tech ceo controversy_InShockingReversalJensenHuangReturnsasNv",
-      "title": "In Shocking Reversal, Jensen Huang Returns as Nvidia CEO amid Sex Scandal with Employees and Suspected Spy - People.com",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (tech ceo controversy). figure tier-10 (ye) mentionnée; mots-clés viraux: scandal.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUdnTjNUM0tMOUNMdzQ0ckEtMGZ1S3ZqSHJ6MmktNDFZY1Q2cGtrYnFtTThkb3NqZ3RueU01aDFXSmtnNzhDSjZ3ZHJaeDVTSDlDc2VvU2s0MjNtOWg2RDBJLXZyekRDVlNRNkpiX1JJekgtTnAxdkxMU2RXdmxyTTRIaThRc2dTd2c?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797844586516
     }
   ]
 }

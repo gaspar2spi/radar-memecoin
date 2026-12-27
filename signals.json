@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:20:03.227387+00:00",
+  "updated_at": "2026-12-27T09:01:03.158978+00:00",
   "signals": [
     {
       "id": "news_SCIENCE_7thingstheJamesWebbtelescopetaughtussinc",
@@ -2376,6 +2376,61 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_rug pull crypto_SouthKoreaCourtUpholds4YearTermforCrypto",
+      "title": "South Korea Court Upholds 4-Year Term for Crypto Influencer in Meme Coin Rug Pull - BeInCrypto",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (rug pull crypto). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tNWV1a0FBbmg0NURocXBIVV9TRml4R0FHcFVhSk9GVWR0OTBkeXlyQVFWSlUyeXZLSVdZOS1lQXl5S1ljVVowaXhnSk1yd3dabTBGN29EUGlmY0F4NjAzR09PSlVZY2c2LVhyMjlUck9VSUtr?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798362043126
+    },
+    {
+      "id": "news_SCIENCE_KilaueaEruptionRunningfor2YearsDazzlesLa",
+      "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (SCIENCE). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeU1SYk5uWGJmcHVCalRNUzNkcGdvQzB5Y0V5bUtTaThEOWRnNVVHRDVuWUM4OC1hV0lLZ2RJZlpxNHM2TmRTQlNMWmxsWi1KMXl0SmJnQjAyN3pINnQxMmVEQmxzQmJJWmhmNjhSX1hTNC1pWEdVUmNEUDh2NG5oMjlYblFrZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798362035427
+    },
+    {
+      "id": "news_TECHNOLOGY_EarlyDesignDocsRevealTheGoldenEyeThatCou",
+      "title": "Early Design Docs Reveal The GoldenEye That Could Have Been - Kotaku",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVBwUGd4dXhTVVBiZlFTSVAzNnhUSEVkbE1vUVcyX2JCT3A5WG15Yl9id0syYzAzYm9YVWtBQnJYdVlIZXEyNEVFZTk2NkNRdl9uUnFKMVVuaF9TejRHSzJZRDFmMGRieUc0N1RLVy1pSXhJanZobms3RENxNE5WVUd5SmRZYnljdkZDazBNRGswdk1OTlRxdlFYTjhZWFctcTNtSnZ6bE1KRWNab0VCVVQ5U0FIbkpyYjRsckN4OFdESzhBT05ZLTRXNA?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798362032370
+    },
+    {
+      "id": "news_NATION_Kwanzaamarks60yearsasDetroitandotherciti",
+      "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations - AP News",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHRqUkdySEZrdlNqZ2RsUkxSc3N5bDZ2ZFhmdDNrTHVscXdCTU1EeUs4R1llR3B4bG1Lbnd1RkZYb2FrVlZXeDdfM1dPazZuR2QzeU44T3FIeHktX2QzS1JHWWdURU9SNE5GWjVWLVNPcWEyR1RCWDE1MWlDaFBMay1MaDdMYWJuVUl0dVRYeFZNZUd0ODAyOGxqZS1rRDBJczRZcTh6Zw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798362030586
+    },
+    {
+      "id": "news_NATION_DOJasksfornewjudgeinlegaldisputewithDCov",
+      "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects - The Washington Post",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejNqZWczOURDalRxUFR3LXFQdkxic1RYdjgtLWs5REpuWUcwOTZPMV9jdUFXNlp6VFRyRmNSRHF5ak04QnF0QlNYUzJmQnMzYVpWaW5VTTNQOU9TUkxlbHQ3cDllYUVPRFU0cFdTUThvZXB1U1ZfblZiTnlHdlpUb1l6VVRvcUU2OWhsUDNXOFdJT09xMmVwaFVISGZNNE5RTzBQcEdBTWdzLW9GNW9kN1VfZw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798362030586
     },
     {
       "id": "news_government shutdown_Trumpsignsfundingbilltoavertgovernmentsh",
@@ -5445,61 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1798008428259
-    },
-    {
-      "id": "news_SPORTS_DiegoMaradonasdoctorsandcaregiversreceiv",
-      "title": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0Fia1hMaEI4RjJ4MDFUaWZGVGZOeXFPNGhkSV9GYXV0bkh0WmhBeUJBcmdFMGFfMUUxRFhja0lzZDg5TENvODNlOFhWT0hRakhNRWRKVy05T0MydmtjTjJ0RmhIWXc5N3lCUVVwam8tel9kX3JtTVpMSkUzRmJEdlllUWh6ZlJHZ1ZyMVlGQmRDdkZYQjJPYXM3eHdtd091SHo2Nmg0a1h4b0d3YlNDZk1lRmZVQQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797987262154
-    },
-    {
-      "id": "news_SPORTS_2026BrewershonoredwithSportsIllustratedS",
-      "title": "2026 Brewers honored with Sports Illustrated Sportsperson of Year award - Milwaukee Journal Sentinel",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3Z5Y1ZsMlc3dkpLYmh6Z2M0TDJGRThGaEQ4eFQ2MjFBRl9HQU96azJjbUdCNDdMYjRQZFhQaFNEZ1BKamFpMWVKUDVlQ3hMWGlGVU5RTUxLd2VsQnRXWnRlNU1SbzVIS002RnJGcG81T2xlb29uVGl3ZDZQU2xlNldiajN3MmFaTVFMbTVLdUpDN0JqQ3pnYWUzcTR1Y3J3Rnlza1RDcHV6amNVN3dKZVpHV29DZFRzNW85UUVGWHJmQ2kxZVpNYw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797987262154
-    },
-    {
-      "id": "news_SPORTS_MemphisfootballplayerXavierMilesdiesafte",
-      "title": "Memphis football player Xavier Miles dies after medical emergency at practice facility - The New York Times",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY2Jhbll3bHJjOXNRc2xkNjAyQTFGVk9NalpDNzljeU0wYVdvc042b3pYNmdCRnRRbkdhZ1hqbm50cFNKRGJpM0M5SXI4S2ZpeTlGRkQ2c0JPQmhkTk4wVktobE9rcG4zb2QwRmtGS1JUbjh5QkpUR2NyX2JuVHZsSW9ZSElNVVFGZERYd0VOdDd2ZlJCMUhETU9lRGJfSWlqODNnN294WE9GNHktdm9DQmRFcw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797987262154
-    },
-    {
-      "id": "news_TECHNOLOGY_AppleExpectedtoReleaseThese18NewProducts",
-      "title": "Apple Expected to Release These 18 New Products Next Year - MacRumors",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0RMYmVPelhyZXBSRm9OVWZxbzFVUGZNWTh2OWwta2RkQUxHTklUWFRoNlItdkxLU1VGcGRLMjlOVjhEdmVHaDQ3NS1NTE10cWtjSlcxbmFGcWxLUm1RWHJoQ3pKcXR3cFVsYzJpa1d4UUMxeUhGc3o5NDlQMGtMWEt3?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797987260174
-    },
-    {
-      "id": "news_TECHNOLOGY_An8yearoldLinuxkernelflawgivesattackersr",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access - Ars Technica",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1797987260174
     }
   ]
 }

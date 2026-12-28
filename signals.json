@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:11:21.388487+00:00",
+  "updated_at": "2026-12-28T06:22:27.413590+00:00",
   "signals": [
     {
       "id": "news_SCIENCE_7thingstheJamesWebbtelescopetaughtussinc",
@@ -2376,6 +2376,105 @@
       "ticker": "",
       "source": "news",
       "ts": 1788339084123
+    },
+    {
+      "id": "news_billionaire announcement_ElonMuskPledgesSpaceXSharesToEveryUSChil",
+      "title": "Elon Musk Pledges SpaceX Shares To Every US Child - Forbes Middle East",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (billionaire announcement). figure tier-10 (elon musk) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWFqQnhqNU9wd0FVeklDcVZDVFdHcjhrUU5oU3ZtTVlmeXFRMnhHMG15V2F3RnczakZxMFpqSVdPbWZrMXVmOXl5T0NYNUVmTU5ESU10ZXM5OUk4NDlINWswblltTE0xSnZ5clpTSmRBWEhWdFQ5OG9tYlhUNllTZFh2b05mQ2FxbktLbFV5Z1JvX3hibjFHOS1oU3B6dGw0bWJXaFozUGg3bVVLN0xCaHI4S21Da2pMdU1zSkZPWWVwZ2IxOTVjZTlkcENZWmlNaUVfOFZ3?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438935560
+    },
+    {
+      "id": "news_TECHNOLOGY_TheRedWingBootAmericansCouldntBuyfor10Ye",
+      "title": "The Red Wing Boot Americans Couldn’t Buy for 10 Years Finally Comes Home - Gear Patrol",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZy1hWDJfN2xHMC1hVXA2RktFeXFvSzJ2ekNOZDZMbXFNejdFVXBlQ1FiRXFwWTZlOHVMSHNOVjRsV2dNSkJMZ21Ta0g2eVUxRWhJZTdHOVh3ZFBLelE3S09oRWNqSmFMcnVLeXc5Nm5LeWFmc3ozMzBPWDVHWlNOejNDN3dXZjhpQ3VPYWFTaU5kNXFzZEVxOHQ4cE8?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438918005
+    },
+    {
+      "id": "news_BUSINESS_BlueStarDonutsclosesafter14yearsKPTV",
+      "title": "Blue Star Donuts closes after 14 years - KPTV",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YdEFEX1UteFhoVnRJS2ZmYy1BZF9fYzN5MTNuNjl4RHZmMmcyVktJbEdKaUstaDBFVzVvem5KZTVpSjk0QmsxV0IyZXdaX1NHN0dFNnRwM2pCbWxvSHI2ZkkwckJaUUJRMlJXb25xdElmRTVEWTBOR3FrONIBjwFBVV95cUxOWTVsUEJHelo0am9mTnhKZEpWcDI2R1g3bUc5a2o4TzRsZThZWElUdVl5b2lzeFR1akZfUUFmV0xqWDQ0TjNLMWQySEtKdWdldy1IMXlNMVAzUlBoZXJYWTlfeHE1NEhhWUJxaUppTnZNTC1aZ3NMcFlTZUg4NXBfUlBaa3p4MkFablB1UHk2Yw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438917210
+    },
+    {
+      "id": "news_BUSINESS_TheFederalReserveisthemostdangerousenemy",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438917210
+    },
+    {
+      "id": "news_NATION_TrumpwillnotsignChinaAIchipbillbutwillle",
+      "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438916497
+    },
+    {
+      "id": "news_NATION_LawmakersWarnTrumpAgainstMilitaryActioni",
+      "title": "Lawmakers Warn Trump Against Military Action in Cuba - The New York Times",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pbVNaRGVMbGZKWVpYWDJma2FicWV5X3BwTlFseHZlaVdzVndZajdGa0NsYkdfdDhIU3ZkY2ZsanNLUGI3S21WakQ4VUZ0YVZuYlVIbVVuM2ZuajZGU0xCWGpBbWZPdEpzOXMyMVZCdVZCM29RVGhzVw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438916497
+    },
+    {
+      "id": "news_NATION_TrumpseekstobanremittancesfromUStoSomali",
+      "title": "Trump seeks to ban remittances from US to Somalia - Reuters",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438916497
+    },
+    {
+      "id": "news_NATION_Minnesotamanarrestedinsuspectedroadrages",
+      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old - The Guardian",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (NATION). figure tier-10 (ye) mentionnée; mots-clés viraux: rage, arrested.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUNvdnF6N194cE0tc0ZfcnFzZEZrQkhaVl8yWkF2czZ0M1VuNzhBNmxnVnpidjhucWY4YlUzendWNVdIeEZlRGI5WGgyRmlmM1JmMVhfVkw1bkZSMmtBNUlNNTVGam9TeThuV1lrdHlySExDZWNvWDlSV01EUkFzS09ETTdtQnRZbW0xY0lhUXB2N28?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438916497
+    },
+    {
+      "id": "news_WORLD_TrumpAllysWifeSavagelyRoastedOverVacatio",
+      "title": "Trump Ally’s Wife Savagely Roasted Over Vacation Photo Fail - The Daily Beast",
+      "cat": "macro",
+      "heat": 8,
+      "desc": "Actu détectée (WORLD). figure tier-10 (trump) mentionnée.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUxSSGwtbDRWcU5ScjI2c1FsZmk3d3psbGU0SkFLekY4dE5FQVVuSVBJRk1MM2RLYk1Vd2RxMmFTSDFiWHlLUzhldFd1bmFRMF9nbzQxeG4yenBsYzNVSGt1em1ZRmdFRDJ1VU1vU3NvcEdVT290aTRfRHdHeGt2VVlSaEdFclNEbE50UHBiLTMzUFY3OGRfX2RrSDZoZGRETWNmSXZfZlc5UEw0YTZ3aVMtUC1HWkQxZXhvSWNXWXRqaWE0?oc=5",
+      "ticker": "",
+      "source": "news",
+      "ts": 1798438915785
     },
     {
       "id": "news_government shutdown_Trumpsignsspendingbillavertinglastminute",
@@ -5401,105 +5500,6 @@
       "ticker": "",
       "source": "news",
       "ts": 1798071142398
-    },
-    {
-      "id": "news_SPORTS_ManfredinlettertoCongresssaysMLBhaslostm",
-      "title": "Manfred, in letter to Congress, says MLB has lost money for seven years - ESPN",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (SPORTS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGVnY3o0TFM1SXdqaFNOZ1JDTmZiSDZaOW1fcFZOTzVnbTIzMkl4QmFIeERMbXZYZWFPSG53X0ppb1l6WVpSVmdhdmhJNC0xdmwzbzl0Zk55QkNfb0ZNRXNBdVZvX0VGcjY0RDQtUU9XUEZTQ0U5anVkT1pLc016NTdBNGFVcFJTN3laaXg2QjZuRFpYQ0xicFlUYw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071140846
-    },
-    {
-      "id": "news_ENTERTAINMENT_WerwulfisRobertEggersnastiestnightmareye",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet - The Verge",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (ENTERTAINMENT). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVWk1YVotOGFVMFVxeW1TWUxQdDdiTUdTNFN4MC1GRzBTNUduSDRFVmZ4c2lsMWhxQ2VfdzU3VXpURE05dGdqWldiYTE3dFFLRlhWMlQxbi1RR1ZwWUZhV0c1NkxHeU1ndWs0TTlyb3RyVjNXVHlkdzdmemV5bzR6Sw?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071140142
-    },
-    {
-      "id": "news_TECHNOLOGY_XboxTopsMultipleCategoriesInYearInNumber",
-      "title": "Xbox Tops Multiple Categories In 'Year In Numbers' 2026 Roundup - Pure Xbox",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEhreEExN1lfeHNRbm43Z0JvSTlMUkFWNllrRXkzTkJsZTh4ckFxSlVXY1A2bS01bHlORTBSTzctZDhQd1N4OExQTjdpd1VPTUlOdkZEY0dXSVlibHYxMkhHanNCYXRJN190bkgyTTZlQnk3Q3dxVnhXRkFfVTBpa0FrWlBmSHYtNjlvOVZDQl9fTVIzOWUwYXRoVmhoS09C?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071139436
-    },
-    {
-      "id": "news_TECHNOLOGY_HollowKnightSilksongSteelslayerAnnounced",
-      "title": "Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027 - Push Square",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (TECHNOLOGY). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLUM3UEhWSmN5SFJFYWNseTBSYnVxOEo4TVdlZ0lvZWJXa2ZjQ1BEbVlsRnMxRGVUQ3oxOTh3aFE4SFBxV1NwWDQyZndYMmVLcmlneWZYRnY0YXk2eEFGWmN4TmVLWUpHWG9peGptWVZ6LWpCVUNxTTByeTl1RUUwTHphLVBPSEFrQmlWREJSMVFPdTNuSVF6Tk5GaUxjVmc3bjJ1MmhXNjZlY0ZkUXc?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071139436
-    },
-    {
-      "id": "news_BUSINESS_ATrumpAccountcouldmakeyourkidamillionair",
-      "title": "A Trump Account could make your kid a millionaire—but financial experts warn of a catch - Fortune",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1V6NllxMDYwWjFFWm4xcDNXZS1QUkdaT3p0eXByUFVOT1NrXzl0QnJiakMyZk81U3ozYXJmR1MwWi14VF91OUt2UDBjNjZ6b201SXZRVkVLR3RCRUgtZERGdEQ4Z2k0MVBuUEpkT001bHlPMUJORGtxWGRVR1lhUnhiajZLb2hMMnBzRVgtaDh2ZlNVSml1N2t2WXZyUQ?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071138662
-    },
-    {
-      "id": "news_BUSINESS_FDAwilldecidenextyearwhethertoapprovethe",
-      "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression - AP News",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (ye) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVElydGQ0VkZZUmtIU18xSmU3YkRMNTROVzM1WVBtMHh1ZldadlRpcFZfZHVHYXFMOEZLZHVuZFdseVlLX0NmREg5VnRjMmRxZjZLYmxyRUhYXzhNSDNLNEROV0d3bmJZQ3FPTHVEYlNaTmFoM3hZaVBfTEhOR3F0NGJmVTg3QTFtOXpoREVGa2o0eV92M25EVVd3RGw3a0JqWUE?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071138662
-    },
-    {
-      "id": "news_BUSINESS_ALookatTrumpsVenmoAccountForCryptoPayoff",
-      "title": "A Look at Trump’s ‘Venmo’ Account For Crypto Payoffs - Talking Points Memo",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (BUSINESS). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmZ4WkdhTlhFY2ZCcldVMVc5dFlZNk1aaFJkT2d2NjFjWUpHV04xakJ0dzd2YTFTU3RPQ2xLeGtBcGZ4U0pYc0ZrM0RackdGN2VIU0RLRTh4akdhVWhzbHpOamZ3T3Brc3VoMXZrNG44NTZYRGRRa1V6NjJiTW5fN3lYNHFHMmFrRW90NVQwWEdmRm8?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071138662
-    },
-    {
-      "id": "news_NATION_USjudgetemporarilyblocksTrumpefforttodep",
-      "title": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071137955
-    },
-    {
-      "id": "news_NATION_TrumpadministrationextendsChinatradetruc",
-      "title": "Trump administration extends China trade truce - The Washington Post",
-      "cat": "macro",
-      "heat": 8,
-      "desc": "Actu détectée (NATION). figure tier-10 (trump) mentionnée.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5",
-      "ticker": "",
-      "source": "news",
-      "ts": 1798071137955
     }
   ]
 }
